@@ -1,0 +1,37 @@
+{
+ "ball_by_ball (1).csv": {
+  "sha256": "c03489cc18e6376ff587fb48a5b30e5d16e81823cabd9358a5eae1c1e7a18011",
+  "bytes": 120433837,
+  "lines": 462044
+ },
+ "comps.csv": {
+  "sha256": "a8721da1a7ad5905cb2098995f3345ddb90f61968f2b0d7dbae5450a753bd446",
+  "bytes": 9133,
+  "lines": 174
+ },
+ "matches.csv": {
+  "sha256": "1573f613c5c43f8e8dd62929c526a1dd4b8cac9cd2ef0ebc1b6f81adada7e719",
+  "bytes": 294161,
+  "lines": 2053
+ },
+ "player_team_competition_mapping.csv": {
+  "sha256": "434fde7137bd7aa07152fc9ee7edce4aaffb89fe6ca690c0cb50b719b622b170",
+  "bytes": 1126561,
+  "lines": 15688
+ },
+ "players.csv": {
+  "sha256": "68c9dbac11a80e38ae5717b09d2c08083da4915fe65ba9c2e38b5905e4b5903a",
+  "bytes": 288866,
+  "lines": 4261
+ },
+ "playing_eleven.csv": {
+  "sha256": "59924e47f2be73315d4719c1f0ec0ac657bf175d1403c5956725c87d224d6d0f",
+  "bytes": 2466330,
+  "lines": 70497
+ },
+ "teams.csv": {
+  "sha256": "cc02730f2e513b1b20750ce6e841d60491100b0e82a99a804a2bf36ea74741ab",
+  "bytes": 16968,
+  "lines": 815
+ }
+}

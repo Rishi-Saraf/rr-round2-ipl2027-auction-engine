@@ -1,0 +1,25 @@
+item,C0 Flat pace roads,C1 Pace-leaning balanced,"C2 Slow, gripping spin",C3 High-scoring spin-heavy
+RR 14-game fixture weight,0.0725,0.2236,0.2084,0.4956
+RR home-ground mix,0.0085,0.1224,0.2348,0.6343
+Average away-ground mix,0.1364,0.3247,0.182,0.3568
+Middle-overs spin share,0.4899,0.5459,0.5903,0.6151
+Powerplay spin share,0.1394,0.1425,0.1672,0.168
+Skill weight: bowl_death (base 0.1409),0.1403,0.1406,0.1412,0.1413
+Skill weight: bat_death (base 0.1362),0.1356,0.1358,0.1364,0.1366
+Skill weight: bat_pp (base 0.1231),0.1225,0.1228,0.1233,0.1234
+Skill weight: bowl_mid_spin (base 0.1200),0.1019,0.1137,0.1235,0.1288
+Skill weight: bat_mid_spin (base 0.1188),0.1009,0.1126,0.1223,0.1276
+Skill weight: bowl_pp_pace (base 0.1119),0.1136,0.1134,0.1107,0.1107
+Skill weight: bowl_mid_pace (base 0.0971),0.1158,0.1033,0.0936,0.088
+Skill weight: bat_mid_pace (base 0.0920),0.1097,0.0979,0.0887,0.0834
+Skill weight: wk_depth (base 0.0600),0.0597,0.0598,0.0601,0.0602
+Home-ground mix: CSK,0.0001,0.1084,0.8433,0.0483
+Home-ground mix: DC,0.1794,0.0081,0.0002,0.8122
+Home-ground mix: GT,0.0134,0.8039,0.0034,0.1793
+Home-ground mix: KKR,0.0003,0.0025,0.0015,0.9957
+Home-ground mix: LSG,0.0,0.2795,0.7103,0.0102
+Home-ground mix: MI,0.0,0.8269,0.0382,0.1349
+Home-ground mix: PBKS,0.3341,0.4656,0.0068,0.1936
+Home-ground mix: RCB,0.0477,0.3473,0.0342,0.5708
+Home-ground mix: RR,0.0085,0.1224,0.2348,0.6343
+Home-ground mix: SRH,0.653,0.0805,0.0,0.2664

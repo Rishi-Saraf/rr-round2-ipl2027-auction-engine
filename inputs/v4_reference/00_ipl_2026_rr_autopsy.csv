@@ -1,0 +1,11 @@
+discipline,phase_split,rr_rpo,rr_rpo_rank,po_avg_rpo,lg_avg_rpo,rr_wkts_per_match,rr_wpm_rank,po_avg_wpm,rr_dot_pct,po_dot_pct,auction_implication
+Bowling,All Overs (1-20),10.06,#6/10,9.79,9.85,6.56,#2/10,6.69,31.4,33.5,Monitor — Dot % lagged
+Bowling,Powerplay (1-6),10.39,#7/10,9.99,10.07,1.81,#3/10,1.94,40.5,42.4,Covered by Archer/Shami/Burger
+Bowling,Middle Overs Pace (7-15),9.91,#9/10,9.41,9.52,1.29,#7/10,1.5,27.4,31.1,CRITICAL LEAK (#9/10 RPO) -> Pathirana / Avesh
+Bowling,Middle Overs Spin (7-15),9.36,#7/10,9.22,9.04,1.75,#1/10,1.25,24.4,27.0,ELITE STRENGTH (#1/10 W/M) -> Skip Hasaranga
+Bowling,Death Overs (16-20),10.59,#5/10,10.51,10.72,2.0,#7/10,2.15,30.4,29.8,HIGH PRIORITY LEAK (#7/10 W/M) -> Pathirana / Avesh
+Batting,All Overs (1-20),10.4,#4/10,10.2,9.85,6.19,#7/10,5.86,33.7,31.5,"Strong top, thin lower-middle"
+Batting,Powerplay (1-6),11.67,#1/10,10.67,10.07,1.5,#5/10,1.41,41.7,39.5,ELITE STRENGTH (#1/10 RPO) -> Spend ₹0 here
+Batting,Middle Overs vs Pace (7-15),10.14,#2/10,9.75,9.52,1.5,#9/10,1.43,32.6,29.4,Wicket loss leak (#9/10 W/M lost)
+Batting,Middle Overs vs Spin (7-15),8.91,#6/10,9.64,9.04,1.06,#3/10,1.11,28.0,24.8,SCORING STALL (-0.73 RPO vs PO) -> Middle-order depth
+Batting,Death Overs (16-20),10.28,#7/10,10.56,10.72,2.43,#8/10,2.08,28.6,28.7,"FINISHING LEAK (#7/10 RPO, #8/10 W/M) -> Keep Ferreira + Dahiya"

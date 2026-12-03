@@ -1,0 +1,11 @@
+team,purse_before_cr,squad_before,open_slots,overseas_before,open_overseas,mean_spend_cr,p10_spend_cr,median_spend_cr,p90_spend_cr,mean_purse_left_cr,mean_buys,p10_buys,p90_buys,mean_overseas_buys,top_unmet_role_gaps
+LSG,47.45,18,7,5,3,35.39,22.7,36.9,45.7,12.06,6.9,7.0,7.0,2.99,middle_overs_spinner (1.03); all_rounder (0.72); death_pacer (0.19)
+KKR,41.65,17,8,5,3,27.65,18.15,27.45,37.5,14.0,7.88,8.0,8.0,2.99,death_pacer (0.09); middle_order_spin_bat (0.08); wicketkeeper (0.08)
+SRH,40.15,18,7,5,3,27.58,17.8,27.6,37.6,12.57,6.88,7.0,7.0,2.98,all_rounder (0.40); middle_overs_spinner (0.26); finisher_death_bat (0.13)
+DC,39.5,16,9,4,4,31.8,24.4,32.33,38.9,7.7,8.72,9.0,9.0,3.97,powerplay_pacer (0.61); all_rounder (0.46); opener_pp_bat (0.44)
+MI,32.6,16,9,6,2,21.08,13.6,20.8,29.26,11.52,8.87,9.0,9.0,2.0,middle_overs_spinner (0.35); opener_pp_bat (0.12); middle_order_spin_bat (0.06)
+CSK,28.05,19,6,6,2,19.55,13.1,19.65,26.0,8.5,5.92,6.0,6.0,2.0,powerplay_pacer (0.55); all_rounder (0.30); middle_order_spin_bat (0.22)
+RR,27.05,19,6,5,3,19.27,13.35,19.35,25.3,7.78,5.9,6.0,6.0,2.97,middle_order_spin_bat (0.38); all_rounder (0.31); wicketkeeper (0.15)
+PBKS,18.6,19,6,6,2,13.55,9.2,13.6,18.15,5.05,5.79,6.0,6.0,1.98,middle_overs_spinner (0.99); death_pacer (0.66); powerplay_pacer (0.63)
+RCB,14.15,20,5,7,1,4.95,2.8,4.3,8.1,9.2,4.99,5.0,5.0,1.0,wicketkeeper (0.18)
+GT,8.75,22,3,6,2,5.71,3.8,5.55,8.05,3.04,2.95,3.0,3.0,1.92,death_pacer (0.69); wicketkeeper (0.15)

@@ -1,0 +1,38 @@
+{
+ "rule": "max mean(v5, v4.2) availability-weighted Best-12 gain; <= 6 buys, <= 3 overseas buys; no purse, price or role limit",
+ "players": [
+  "Matheesha Pathirana",
+  "Wanindu Hasaranga",
+  "Nitish Rana",
+  "Mustafizur Rahman",
+  "Deepak Chahar",
+  "Shahrukh Khan"
+ ],
+ "b12_gain_v5": 7.417,
+ "b12_gain_v42": 8.338,
+ "b12_gain_mean": 7.878,
+ "retained_E": {
+  "v5": 61.676,
+  "v42": 63.226
+ },
+ "overseas_buys": 3,
+ "cost_expected_cr": 45.4,
+ "cost_q50_cr": 21.3,
+ "cost_q75_cr": 56.6,
+ "purse_cr": 27.05,
+ "over_purse_at_expected_cr": 18.35,
+ "planA_b12_gain_mean": 5.713,
+ "planA_share_of_dream_gain": 0.7253,
+ "planA_cost_cr": 26.2,
+ "in_both": [
+  "Matheesha Pathirana"
+ ],
+ "hammer_cap_cr": 41.8,
+ "check_method_B_not_better": true,
+ "methods_found_same_six": false,
+ "gain_method_A": 7.8777,
+ "gain_method_B": 7.8657,
+ "seconds": 393,
+ "n_pool": 352,
+ "n_sets_trillion": 2.53
+}

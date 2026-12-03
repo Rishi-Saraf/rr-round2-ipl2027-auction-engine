@@ -1,0 +1,13 @@
+plan,branch,pick,player,pack_player_id,overseas,never_played_ipl,role_persona,matchup_persona,shapley_share_of_gain,fair_price_walkaway_cr,base_price_cr,expected_market_price_cr,expected_price_source,value_lost_without_him,plan_score_best12,rr_score_now,plan_expected_cost_cr
+A,RR wins Pathirana,1,Matheesha Pathirana,8661,True,False,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Strong vs both hands,5.2294,19.2,2.0,18.0,last sale 2026,4.48,74.429,67.062,23.55
+A,RR wins Pathirana,2,Trent Boult,2320,True,False,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Strong vs both hands,0.6857,2.52,2.0,2.0,band median,0.296,74.429,67.062,23.55
+A,RR wins Pathirana,3,Wanindu Hasaranga,4900,True,False,"BWL-7: Middle-Overs Controller (Slow/Flighted, Hard-Length)",Strong vs both hands,0.7388,2.71,2.0,2.0,band median,0.528,74.429,67.062,23.55
+A,RR wins Pathirana,4,Umran Malik,25048,False,False,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,0.3448,1.27,0.75,0.75,band median,0.192,74.429,67.062,23.55
+A,RR wins Pathirana,5,Nitish Rana,4246,False,False,BAT-7: Top-Middle Anchor/Driver,Strong vs pace and spin,0.2301,0.84,0.5,0.5,band median,0.092,74.429,67.062,23.55
+A,RR wins Pathirana,6,Nehal Wadhera,7059,False,False,BAT-2: Middle-Overs Stabiliser,Spin specialist (weak vs pace),0.1383,0.51,0.3,0.3,band median,0.0,74.429,67.062,23.55
+B,RR misses Pathirana,1,Avesh Khan,3653,False,False,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,1.3367,9.31,2.0,7.0,band median,1.167,70.944,67.062,13.975
+B,RR misses Pathirana,2,Trent Boult,2320,True,False,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Strong vs both hands,0.673,4.69,2.0,2.0,band median,0.214,70.944,67.062,13.975
+B,RR misses Pathirana,3,Joshua Little,4807,True,False,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Strong vs both hands,0.5536,3.86,0.75,1.725,band median,0.319,70.944,67.062,13.975
+B,RR misses Pathirana,4,Wanindu Hasaranga,4900,True,False,"BWL-7: Middle-Overs Controller (Slow/Flighted, Hard-Length)",Strong vs both hands,0.759,5.29,2.0,2.0,band median,0.719,70.944,67.062,13.975
+B,RR misses Pathirana,5,Umran Malik,25048,False,False,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,0.3135,2.18,0.75,0.75,band median,0.011,70.944,67.062,13.975
+B,RR misses Pathirana,6,Nitish Rana,4246,False,False,BAT-7: Top-Middle Anchor/Driver,Strong vs pace and spin,0.246,1.71,0.5,0.5,band median,0.071,70.944,67.062,13.975

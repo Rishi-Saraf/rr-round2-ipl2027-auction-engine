@@ -1,0 +1,13 @@
+plan,pick,player,pack_player_id,player_role,overseas,shapley_share,fair_price_cr,expected_market_price_cr,plan_score_free,price_of_role_rule
+A,1,Trent Boult,2320,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,0.6868,2.52,2.0,74.438,0.0
+A,2,Nitish Rana,4246,BAT-1: Powerplay Opener (High PP Share),False,0.3681,1.35,0.5,74.438,0.0
+A,3,Wanindu Hasaranga,4900,BWL-7: Full-Length Flighted Spinner (High Yorker/Full%),True,0.7374,2.7,2.0,74.438,0.0
+A,4,Matheesha Pathirana,8661,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,5.2245,19.14,18.0,74.438,0.0
+A,5,Abishek Porel,19714,BAT-1: Powerplay Opener (High PP Share),False,0.0013,0.0,0.3,74.438,0.0
+A,6,Umran Malik,25048,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,0.367,1.34,0.75,74.438,0.0
+B,1,Trent Boult,2320,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,0.6672,4.66,2.0,70.927,0.0
+B,2,Avesh Khan,3653,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,1.3248,9.25,7.0,70.927,0.0
+B,3,Nitish Rana,4246,BAT-1: Powerplay Opener (High PP Share),False,0.2487,1.74,0.5,70.927,0.0
+B,4,Joshua Little,4807,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,0.5506,3.84,1.725,70.927,0.0
+B,5,Wanindu Hasaranga,4900,BWL-7: Full-Length Flighted Spinner (High Yorker/Full%),True,0.7637,5.33,2.0,70.927,0.0
+B,6,Umran Malik,25048,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,0.3194,2.23,0.75,70.927,0.0

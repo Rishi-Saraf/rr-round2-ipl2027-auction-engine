@@ -1,0 +1,64 @@
+feature,family,screen
+Legal Balls,exposure (do not score),no
+Innings,exposure (do not score),no
+Wickets,exposure (do not score),no
+HP80 Balls,exposure (do not score),no
+KO Balls,exposure (do not score),no
+Overs 25-26,exposure (do not score),no
+Raw Econ,"core value, already in xRAR (do not score)",no
+Econ vs Par,"core value, already in xRAR (do not score)",no
+Qual-Adj Wkt/24,"core value, already in xRAR (do not score)",no
+Cautious RAR/Match,"core value, already in xRAR (do not score)",no
+Avg Opp Quality,opposition quality,yes
+Yorker/Full %,lengths and lines,yes
+Good/Hard %,lengths and lines,yes
+Short %,lengths and lines,yes
+Bad Ball %,lengths and lines,yes
+Stumps/Off %,lengths and lines,yes
+Around Wkt %,lengths and lines,yes
+Variation %,pace and variation,yes
+Med Speed kph,pace and variation,yes
+Pace-Off Gap,pace and variation,yes
+Speed Cov %,pace and variation,yes
+Dot %,control and contact,yes
+Deep Ring %,control and contact,yes
+False Shot %,control and contact,yes
+Econ vs LHB,batter hand,yes
+Econ vs RHB,batter hand,yes
+Wkt/24 LHB,batter hand,yes
+Wkt/24 RHB,batter hand,yes
+PP Econ vs Par,phases,yes
+Mid Econ vs Par,phases,yes
+Death Econ vs Par,phases,yes
+PP Wkt/24,phases,yes
+Mid Wkt/24,phases,yes
+Death Wkt/24,phases,yes
+C0 Flat Econ,pitch clusters,yes
+C0 Wkt/24,pitch clusters,yes
+C0 Dot %,pitch clusters,yes
+C1 Bal. Econ,pitch clusters,yes
+C1 Wkt/24,pitch clusters,yes
+C1 Dot %,pitch clusters,yes
+C2 Slow Econ,pitch clusters,yes
+C2 Wkt/24,pitch clusters,yes
+C2 Dot %,pitch clusters,yes
+C3 SpinHi Econ,pitch clusters,yes
+C3 Wkt/24,pitch clusters,yes
+C3 Dot %,pitch clusters,yes
+Pressure Final,pressure,yes
+Press. Level,pressure,yes
+Press. Cons.,pressure,yes
+Press. Form,pressure,yes
+HP WPA / Inn,pressure,yes
+KO Econ/Par,big match,yes
+MoM Rate,big match,yes
+Form Trend 25-26,form,yes
+Top-Tier %,selection trust,yes
+XI Trust %,selection trust,yes
+Phase Versat.,role context,yes
+Impact In %,role context,yes
+Impact Off %,role context,yes
+Bounce-Back,cricket IQ,yes
+Plan-B Switch %,cricket IQ,yes
+Pitch Adapt IQ,cricket IQ,yes
+Age (Apr 27),age,yes

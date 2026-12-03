@@ -1,0 +1,28 @@
+player,pack_player_id,status,role_persona,matchup_persona,bat_vs_pace,bat_vs_spin,bowl_vs_rhb,bowl_vs_lhb,in_best12_now,in_best12_planA_jaipur,in_best12_planB_jaipur,bowl_death,bat_death,bat_pp,bowl_mid_spin,bat_mid_spin,bowl_pp_pace,bowl_mid_pace,bat_mid_pace,wk_depth
+Yashasvi Jaiswal,6819,Retained,BAT-1: Powerplay Opener,Strong vs pace and spin,13.0,6.8,,,True,True,True,0.0,0.12,5.089,0.0,0.538,0.0,0.0,0.304,0.0
+Riyan Parag,6423,Retained,BAT-2: Middle-Overs Stabiliser,Strong vs pace and spin,6.6,5.8,-7.7,-8.9,True,True,True,0.0,0.343,0.412,0.0,1.906,0.0,0.0,0.865,0.0
+Ravindra Jadeja,152,Retained,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",Strong vs both hands,-4.8,-14.3,11.6,4.9,True,True,True,0.104,0.895,0.01,4.202,0.0,0.0,0.0,0.028,0.0
+Dhruv Jurel,7260,Retained,BAT-2: Middle-Overs Stabiliser,Pace specialist (weak vs spin),5.2,-4.8,,,True,True,True,0.0,1.358,0.234,0.0,0.387,0.0,0.0,0.628,4.509
+Jofra Archer,3298,Retained,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Strong vs both hands,-21.5,-21.4,12.5,6.7,True,False,False,1.042,0.0,0.0,0.0,0.0,3.715,0.912,0.0,0.0
+Mohammed Shami,1566,Retained,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Strong vs both hands,,,8.8,12.7,True,True,True,0.368,0.0,0.0,0.0,0.0,5.5,0.508,0.0,0.0
+Ravi Bishnoi,7503,Retained,"BWL-2: Multi-Phase Utility (Medium-Fast, Variation-Heavy)",Balanced,,,-2.1,-0.8,True,False,False,0.33,0.0,0.0,1.833,0.0,0.0,0.0,0.0,0.0
+Sandeep Sharma,2411,Retained,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Below par vs both hands,,,-8.0,-4.0,False,False,False,0.356,0.0,0.0,0.0,0.0,1.548,0.262,0.0,0.0
+Nandre Burger,7312,Retained,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Strong vs both hands,,,5.6,4.1,True,False,False,0.885,0.0,0.0,0.0,0.0,2.558,0.504,0.0,0.0
+Dasun Shanaka,2436,Retained,BAT-4: Lower-Order Death Hitter,Below par vs pace and spin,-10.1,-7.3,-4.9,-5.3,False,False,False,0.037,0.283,0.0,0.0,0.083,0.12,0.183,0.0,0.0
+Vaibhav Sooryavanshi,50284,Retained,BAT-1: Powerplay Opener,Strong vs pace and spin,57.1,52.1,,,True,True,True,0.0,0.0,8.8,0.0,1.043,0.0,0.0,0.813,0.0
+Donovan Ferreira,8182,Retained,BAT-4: Lower-Order Death Hitter,Strong vs pace and spin,7.4,16.7,,,True,True,True,0.0,1.963,0.0,0.0,0.812,0.0,0.0,0.366,1.22
+Sushant Mishra,7269,Retained,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,,,-3.6,-4.5,False,False,False,0.357,0.0,0.0,0.0,0.0,0.645,0.3,0.0,0.0
+Shubham Dubey,25139,Retained,BAT-4: Lower-Order Death Hitter,Below par vs pace and spin,-6.3,-11.1,,,False,False,False,0.0,0.767,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+M. Siddharth,6237,Retained,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",Right-hander specialist (weak vs left-handers),,,1.4,-2.6,False,False,False,0.168,0.0,0.0,0.34,0.0,0.0,0.0,0.0,0.0
+Lhuan-dre Pretorius,43798,Retained,No role (under 120 balls),Too few balls,,,,,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.477
+Aman Rao Perala,47523,Retained,BAT-1: Powerplay Opener,Strong vs pace and spin,-1.2,-1.4,,,False,False,False,0.0,0.0,1.09,0.0,0.0,0.0,0.0,0.0,0.0
+Brijesh Sharma,67036,Retained,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,,,-5.3,-9.5,True,False,False,0.705,0.0,0.0,0.0,0.0,0.145,0.811,0.0,0.0
+Yash Raj Punja,41503,Retained,"BWL-7: Middle-Overs Controller (Slow/Flighted, Hard-Length)",Strong vs both hands,,,0.6,1.8,True,False,False,0.278,0.0,0.0,1.246,0.0,0.0,0.0,0.0,0.0
+Matheesha Pathirana,8661,"Buy, plan A","BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Strong vs both hands,,,10.3,13.5,,True,False,2.995,0.0,0.0,0.0,0.0,0.629,2.476,0.0,0.0
+Trent Boult,2320,"Buy, plan A and B","BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",Strong vs both hands,,,10.7,10.2,,True,True,1.122,0.0,0.0,0.0,0.0,4.897,0.487,0.0,0.0
+Wanindu Hasaranga,4900,"Buy, plan A and B","BWL-7: Middle-Overs Controller (Slow/Flighted, Hard-Length)",Strong vs both hands,-31.9,-30.1,9.3,2.7,,True,True,0.77,0.0,0.0,3.135,0.0,0.0,0.0,0.0,0.0
+Umran Malik,25048,"Buy, plan A and B","BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,,,-10.1,-9.2,,True,False,0.081,0.0,0.0,0.0,0.0,0.03,1.239,0.0,0.0
+Nitish Rana,4246,"Buy, plan A and B",BAT-7: Top-Middle Anchor/Driver,Strong vs pace and spin,-0.7,3.1,-14.0,-15.7,,True,True,0.0,0.25,0.795,0.0,1.056,0.0,0.0,0.835,0.0
+Nehal Wadhera,7059,"Buy, plan A",BAT-2: Middle-Overs Stabiliser,Spin specialist (weak vs pace),-6.9,-0.0,,,,False,False,0.0,0.257,0.103,0.0,1.337,0.0,0.0,0.381,0.0
+Avesh Khan,3653,"Buy, plan B","BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Below par vs both hands,,,-10.9,-4.7,,False,True,1.571,0.129,0.0,0.0,0.0,0.25,0.771,0.0,0.0
+Joshua Little,4807,"Buy, plan B","BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",Strong vs both hands,,,2.1,2.3,,False,True,0.454,0.0,0.0,0.0,0.0,1.327,1.466,0.0,0.0

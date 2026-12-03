@@ -1,0 +1,13 @@
+plan,slot,role,skills_served,greedy_pick,marginal_gain_top,marginal_gain_median,depth_50pct,repeat_count,reason
+A,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Matheesha Pathirana,5.8579,0.0,1,1,Highest marginal Best-12 gain (+5.858 vs next role +0.848)
+A,2,BWL-7: Full-Length Flighted Spinner (High Yorker/Full%),"bowl_mid_spin (0.55), bowl_death (0.14)",Wanindu Hasaranga,0.6115,0.0,1,1,Highest marginal Best-12 gain (+0.612 vs next role +0.599)
+A,3,BAT-1: Powerplay Opener (High PP Share),"bat_pp (0.99), wk_depth (0.24)",Nitish Rana,0.5762,0.0578,1,1,Highest marginal Best-12 gain (+0.576 vs next role +0.558)
+A,4,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Trent Boult,0.1248,0.0,1,2,REPEAT #2 PASSED: 2nd unit gain (+0.125) > best other role (+0.044)
+A,5,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Umran Malik,0.2147,0.0,2,3,REPEAT #3 PASSED: 2nd unit gain (+0.215) > best other role (+0.046)
+A,6,BAT-1: Powerplay Opener (High PP Share),"bat_pp (0.99), wk_depth (0.24)",Sakibul Gani,0.0,0.0,14,2,REPEAT #2 PASSED: 2nd unit gain (+0.000) > best other role (+0.000)
+B,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Avesh Khan,1.5111,0.0,3,1,Highest marginal Best-12 gain (+1.511 vs next role +0.848)
+B,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Joshua Little,0.9446,0.0,4,2,REPEAT #2 PASSED: 2nd unit gain (+0.945) > best other role (+0.790)
+B,3,BWL-7: Full-Length Flighted Spinner (High Yorker/Full%),"bowl_mid_spin (0.55), bowl_death (0.14)",Wanindu Hasaranga,0.864,0.0,1,1,Highest marginal Best-12 gain (+0.864 vs next role +0.698)
+B,4,BAT-1: Powerplay Opener (High PP Share),"bat_pp (0.99), wk_depth (0.24)",Nitish Rana,0.3497,0.0,1,1,Highest marginal Best-12 gain (+0.350 vs next role +0.252)
+B,5,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Trent Boult,0.2003,0.0,1,3,REPEAT #3 PASSED: 2nd unit gain (+0.200) > best other role (+0.000)
+B,6,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),"bowl_pp_pace (1.16), bowl_mid_pace (0.38)",Umran Malik,0.0047,0.0,2,4,REPEAT #4 PASSED: 2nd unit gain (+0.005) > best other role (+0.000)

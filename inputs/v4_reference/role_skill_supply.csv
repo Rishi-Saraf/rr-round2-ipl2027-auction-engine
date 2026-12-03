@@ -1,0 +1,7 @@
+role,active_players_120b,bowl_death_p50,bowl_death_p75,bat_death_p50,bat_death_p75,bat_pp_p50,bat_pp_p75,bowl_mid_spin_p50,bowl_mid_spin_p75,bat_mid_spin_p50,bat_mid_spin_p75,bowl_pp_pace_p50,bowl_pp_pace_p75,bowl_mid_pace_p50,bowl_mid_pace_p75,bat_mid_pace_p50,bat_mid_pace_p75,wk_depth_p50,wk_depth_p75
+BAT-1: Powerplay Opener (High PP Share),82,0.0,0.0,0.001,0.002,0.781,0.989,0.01,0.015,0.029,0.045,0.0,0.0,0.006,0.009,0.007,0.01,0.133,0.239
+BAT-2: Middle-Overs Stabiliser (High Mid Share),43,0.002,0.003,0.046,0.219,0.037,0.109,0.017,0.027,0.352,0.449,0.008,0.011,0.024,0.033,0.031,0.137,0.088,0.156
+BAT-6: Lower-Order Death Finisher (High Death Share),4,0.021,0.068,0.569,0.764,0.0,0.0,0.044,0.141,0.166,0.29,0.0,0.0,0.055,0.153,0.033,0.106,0.183,0.518
+BWL-4: Middle-Overs Hard-Length Controller (High Mid & Good/Hard%),45,0.011,0.016,0.026,0.041,0.007,0.01,0.302,0.349,0.004,0.007,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),87,0.133,0.235,0.017,0.025,0.0,0.0,0.0,0.0,0.004,0.006,0.855,1.163,0.162,0.375,0.0,0.0,0.0,0.0
+BWL-7: Full-Length Flighted Spinner (High Yorker/Full%),21,0.06,0.143,0.015,0.019,0.0,0.0,0.432,0.554,0.0,0.0,0.045,0.056,0.018,0.021,0.0,0.0,0.0,0.0

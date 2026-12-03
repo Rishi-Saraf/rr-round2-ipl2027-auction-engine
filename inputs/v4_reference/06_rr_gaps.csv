@@ -1,0 +1,10 @@
+skill,description,tau,playoff_standard_p75,rr_best12_capacity_C3,points_over_14_games,points_from_one_more_unit,need_rank
+bowl_death,Death bowling (overs 16-20),2.461,3.282,2.037,7.948,2.501,1
+bowl_mid_pace,Middle-overs pace bowling,2.351,3.134,1.748,4.955,1.918,2
+bat_mid_pace,Middle-overs batting against pace,2.377,3.169,2.173,5.361,1.517,3
+bat_death,Death batting (finishing),3.312,4.416,3.639,9.082,1.373,4
+bat_mid_spin,Middle-overs batting against spin,3.666,4.888,3.601,7.581,1.238,5
+bowl_mid_spin,Middle-overs spin bowling (overs 7-15),4.618,6.157,6.178,9.038,0.694,6
+wk_depth,Wicketkeeping,5.718,7.624,4.936,3.472,0.443,7
+bowl_pp_pace,Powerplay pace bowling,5.984,7.979,9.533,8.889,0.378,8
+bat_pp,Powerplay batting (overs 1-6),6.872,9.163,14.128,10.737,0.23,9

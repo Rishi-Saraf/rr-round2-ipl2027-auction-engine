@@ -1,0 +1,7 @@
+{
+  "name": "rr-ipl2027-maths-guide",
+  "private": true,
+  "dependencies": {
+    "docx": "9.8.1"
+  }
+}

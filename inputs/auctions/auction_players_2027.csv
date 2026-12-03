@@ -1,0 +1,370 @@
+year,id,name,nationality,overseas,role,capped,base_cr,age,rtm,player_id,name_norm,base_cr_raw,base_cr_imputed,age_scraped,age_missing,age_at_auction,base_price_source,pool_source,rr_player_id
+2027,903653,Avesh Khan,India,False,Bowler,True,2.0,30.01,False,cs_eef2536f,avesh khan,2.0,False,30,False,30.01,official,released_2026_official,3653
+2027,901813,Deepak Chahar,India,False,Bowler,True,2.0,34.36,False,cs_23eeb873,deepak chahar,2.0,False,34,False,34.36,official,released_2026_official,1813
+2027,59787,Ben Stokes,England,True,All-Rounder,True,2.0,35.53,False,59787,ben stokes,2.0,False,36,False,35.53,official,official_registered,1195
+2027,900220,David Warner,Australia,True,Batter,True,2.0,40.14,False,cs_dcce6f09,david warner,2.0,False,40,False,40.14,official,official_registered,220
+2027,902320,Trent Boult,New Zealand,True,Bowler,True,2.0,37.4,False,cs_a818c1be,trent boult,2.0,False,37,False,37.4,official,released_2026_official,2320
+2027,58053,Jonny Bairstow,England,True,Wicketkeeper,True,2.0,37.22,False,58053,jonny bairstow,2.0,False,37,False,37.22,official,official_registered,1205
+2027,154,Matheesha Pathirana,Sri Lanka,True,Bowler,True,2.0,23.99,False,154,matheesha pathirana,2.0,False,24,False,23.99,official,released_2026_official,8661
+2027,253,Wanindu Hasaranga,Sri Lanka,True,All-Rounder,True,2.0,29.38,False,253,wanindu hasaranga,2.0,False,29,False,29.38,official,released_2026_official,4900
+2027,161,Rachin Ravindra,New Zealand,True,All-Rounder,True,2.0,27.08,False,161,rachin ravindra,2.0,False,27,False,27.08,official,released_2026_official,4854
+2027,58024,Devon Conway,New Zealand,True,Wicketkeeper,True,2.0,35.44,False,58024,devon conway,2.0,False,35,False,35.44,official,official_registered,1941
+2027,58032,Daryl Mitchell,New Zealand,True,All-Rounder,True,2.0,,False,58032,daryl mitchell,2.0,False,,True,,official,official_registered,4106
+2027,1156,Jake Fraser-McGurk,Australia,True,Batter,True,2.0,24.68,False,1156,jake fraser mcgurk,2.0,False,25,False,24.68,official,official_registered,
+2027,260,Anrich Nortje,South Africa,True,Bowler,True,2.0,33.08,False,260,anrich nortje,2.0,False,33,False,33.08,official,released_2026_official,7270
+2027,5,Gerald Coetzee,South Africa,True,Bowler,True,2.0,26.2,False,5,gerald coetzee,2.0,False,26,False,26.2,official,official_registered,6628
+2027,58033,Shai Hope,West Indies,True,Wicketkeeper,True,2.0,33.1,False,58033,shai hope,2.0,False,33,False,33.1,official,official_registered,4369
+2027,903297,Shimron Hetmyer,West Indies,True,Batter,True,2.0,29.97,False,cs_48a1d7b7,shimron hetmyer,2.0,False,30,False,29.97,official,released_2026_official,3297
+2027,58040,Rahmanullah Gurbaz,Afghanistan,True,Wicketkeeper,True,2.0,25.05,False,58040,rahmanullah gurbaz,2.0,False,25,False,25.05,official,official_registered,6674
+2027,58027,Mujeeb Ur Rahman,Afghanistan,True,Bowler,True,2.0,25.72,False,58027,mujeeb ur rahman,2.0,False,26,False,25.72,official,official_registered,6450
+2027,58054,Fazalhaq Farooqi,Afghanistan,True,Bowler,True,2.0,26.23,False,58054,fazalhaq farooqi,2.0,False,26,False,26.23,official,official_registered,7240
+2027,98,Spencer Johnson,Australia,True,Bowler,True,2.0,31.0,False,98,spencer johnson,2.0,False,31,False,31.0,official,official_registered,6354
+2027,58044,Jhye Richardson,Australia,True,Bowler,True,2.0,30.24,False,58044,jhye richardson,2.0,False,30,False,30.24,official,official_registered,4505
+2027,938044,Mahli Beardman,Australia,True,Bowler,False,2.0,21.29,False,rr_38044,mahli beardman,2.0,False,21,False,21.29,official,official_registered,38044
+2027,59421,Sam Billings,England,True,Wicketkeeper,True,2.0,35.5,False,59421,sam billings,2.0,False,36,False,35.5,official,official_registered,1924
+2027,58035,Tom Curran,England,True,All-Rounder,True,2.0,31.76,False,58035,tom curran,2.0,False,32,False,31.76,official,official_registered,
+2027,924473,Sonny Baker,England,True,Bowler,False,2.0,23.76,False,rr_24473,sonny baker,2.0,False,24,False,23.76,official,official_registered,24473
+2027,70,Adam Milne,New Zealand,True,Bowler,True,2.0,34.67,False,70,adam milne,2.0,False,35,False,34.67,official,released_2026_official,1487
+2027,58046,Ben Sears,New Zealand,True,Bowler,True,2.0,28.84,False,58046,ben sears,2.0,False,29,False,28.84,official,official_registered,4856
+2027,59974,Will O'Rourke,New Zealand,True,Bowler,True,2.0,25.36,False,59974,will o rourke,2.0,False,25,False,25.36,official,official_registered,8614
+2027,58076,Bevon Jacobs,New Zealand,True,Batter,False,2.0,,False,58076,bevon jacobs,2.0,False,,True,,official,official_registered,49027
+2027,59985,Allah Ghazanfar,Afghanistan,True,Bowler,True,1.5,20.74,False,59985,allah ghazanfar,1.5,False,21,False,20.74,official,released_2026_official,32862
+2027,58056,Daniel Sams,Australia,True,All-Rounder,True,1.5,34.14,False,58056,daniel sams,1.5,False,34,False,34.14,official,official_registered,6518
+2027,58043,Riley Meredith,Australia,True,Bowler,True,1.5,30.49,False,58043,riley meredith,1.5,False,30,False,30.49,official,official_registered,5940
+2027,59537,David Wiese,Namibia,True,All-Rounder,True,1.5,41.58,False,59537,david wiese,1.5,False,42,False,41.58,official,official_registered,1045
+2027,59463,Rassie van der Dussen,South Africa,True,Batter,True,1.5,,False,59463,rassie van der dussen,1.5,False,,True,,official,official_registered,2930
+2027,908326,Jayden Seales,West Indies,True,Bowler,True,1.5,25.26,False,rr_8326,jayden seales,1.5,False,25,False,25.26,official,official_registered,8326
+2027,59515,Keemo Paul,West Indies,True,All-Rounder,True,1.5,28.82,False,59515,keemo paul,1.5,False,29,False,28.82,official,official_registered,4838
+2027,59484,Ashton Agar,Australia,True,All-Rounder,True,1.25,33.17,False,59484,ashton agar,1.25,False,33,False,33.17,official,official_registered,2364
+2027,58092,Billy Stanlake,Australia,True,Bowler,True,1.25,32.11,False,58092,billy stanlake,1.25,False,32,False,32.11,official,official_registered,3728
+2027,58049,Kyle Mayers,West Indies,True,All-Rounder,True,1.25,34.27,False,58049,kyle mayers,1.25,False,34,False,34.27,official,official_registered,2416
+2027,59907,Matthew Forde,West Indies,True,All-Rounder,True,1.25,24.63,False,59907,matthew forde,1.25,False,25,False,24.63,official,official_registered,8295
+2027,146,Akash Deep,India,False,Bowler,True,1.0,30.0,False,146,akash deep,1.0,False,30,False,30.0,official,released_2026_official,7473
+2027,58042,Umesh Yadav,India,False,Bowler,True,1.0,39.14,False,58042,umesh yadav,1.0,False,39,False,39.14,official,official_registered,403
+2027,28,Jaydev Unadkat,India,False,Bowler,True,1.0,35.16,False,28,jaydev unadkat,1.0,False,35,False,35.16,official,released_2026_official,1071
+2027,906806,Tushar Deshpande,India,False,Bowler,True,1.0,31.59,False,cs_46a9bea1,tushar deshpande,1.0,False,32,False,31.59,official,released_2026_official,6806
+2027,59800,Mohammad Nabi,Afghanistan,True,All-Rounder,True,1.0,41.95,False,59800,mohammad nabi,1.0,False,42,False,41.95,official,official_registered,1107
+2027,58059,Gulbadin Naib,Afghanistan,True,All-Rounder,True,1.0,35.53,False,58059,gulbadin naib,1.0,False,36,False,35.53,official,official_registered,2214
+2027,59926,Ibrahim Zadran,Afghanistan,True,Batter,True,1.0,25.01,False,59926,ibrahim zadran,1.0,False,25,False,25.01,official,official_registered,6448
+2027,59490,Chris Lynn,Australia,True,Batter,True,1.0,36.68,False,59490,chris lynn,1.0,False,37,False,36.68,official,official_registered,
+2027,906350,Matthew Kuhnemann,Australia,True,Bowler,True,1.0,30.24,False,rr_6350,matthew kuhnemann,1.0,False,30,False,30.24,official,official_registered,6350
+2027,58103,Nikhil Chaudhary,Australia,True,All-Rounder,False,1.0,30.62,False,58103,nikhil chaudhary,1.0,False,31,False,30.62,official,official_registered,8093
+2027,58074,Rishad Hossain,Bangladesh,True,Bowler,True,1.0,24.42,False,58074,rishad hossain,1.0,False,24,False,24.42,official,official_registered,8380
+2027,59440,Tymal Mills,England,True,Bowler,True,1.0,34.34,False,59440,tymal mills,1.0,False,34,False,34.34,official,official_registered,2304
+2027,905892,Blair Tickner,New Zealand,True,Bowler,True,1.0,33.17,False,rr_5892,blair tickner,1.0,False,33,False,33.17,official,official_registered,5892
+2027,906566,Matthew Fisher,New Zealand,True,Bowler,False,1.0,27.1,False,rr_6566,matthew fisher,1.0,False,27,False,27.1,official,official_registered,6566
+2027,58081,Nathan Smith,New Zealand,True,All-Rounder,True,1.0,28.42,False,58081,nathan smith,1.0,False,28,False,28.42,official,official_registered,4857
+2027,91,Zak Foulkes,New Zealand,True,All-Rounder,True,1.0,24.53,False,91,zak foulkes,1.0,False,25,False,24.53,official,released_2026_official,29066
+2027,59748,Duan Jansen,South Africa,True,All-Rounder,False,1.0,26.63,False,59748,duan jansen,1.0,False,27,False,26.63,official,official_registered,8763
+2027,900001,Marques Ackerman,South Africa,True,Batter,False,1.0,30.79,False,cs_6287d981,marques ackerman,1.0,False,31,False,30.79,official,official_registered,
+2027,251,Matthew Breetzke,South Africa,True,Batter,True,1.0,28.12,False,251,matthew breetzke,1.0,False,28,False,28.12,official,released_2026_official,6342
+2027,59720,Ottneil Baartman,South Africa,True,Bowler,True,1.0,33.75,False,59720,ottneil baartman,1.0,False,34,False,33.75,official,official_registered,8805
+2027,58028,Maheesh Theekshana,Sri Lanka,True,Bowler,True,1.0,26.37,False,58028,maheesh theekshana,1.0,False,26,False,26.37,official,official_registered,19316
+2027,58061,Charith Asalanka,Sri Lanka,True,Batter,True,1.0,29.46,False,58061,charith asalanka,1.0,False,29,False,29.46,official,official_registered,4895
+2027,58071,Kusal Mendis,Sri Lanka,True,Wicketkeeper,True,1.0,31.87,False,58071,kusal mendis,1.0,False,32,False,31.87,official,official_registered,3672
+2027,59434,Dushmantha Chameera,Sri Lanka,True,Bowler,True,1.0,34.93,False,59434,dushmantha chameera,1.0,False,35,False,34.93,official,released_2026_official,2399
+2027,900002,Sonal Dinusha,Sri Lanka,True,All-Rounder,True,1.0,26.03,False,ipl27_sonal_dinusha,sonal dinusha,1.0,False,26,False,26.03,official,official_registered,
+2027,59522,Andre Fletcher,West Indies,True,Wicketkeeper,True,1.0,39.05,False,59522,andre fletcher,1.0,False,39,False,39.05,official,official_registered,492
+2027,900003,John Campbell,West Indies,True,Batter,True,1.0,33.23,False,cs_6fd0c8e1,john campbell,1.0,False,33,False,33.23,official,official_registered,
+2027,947403,Newman Nyamhuri,Zimbabwe,True,Bowler,True,1.0,20.91,False,rr_47403,newman nyamhuri,1.0,False,21,False,20.91,official,official_registered,47403
+2027,58064,Deepak Hooda,India,False,All-Rounder,True,0.75,31.66,False,58064,deepak hooda,0.75,False,32,False,31.66,official,official_registered,3648
+2027,59798,Mayank Agarwal,India,False,Batter,True,0.75,35.83,False,59798,mayank agarwal,0.75,False,36,False,35.83,official,official_registered,992
+2027,76,Kuldeep Sen,India,False,Bowler,True,0.75,30.15,False,76,kuldeep sen,0.75,False,30,False,30.15,official,released_2026_official,7545
+2027,19,Shivam Mavi,India,False,Bowler,True,0.75,28.05,False,19,shivam mavi,0.75,False,28,False,28.05,official,released_2026_official,6286
+2027,38,Karun Nair,India,False,Batter,True,0.75,35.03,False,38,karun nair,0.75,False,35,False,35.03,official,released_2026_official,930
+2027,168,Rahul Tripathi,India,False,Batter,True,0.75,35.79,False,168,rahul tripathi,0.75,False,36,False,35.79,official,released_2026_official,1440
+2027,58295,Saransh Jain,India,False,All-Rounder,False,0.75,33.71,False,58295,saransh jain,0.75,False,34,False,33.71,official,official_registered,
+2027,925048,Umran Malik,India,False,Bowler,True,0.75,27.07,False,cs_81c08fa3,umran malik,0.75,False,27,False,27.07,official,released_2026_official,25048
+2027,904246,Nitish Rana,India,False,All-Rounder,False,0.3,32.97,False,cs_fb2d1dda,nitish rana,0.3,False,33,False,32.97,provisional,released_2026_provisional,4246
+2027,44,Abishek Porel,India,False,Wicketkeeper,False,0.3,24.16,False,44,abishek porel,0.3,False,24,False,24.16,provisional,released_2026_provisional,19714
+2027,35,Ajay Mandal,India,False,All-Rounder,False,0.3,30.81,False,35,ajay mandal,0.3,False,31,False,30.81,provisional,released_2026_provisional,7553
+2027,239,Shahrukh Khan,India,False,Batter,False,0.3,31.56,False,239,shahrukh khan,0.3,False,32,False,31.56,provisional,released_2026_provisional,3782
+2027,241,Ishant Sharma,India,False,Bowler,True,0.75,38.29,False,241,ishant sharma,0.75,False,38,False,38.29,provisional,released_2026_provisional,28
+2027,270,Himmat Singh,India,False,Batter,False,0.3,30.1,False,270,himmat singh,0.3,False,30,False,30.1,provisional,released_2026_provisional,6526
+2027,131,Robin Minz,India,False,Batter,False,0.3,24.26,False,131,robin minz,0.3,False,24,False,24.26,provisional,released_2026_provisional,31529
+2027,130,Mayank Markande,India,False,Bowler,True,0.75,29.1,False,130,mayank markande,0.75,False,29,False,29.1,provisional,released_2026_provisional,6683
+2027,195,Nehal Wadhera,India,False,Batter,False,0.3,26.28,False,195,nehal wadhera,0.3,False,26,False,26.28,provisional,released_2026_provisional,7059
+2027,919781,Mitchell Owen,Australia,True,All-Rounder,True,1.0,25.25,False,cs_f2c936d7,mitchell owen,1.0,False,25,False,25.25,provisional,released_2026_provisional,19781
+2027,919098,Pyla Avinash,India,False,Batter,False,0.3,26.41,False,ret_pyla_avinash,pyla avinash,0.3,False,26,False,26.41,provisional,released_2026_provisional,19098
+2027,69,Kwena Maphaka,South Africa,True,Bowler,True,0.75,20.69,False,69,kwena maphaka,0.75,False,21,False,20.69,provisional,released_2026_provisional,26663
+2027,59652,Yudhvir Charak,India,False,All-Rounder,False,0.3,29.26,False,59652,yudhvir charak,0.3,False,29,False,29.26,provisional,released_2026_provisional,8580
+2027,923311,Jacob Bethell,England,True,All-Rounder,True,1.0,23.15,False,cs_3c55c703,jacob bethell,1.0,False,23,False,23.15,provisional,released_2026_provisional,23311
+2027,219,Swapnil Singh,India,False,Batter,False,0.3,35.9,False,219,swapnil singh,0.3,False,36,False,35.9,provisional,released_2026_provisional,1701
+2027,904904,Kamindu Mendis,Sri Lanka,True,All-Rounder,True,0.75,28.21,False,cs_08548b13,kamindu mendis,0.75,False,28,False,28.21,provisional,released_2026_provisional,4904
+2027,111,Prashant Veer,India,False,Batter,False,0.3,21.06,False,111,prashant veer,0.3,False,21,False,21.06,provisional,released_2026_provisional,45966
+2027,221,Mangesh Yadav,India,False,Bowler,False,0.3,25.21,False,221,mangesh yadav,0.3,False,25,False,25.21,provisional,released_2026_provisional,36328
+2027,50,Pathum Nissanka,Sri Lanka,True,Batter,True,0.75,28.58,False,50,pathum nissanka,0.75,False,29,False,28.58,provisional,released_2026_provisional,6931
+2027,58019,Tejasvi Singh,India,False,Wicketkeeper,False,0.3,24.66,False,58019,tejasvi singh,0.3,False,25,False,24.66,provisional,released_2026_provisional,58135
+2027,32,Ben Duckett,England,True,Batter,True,1.0,32.16,False,32,ben duckett,1.0,False,32,False,32.16,provisional,released_2026_provisional,2379
+2027,58015,Matthew Short,Australia,True,All-Rounder,True,1.0,31.1,False,58015,matthew short,1.0,False,31,False,31.1,provisional,released_2026_provisional,3727
+2027,272,Naman Tiwari,India,False,Bowler,False,0.3,21.11,False,272,naman tiwari,0.3,False,21,False,21.11,provisional,released_2026_provisional,45965
+2027,80,Ravi Singh,India,False,Batter,False,0.3,25.61,False,80,ravi singh,0.3,False,26,False,25.61,provisional,released_2026_provisional,60700
+2027,247,Luke Wood,England,True,Bowler,True,0.75,31.37,False,247,luke wood,0.75,False,31,False,31.37,provisional,released_2026_provisional,3660
+2027,100,Aman Khan,India,False,Batter,False,0.3,30.06,False,100,aman khan,0.3,False,30,False,30.06,provisional,released_2026_provisional,20894
+2027,203,Satvik Deswal,India,False,Bowler,False,0.3,19.71,False,203,satvik deswal,0.3,False,20,False,19.71,provisional,released_2026_provisional,68280
+2027,15,Amit Kumar,India,False,Bowler,False,0.3,18.11,False,15,amit kumar,0.3,False,18,False,18.11,provisional,released_2026_provisional,23408
+2027,27,Onkar Tarmale,India,False,Bowler,False,0.3,24.31,False,27,onkar tarmale,0.3,False,24,False,24.31,provisional,released_2026_provisional,66513
+2027,149,Daksh Kamra,India,False,Batter,False,0.3,23.91,False,149,daksh kamra,0.3,False,24,False,23.91,provisional,released_2026_provisional,71016
+2027,58018,Prithviraj Yarra,India,False,Bowler,False,0.3,28.82,False,58018,prithviraj yarra,0.3,False,29,False,28.82,provisional,released_2026_provisional,6351
+2027,133,Mayank Rawat,India,False,Batter,False,0.3,27.01,False,133,mayank rawat,0.3,False,27,False,27.01,provisional,released_2026_provisional,6461
+2027,114,Atharva Ankolekar,India,False,Batter,False,0.3,26.22,False,114,atharva ankolekar,0.3,False,26,False,26.22,provisional,released_2026_provisional,7279
+2027,58020,Mohammad Izhar,India,False,Bowler,False,0.3,22.91,False,58020,mohammad izhar,0.3,False,23,False,22.91,provisional,released_2026_provisional,71311
+2027,129,Danish Malewar,India,False,Batter,False,0.3,23.21,False,129,danish malewar,0.3,False,23,False,23.21,provisional,released_2026_provisional,48953
+2027,186,Vishal Nishad,India,False,Bowler,False,0.3,21.71,False,186,vishal nishad,0.3,False,22,False,21.71,provisional,released_2026_provisional,58864
+2027,58021,Pravin Dubey,India,False,Bowler,False,0.3,33.46,False,58021,pravin dubey,0.3,False,33,False,33.46,provisional,released_2026_provisional,2790
+2027,42,Sahil Parakh,India,False,Batter,False,0.3,19.51,False,42,sahil parakh,0.3,False,20,False,19.51,provisional,released_2026_provisional,48575
+2027,75,Vignesh Puthur,India,False,Batter,False,0.3,25.79,False,75,vignesh puthur,0.3,False,26,False,25.79,provisional,released_2026_provisional,48557
+2027,209,Vihaan Malhotra,India,False,Batter,False,0.3,19.96,False,209,vihaan malhotra,0.3,False,20,False,19.96,provisional,released_2026_provisional,43996
+2027,58031,Michael Bracewell,New Zealand,True,All-Rounder,True,1.0,35.84,False,58031,michael bracewell,1.0,False,36,False,35.84,provisional,expected_capped_provisional,6512
+2027,58039,Liam Dawson,England,True,All-Rounder,True,1.0,36.79,False,58039,liam dawson,1.0,False,37,False,36.79,provisional,expected_capped_provisional,722
+2027,58038,Naveen Ul Haq,Afghanistan,True,Bowler,True,1.0,27.23,False,58038,naveen ul haq,1.0,False,27,False,27.23,provisional,expected_capped_provisional,5809
+2027,58037,Alzarri Joseph,West Indies,True,Bowler,True,1.0,30.07,False,58037,alzarri joseph,1.0,False,30,False,30.07,provisional,expected_capped_provisional,3275
+2027,58036,Daniel Lawrence,England,True,All-Rounder,True,1.0,29.43,False,58036,daniel lawrence,1.0,False,29,False,29.43,provisional,expected_capped_provisional,4381
+2027,58034,William Orourke,New Zealand,True,Bowler,True,1.0,,False,58034,william orourke,1.0,False,,True,,provisional,expected_capped_provisional,
+2027,58025,Gus Atkinson,England,True,All-Rounder,True,1.0,28.91,False,58025,gus atkinson,1.0,False,29,False,28.91,provisional,expected_capped_provisional,7008
+2027,58026,Jamie Smith,England,True,Wicketkeeper,True,1.0,26.43,False,58026,jamie smith,1.0,False,26,False,26.43,provisional,expected_capped_provisional,7044
+2027,58030,Sean Abbott,Australia,True,All-Rounder,True,1.0,34.8,False,58030,sean abbott,1.0,False,35,False,34.8,provisional,expected_capped_provisional,1389
+2027,58041,Saqib Mahmood,England,True,Bowler,True,1.0,29.8,False,58041,saqib mahmood,1.0,False,30,False,29.8,provisional,expected_capped_provisional,4499
+2027,58045,Jason Behrendorff,Australia,True,Bowler,True,1.0,36.66,False,58045,jason behrendorff,1.0,False,37,False,36.66,provisional,expected_capped_provisional,2054
+2027,58050,Olly Stone,England,True,Bowler,True,1.0,33.19,False,58050,olly stone,1.0,False,33,False,33.19,provisional,expected_capped_provisional,2321
+2027,58047,Beau Webster,Australia,True,All-Rounder,True,1.0,33.04,False,58047,beau webster,1.0,False,33,False,33.04,provisional,expected_capped_provisional,
+2027,58048,Roston Chase,West Indies,True,All-Rounder,True,1.0,34.74,False,58048,roston chase,1.0,False,35,False,34.74,provisional,expected_capped_provisional,2687
+2027,58051,Kyle Verreynne,Overseas,True,Wicketkeeper,True,1.0,29.6,False,58051,kyle verreynne,1.0,False,30,False,29.6,provisional,expected_capped_provisional,
+2027,256,George Linde,South Africa,True,All-Rounder,True,1.0,35.03,False,256,george linde,1.0,False,35,False,35.03,provisional,expected_capped_provisional,4229
+2027,58058,Mohammad Waqar Salamkheil,Afghanistan,True,Bowler,True,1.0,,False,58058,mohammad waqar salamkheil,1.0,False,,True,,provisional,expected_capped_provisional,
+2027,58052,Wiaan Mulder,South Africa,True,All-Rounder,True,1.0,28.82,False,58052,wiaan mulder,1.0,False,29,False,28.82,provisional,expected_capped_provisional,4779
+2027,58063,Joshua Tongue,England,True,Bowler,True,1.0,29.08,False,58063,joshua tongue,1.0,False,29,False,29.08,provisional,expected_capped_provisional,6196
+2027,58060,William Sutherland,Australia,True,All-Rounder,True,1.0,,False,58060,william sutherland,1.0,False,,True,,provisional,expected_capped_provisional,
+2027,58057,Kusal Perera,Sri Lanka,True,Wicketkeeper,True,1.0,36.33,False,58057,kusal perera,1.0,False,36,False,36.33,provisional,expected_capped_provisional,1481
+2027,58055,Reeza Hendricks,South Africa,True,Batter,True,1.0,37.34,False,58055,reeza hendricks,1.0,False,37,False,37.34,provisional,expected_capped_provisional,768
+2027,58084,Matthew Potts,England,True,Bowler,True,0.75,28.13,False,58084,matthew potts,0.75,False,28,False,28.13,provisional,expected_capped_provisional,6926
+2027,58067,Sediqullah Atal,Afghanistan,True,Batter,True,0.75,25.34,False,58067,sediqullah atal,0.75,False,25,False,25.34,provisional,expected_capped_provisional,8647
+2027,58068,Ackeem Auguste,West Indies,True,Batter,True,0.75,23.26,False,58068,ackeem auguste,0.75,False,23,False,23.26,provisional,expected_capped_provisional,15551
+2027,58069,Tim Robinson,New Zealand,True,Batter,True,0.75,,False,58069,tim robinson,0.75,False,,True,,provisional,expected_capped_provisional,28967
+2027,58070,Benjamin McDermott,Australia,True,Wicketkeeper,True,0.75,,False,58070,benjamin mcdermott,0.75,False,,True,,provisional,expected_capped_provisional,3539
+2027,58073,Qais Ahmad,Afghanistan,True,Bowler,True,0.75,26.34,False,58073,qais ahmad,0.75,False,26,False,26.34,provisional,expected_capped_provisional,6436
+2027,58075,Viyaskanth Vijayakanth,Sri Lanka,True,Bowler,True,0.75,,False,58075,viyaskanth vijayakanth,0.75,False,,True,,provisional,expected_capped_provisional,19315
+2027,30,Rehan Ahmed,England,True,Batter,True,0.75,22.34,False,30,rehan ahmed,0.75,False,22,False,22.34,provisional,expected_capped_provisional,24475
+2027,58077,Taskin Ahmed,Bangladesh,True,Bowler,True,0.75,31.7,False,58077,taskin ahmed,0.75,False,32,False,31.7,provisional,expected_capped_provisional,2681
+2027,58078,Shamar Joseph,West Indies,True,Bowler,True,0.75,27.29,False,58078,shamar joseph,0.75,False,27,False,27.29,provisional,expected_capped_provisional,47050
+2027,58079,Muhammad Abbas,New Zealand,True,All-Rounder,True,0.75,23.05,False,58079,muhammad abbas,0.75,False,23,False,23.05,provisional,expected_capped_provisional,
+2027,58080,George Garton,England,True,All-Rounder,True,0.75,29.67,False,58080,george garton,0.75,False,30,False,29.67,provisional,expected_capped_provisional,4826
+2027,58082,Dunith Wellalage,Sri Lanka,True,All-Rounder,True,0.75,23.93,False,58082,dunith wellalage,0.75,False,24,False,23.93,provisional,expected_capped_provisional,7052
+2027,58083,Tanzim Hasan Sakib,Bangladesh,True,Bowler,True,0.75,24.16,False,58083,tanzim hasan sakib,0.75,False,24,False,24.16,provisional,expected_capped_provisional,7905
+2027,58085,Nahid Rana,Bangladesh,True,Bowler,True,0.75,24.21,False,58085,nahid rana,0.75,False,24,False,24.21,provisional,expected_capped_provisional,37939
+2027,58087,Wesley Agar,Australia,True,Bowler,True,0.75,29.86,False,58087,wesley agar,0.75,False,30,False,29.86,provisional,expected_capped_provisional,
+2027,58088,Binura Fernando,Sri Lanka,True,Bowler,True,0.75,31.43,False,58088,binura fernando,0.75,False,31,False,31.43,provisional,expected_capped_provisional,3664
+2027,58089,Md Shoriful Islam,Bangladesh,True,Bowler,True,0.75,,False,58089,md shoriful islam,0.75,False,,True,,provisional,expected_capped_provisional,7344
+2027,58090,Joshua Little,Ireland,True,Bowler,True,0.75,27.12,False,58090,joshua little,0.75,False,27,False,27.12,provisional,expected_capped_provisional,4807
+2027,58091,Obed McCoy,West Indies,True,Bowler,True,0.75,29.95,False,58091,obed mccoy,0.75,False,30,False,29.95,provisional,expected_capped_provisional,4837
+2027,58093,Eathan Bosch,South Africa,True,All-Rounder,True,0.75,28.64,False,58093,eathan bosch,0.75,False,29,False,28.64,provisional,expected_capped_provisional,6402
+2027,58094,Chris Green,Australia,True,All-Rounder,True,0.75,33.21,False,58094,chris green,0.75,False,33,False,33.21,provisional,expected_capped_provisional,4221
+2027,151,Blessing Muzarabani,Zimbabwe,True,Bowler,True,0.75,30.2,False,151,blessing muzarabani,0.75,False,30,False,30.2,provisional,expected_capped_provisional,6523
+2027,58065,K.S. Bharat,India,False,Wicketkeeper,True,0.75,33.2,False,58065,k s bharat,0.75,False,33,False,33.2,provisional,expected_capped_provisional,2860
+2027,58072,Chetan Sakariya,India,False,Bowler,True,0.75,28.8,False,58072,chetan sakariya,0.75,False,29,False,28.8,provisional,expected_capped_provisional,6772
+2027,163,Navdeep Saini,India,False,Bowler,True,0.75,34.06,False,163,navdeep saini,0.75,False,34,False,34.06,provisional,expected_capped_provisional,4288
+2027,58116,Tushar Raheja,India,False,Wicketkeeper,False,0.3,25.81,False,58116,tushar raheja,0.3,False,26,False,25.81,provisional,excel_domestic_uncapped,6966
+2027,59396,Narayan Jagadeesan,India,False,Wicketkeeper,False,0.3,31.01,False,59396,narayan jagadeesan,0.3,False,31,False,31.01,provisional,excel_domestic_uncapped,5608
+2027,943985,Kartik Sharma,India,False,Wicketkeeper,False,0.3,25.14,False,rr_43985,kartik sharma,0.3,False,25,False,25.14,provisional,excel_domestic_uncapped,43985
+2027,58169,Hardik Tamore,India,False,Wicketkeeper,False,0.3,29.16,False,58169,hardik tamore,0.3,False,29,False,29.16,provisional,excel_domestic_uncapped,19982
+2027,166,Luvnith Sisodia,India,False,Wicketkeeper,False,0.3,26.92,False,166,luvnith sisodia,0.3,False,27,False,26.92,provisional,excel_domestic_uncapped,7134
+2027,59962,Prasad Pawar,India,False,Wicketkeeper,False,0.3,31.91,False,59962,prasad pawar,0.3,False,32,False,31.91,provisional,excel_domestic_uncapped,37732
+2027,59657,Harvik Desai,India,False,Wicketkeeper,False,0.3,27.2,False,59657,harvik desai,0.3,False,27,False,27.2,provisional,excel_domestic_uncapped,6488
+2027,58115,Vansh Bedi,India,False,Wicketkeeper,False,0.3,24.01,False,58115,vansh bedi,0.3,False,24,False,24.01,provisional,excel_domestic_uncapped,49670
+2027,59835,Anmol Malhotra,India,False,Wicketkeeper,False,0.3,31.01,False,59835,anmol malhotra,0.3,False,31,False,31.01,provisional,excel_domestic_uncapped,8096
+2027,59426,Baba Indrajith,India,False,Wicketkeeper,False,0.3,32.44,False,59426,baba indrajith,0.3,False,32,False,32.44,provisional,excel_domestic_uncapped,3451
+2027,58166,Siddharth Joon,India,False,Wicketkeeper,False,0.3,20.31,False,58166,siddharth joon,0.3,False,20,False,20.31,provisional,excel_domestic_uncapped,68303
+2027,905676,Suresh Lokeshwar,India,False,Wicketkeeper,False,0.3,28.79,False,rr_5676,suresh lokeshwar,0.3,False,29,False,28.79,provisional,excel_domestic_uncapped,5676
+2027,58135,Yashvardhan Dalal,India,False,Wicketkeeper,False,0.3,26.91,False,58135,yashvardhan dalal,0.3,False,27,False,26.91,provisional,excel_domestic_uncapped,63243
+2027,58167,Bipin Saurabh,India,False,Wicketkeeper,False,0.3,27.11,False,58167,bipin saurabh,0.3,False,27,False,27.11,provisional,excel_domestic_uncapped,21029
+2027,958424,Krish Yadav,India,False,Wicketkeeper,False,0.3,23.09,False,rr_58424,krish yadav,0.3,False,23,False,23.09,provisional,excel_domestic_uncapped,58424
+2027,905626,Adithya Ganesh,India,False,Wicketkeeper,False,0.3,35.19,False,rr_5626,adithya ganesh,0.3,False,35,False,35.19,provisional,excel_domestic_uncapped,5626
+2027,933514,Sumit Ghadigarkar,India,False,Wicketkeeper,False,0.3,34.68,False,rr_33514,sumit ghadigarkar,0.3,False,35,False,34.68,provisional,excel_domestic_uncapped,33514
+2027,907560,Mandar Bhandari,India,False,Wicketkeeper,False,0.3,32.5,False,rr_7560,mandar bhandari,0.3,False,32,False,32.5,provisional,excel_domestic_uncapped,7560
+2027,59627,Nikhil Naik,India,False,Wicketkeeper,False,0.3,32.1,False,59627,nikhil naik,0.3,False,32,False,32.1,provisional,excel_domestic_uncapped,3533
+2027,901609,G Khera,India,False,Wicketkeeper,False,0.3,35.53,False,rr_1609,g khera,0.3,False,36,False,35.53,provisional,excel_domestic_uncapped,1609
+2027,927958,Sachin Yadav,India,False,Wicketkeeper,False,0.3,32.69,False,rr_27958,sachin yadav,0.3,False,33,False,32.69,provisional,excel_domestic_uncapped,27958
+2027,59956,Mohit Ahlawat,India,False,Wicketkeeper,False,0.3,30.98,False,59956,mohit ahlawat,0.3,False,31,False,30.98,provisional,excel_domestic_uncapped,4614
+2027,59838,Mitesh Patel,India,False,Wicketkeeper,False,0.3,29.59,False,59838,mitesh patel,0.3,False,30,False,29.59,provisional,excel_domestic_uncapped,6418
+2027,970870,Vaibhav S Kalta,India,False,Wicketkeeper,False,0.3,24.12,False,rr_70870,vaibhav s kalta,0.3,False,24,False,24.12,provisional,excel_domestic_uncapped,70870
+2027,931707,Rithik S,India,False,Wicketkeeper,False,0.3,24.83,False,rr_31707,rithik s,0.3,False,25,False,24.83,provisional,excel_domestic_uncapped,31707
+2027,58107,Anmolpreet Singh,India,False,All-Rounder,False,0.3,28.72,False,58107,anmolpreet singh,0.3,False,29,False,28.72,provisional,excel_domestic_uncapped,4817
+2027,58113,Sanvir Singh,India,False,All-Rounder,False,0.3,30.18,False,58113,sanvir singh,0.3,False,30,False,30.18,provisional,excel_domestic_uncapped,7304
+2027,59650,Baba Aparajith,India,False,All-Rounder,False,0.3,32.44,False,59650,baba aparajith,0.3,False,32,False,32.44,provisional,excel_domestic_uncapped,2415
+2027,907540,Jonty Sidhu,India,False,All-Rounder,False,0.3,29.02,False,rr_7540,jonty sidhu,0.3,False,29,False,29.02,provisional,excel_domestic_uncapped,7540
+2027,920023,Karan Sharma,India,False,All-Rounder,False,0.3,28.13,False,cs_39ed0d2f,karan sharma,0.3,False,28,False,28.13,provisional,excel_domestic_uncapped,20023
+2027,902854,Manisankar Murasingh,India,False,All-Rounder,False,0.3,33.95,False,rr_2854,manisankar murasingh,0.3,False,34,False,33.95,provisional,excel_domestic_uncapped,2854
+2027,58129,Saira Patil,India,False,All-Rounder,False,0.3,30.12,False,58129,saira patil,0.3,False,30,False,30.12,provisional,excel_domestic_uncapped,20228
+2027,59794,R Sonu Yadav,India,False,All-Rounder,False,0.3,27.1,False,59794,r sonu yadav,0.3,False,27,False,27.1,provisional,excel_domestic_uncapped,5680
+2027,919977,Sakibul Gani,India,False,All-Rounder,False,0.3,27.29,False,rr_19977,sakibul gani,0.3,False,27,False,27.29,provisional,excel_domestic_uncapped,19977
+2027,59452,Prerak Mankad,India,False,All-Rounder,False,0.3,32.65,False,59452,prerak mankad,0.3,False,33,False,32.65,provisional,excel_domestic_uncapped,5029
+2027,58220,Sunny Sandhu,India,False,All-Rounder,False,0.3,23.21,False,58220,sunny sandhu,0.3,False,23,False,23.21,provisional,excel_domestic_uncapped,31706
+2027,956550,Arjun Rajput,India,False,All-Rounder,False,0.3,19.23,False,rr_56550,arjun rajput,0.3,False,19,False,19.23,provisional,excel_domestic_uncapped,56550
+2027,59749,Dev Lakra,India,False,All-Rounder,False,0.3,23.51,False,59749,dev lakra,0.3,False,24,False,23.51,provisional,excel_domestic_uncapped,27961
+2027,58201,Sanjay Yadav,India,False,All-Rounder,False,0.3,31.6,False,58201,sanjay yadav,0.3,False,32,False,31.6,provisional,excel_domestic_uncapped,5665
+2027,944178,Shahbaz Sandhu,India,False,All-Rounder,False,0.3,25.75,False,rr_44178,shahbaz sandhu,0.3,False,26,False,25.75,provisional,excel_domestic_uncapped,44178
+2027,943955,Harjas Tandon,India,False,All-Rounder,False,0.3,23.86,False,rr_43955,harjas tandon,0.3,False,24,False,23.86,provisional,excel_domestic_uncapped,43955
+2027,942820,Rohan Damle,India,False,All-Rounder,False,0.3,,False,rr_42820,rohan damle,0.3,False,,True,,provisional,excel_domestic_uncapped,42820
+2027,908224,Siddhesh Veer,India,False,All-Rounder,False,0.3,25.82,False,rr_8224,siddhesh veer,0.3,False,26,False,25.82,provisional,excel_domestic_uncapped,8224
+2027,902823,Sohrab Dhaliwal,India,False,All-Rounder,False,0.3,35.08,False,rr_2823,sohrab dhaliwal,0.3,False,35,False,35.08,provisional,excel_domestic_uncapped,2823
+2027,59736,Azim Kazi,India,False,All-Rounder,False,0.3,33.17,False,59736,azim kazi,0.3,False,33,False,33.17,provisional,excel_domestic_uncapped,7476
+2027,906790,Divyang Himganekar,India,False,All-Rounder,False,0.3,33.17,False,rr_6790,divyang himganekar,0.3,False,33,False,33.17,provisional,excel_domestic_uncapped,6790
+2027,59872,Shivam Chaudhary,India,False,All-Rounder,False,0.3,29.37,False,59872,shivam chaudhary,0.3,False,29,False,29.37,provisional,excel_domestic_uncapped,6426
+2027,935886,Gaurav Chaudhary,India,False,All-Rounder,False,0.3,28.13,False,rr_35886,gaurav chaudhary,0.3,False,28,False,28.13,provisional,excel_domestic_uncapped,35886
+2027,58131,Harsh Tyagi,India,False,All-Rounder,False,0.3,26.98,False,58131,harsh tyagi,0.3,False,27,False,26.98,provisional,excel_domestic_uncapped,6452
+2027,920730,Yash Kshirsagar,India,False,All-Rounder,False,0.3,28.0,False,rr_20730,yash kshirsagar,0.3,False,28,False,28.0,provisional,excel_domestic_uncapped,20730
+2027,906491,Mohit Jangra,India,False,All-Rounder,False,0.3,27.22,False,rr_6491,mohit jangra,0.3,False,27,False,27.22,provisional,excel_domestic_uncapped,6491
+2027,908266,Sumit Kumar,India,False,All-Rounder,False,0.3,27.68,False,rr_8266,sumit kumar,0.3,False,28,False,27.68,provisional,excel_domestic_uncapped,8266
+2027,919984,Vaibhav Kandpal,India,False,All-Rounder,False,0.3,26.91,False,rr_19984,vaibhav kandpal,0.3,False,27,False,26.91,provisional,excel_domestic_uncapped,19984
+2027,919700,Prince Yadav,India,False,All-Rounder,False,0.3,28.95,False,rr_19700,prince yadav,0.3,False,29,False,28.95,provisional,excel_domestic_uncapped,19700
+2027,943909,Madhav Pathania,India,False,All-Rounder,False,0.3,26.2,False,rr_43909,madhav pathania,0.3,False,26,False,26.2,provisional,excel_domestic_uncapped,43909
+2027,59961,Darshan Misal,India,False,All-Rounder,False,0.3,34.26,False,59961,darshan misal,0.3,False,34,False,34.26,provisional,excel_domestic_uncapped,4153
+2027,58219,Ninad Rathva,India,False,All-Rounder,False,0.3,27.77,False,58219,ninad rathva,0.3,False,28,False,27.77,provisional,excel_domestic_uncapped,6455
+2027,58267,Prerit Dutta,India,False,All-Rounder,False,0.3,28.21,False,58267,prerit dutta,0.3,False,28,False,28.21,provisional,excel_domestic_uncapped,27971
+2027,906406,Akash Parkar,India,False,All-Rounder,False,0.3,32.57,False,rr_6406,akash parkar,0.3,False,33,False,32.57,provisional,excel_domestic_uncapped,6406
+2027,906462,U Mukilesh,India,False,All-Rounder,False,0.3,,False,rr_6462,u mukilesh,0.3,False,,True,,provisional,excel_domestic_uncapped,6462
+2027,903781,M Mohammed,India,False,All-Rounder,False,0.3,35.04,False,rr_3781,m mohammed,0.3,False,35,False,35.04,provisional,excel_domestic_uncapped,3781
+2027,59829,Hari Nishaanth,India,False,All-Rounder,False,0.3,30.31,False,59829,hari nishaanth,0.3,False,30,False,30.31,provisional,excel_domestic_uncapped,5668
+2027,904543,Jagatheesan Kousik,India,False,All-Rounder,False,0.3,31.57,False,rr_4543,jagatheesan kousik,0.3,False,32,False,31.57,provisional,excel_domestic_uncapped,4543
+2027,943919,Aryan Yadav,India,False,All-Rounder,False,0.3,18.67,False,rr_43919,aryan yadav,0.3,False,19,False,18.67,provisional,excel_domestic_uncapped,43919
+2027,943924,Sukhdeep Bajwa,India,False,All-Rounder,False,0.3,26.1,False,rr_43924,sukhdeep bajwa,0.3,False,26,False,26.1,provisional,excel_domestic_uncapped,43924
+2027,59899,Arjun Rapria,India,False,All-Rounder,False,0.3,26.91,False,59899,arjun rapria,0.3,False,27,False,26.91,provisional,excel_domestic_uncapped,68319
+2027,59897,Deepraj Gaonkar,India,False,All-Rounder,False,0.3,28.7,False,59897,deepraj gaonkar,0.3,False,29,False,28.7,provisional,excel_domestic_uncapped,5972
+2027,906592,Daryl Ferrario,India,False,All-Rounder,False,0.3,28.61,False,rr_6592,daryl ferrario,0.3,False,29,False,28.61,provisional,excel_domestic_uncapped,6592
+2027,946003,Kritagya Singh,India,False,All-Rounder,False,0.3,26.22,False,rr_46003,kritagya singh,0.3,False,26,False,26.22,provisional,excel_domestic_uncapped,46003
+2027,905681,Rajkumar Ravichandran,India,False,All-Rounder,False,0.3,33.23,False,rr_5681,rajkumar ravichandran,0.3,False,33,False,33.23,provisional,excel_domestic_uncapped,5681
+2027,905650,S Harish Kumar,India,False,All-Rounder,False,0.3,,False,rr_5650,s harish kumar,0.3,False,,True,,provisional,excel_domestic_uncapped,5650
+2027,59791,Abdul Basith,India,False,All-Rounder,False,0.3,28.21,False,59791,abdul basith,0.3,False,28,False,28.21,provisional,excel_domestic_uncapped,20802
+2027,931696,Karthick Manikandan V S,India,False,All-Rounder,False,0.3,21.9,False,rr_31696,karthick manikandan v s,0.3,False,22,False,21.9,provisional,excel_domestic_uncapped,31696
+2027,905739,Rajendran Vivek,India,False,All-Rounder,False,0.3,35.52,False,rr_5739,rajendran vivek,0.3,False,36,False,35.52,provisional,excel_domestic_uncapped,5739
+2027,58110,Tanush Kotian,India,False,All-Rounder,False,0.3,28.17,False,58110,tanush kotian,0.3,False,28,False,28.17,provisional,excel_domestic_uncapped,6486
+2027,58251,Mayank Gusain,India,False,All-Rounder,False,0.3,25.21,False,58251,mayank gusain,0.3,False,25,False,25.21,provisional,excel_domestic_uncapped,58184
+2027,958427,Yug Gupta,India,False,All-Rounder,False,0.3,,False,rr_58427,yug gupta,0.3,False,,True,,provisional,excel_domestic_uncapped,58427
+2027,58194,Karan Lal,India,False,All-Rounder,False,0.3,26.16,False,58194,karan lal,0.3,False,26,False,26.16,provisional,excel_domestic_uncapped,7899
+2027,59882,Avneesh Sudha,India,False,All-Rounder,False,0.3,25.11,False,59882,avneesh sudha,0.3,False,25,False,25.11,provisional,excel_domestic_uncapped,7607
+2027,58283,Parikshit Valsangkar,India,False,All-Rounder,False,0.3,31.81,False,58283,parikshit valsangkar,0.3,False,32,False,31.81,provisional,excel_domestic_uncapped,6691
+2027,58105,Yash Dhull,India,False,Batter,False,0.3,24.1,False,58105,yash dhull,0.3,False,24,False,24.1,provisional,excel_domestic_uncapped,26909
+2027,908752,Ankit Kumar,India,False,Batter,False,0.3,29.12,False,rr_8752,ankit kumar,0.3,False,29,False,29.12,provisional,excel_domestic_uncapped,8752
+2027,926819,Uday Saharan,India,False,Batter,False,0.3,22.27,False,rr_26819,uday saharan,0.3,False,22,False,22.27,provisional,excel_domestic_uncapped,26819
+2027,923461,Amith VP,India,False,Batter,False,0.3,24.24,False,rr_23461,amith vp,0.3,False,24,False,24.24,provisional,excel_domestic_uncapped,23461
+2027,58288,Swastik Chikara,India,False,Batter,False,0.3,,False,58288,swastik chikara,0.3,False,,True,,provisional,excel_domestic_uncapped,45989
+2027,942631,Sachin B,India,False,Batter,False,0.3,23.3,False,rr_42631,sachin b,0.3,False,23,False,23.3,provisional,excel_domestic_uncapped,42631
+2027,58123,Rohan Kunnummal,India,False,Batter,False,0.3,28.6,False,58123,rohan kunnummal,0.3,False,29,False,28.6,provisional,excel_domestic_uncapped,5957
+2027,59789,Shivam Singh,India,False,Batter,False,0.3,31.01,False,59789,shivam singh,0.3,False,31,False,31.01,provisional,excel_domestic_uncapped,43774
+2027,938644,Jay Jain,India,False,Batter,False,0.3,23.87,False,rr_38644,jay jain,0.3,False,24,False,23.87,provisional,excel_domestic_uncapped,38644
+2027,58222,Siddarth Yadav,India,False,Batter,False,0.3,23.31,False,58222,siddarth yadav,0.3,False,23,False,23.31,provisional,excel_domestic_uncapped,26831
+2027,58290,Virat Singh,India,False,Batter,False,0.3,29.02,False,58290,virat singh,0.3,False,29,False,29.02,provisional,excel_domestic_uncapped,4118
+2027,59909,Divyansh Joshi,India,False,Batter,False,0.3,25.21,False,59909,divyansh joshi,0.3,False,25,False,25.21,provisional,excel_domestic_uncapped,26882
+2027,58155,Adarsh Singh,India,False,Batter,False,0.3,21.03,False,58155,adarsh singh,0.3,False,21,False,21.03,provisional,excel_domestic_uncapped,51078
+2027,58104,Aarya Desai,India,False,Batter,False,0.3,23.71,False,58104,aarya desai,0.3,False,24,False,23.71,provisional,excel_domestic_uncapped,39672
+2027,939129,Rugved More,India,False,Batter,False,0.3,24.8,False,rr_39129,rugved more,0.3,False,25,False,24.8,provisional,excel_domestic_uncapped,39129
+2027,903241,Ankit Bawane,India,False,Batter,False,0.3,34.0,False,rr_3241,ankit bawane,0.3,False,34,False,34.0,provisional,excel_domestic_uncapped,3241
+2027,945993,Rituraj Sharma,India,False,Batter,False,0.3,24.05,False,rr_45993,rituraj sharma,0.3,False,24,False,24.05,provisional,excel_domestic_uncapped,45993
+2027,59428,Abhijeet Tomar,India,False,Batter,False,0.3,31.76,False,59428,abhijeet tomar,0.3,False,32,False,31.76,provisional,excel_domestic_uncapped,7498
+2027,58291,Abhimanyu Easwaran,India,False,Batter,False,0.3,31.28,False,58291,abhimanyu easwaran,0.3,False,31,False,31.28,provisional,excel_domestic_uncapped,3463
+2027,59853,Madhav Kaushik,India,False,Batter,False,0.3,28.95,False,59853,madhav kaushik,0.3,False,29,False,28.95,provisional,excel_domestic_uncapped,7488
+2027,920020,Abhishek Goswami,India,False,Batter,False,0.3,29.11,False,rr_20020,abhishek goswami,0.3,False,29,False,29.11,provisional,excel_domestic_uncapped,20020
+2027,948555,Andre Siddharth,India,False,Batter,False,0.3,20.3,False,rr_48555,andre siddharth,0.3,False,20,False,20.3,provisional,excel_domestic_uncapped,48555
+2027,931520,Suved Parkar,India,False,Batter,False,0.3,25.69,False,rr_31520,suved parkar,0.3,False,26,False,25.69,provisional,excel_domestic_uncapped,31520
+2027,919141,M Hemanth Reddy,India,False,Batter,False,0.3,24.13,False,rr_19141,m hemanth reddy,0.3,False,24,False,24.13,provisional,excel_domestic_uncapped,19141
+2027,58255,Arpit Rana,India,False,Batter,False,0.3,23.11,False,58255,arpit rana,0.3,False,23,False,23.11,provisional,excel_domestic_uncapped,48892
+2027,58125,Salman Nizar,India,False,Batter,False,0.3,29.46,False,58125,salman nizar,0.3,False,29,False,29.46,provisional,excel_domestic_uncapped,6554
+2027,58151,Qamran Iqbal,India,False,Batter,False,0.3,25.16,False,58151,qamran iqbal,0.3,False,25,False,25.16,provisional,excel_domestic_uncapped,7256
+2027,947872,Anmol Sharma,India,False,Batter,False,0.3,26.02,False,rr_47872,anmol sharma,0.3,False,26,False,26.02,provisional,excel_domestic_uncapped,47872
+2027,942866,Om Bhosale,India,False,Batter,False,0.3,27.06,False,rr_42866,om bhosale,0.3,False,27,False,27.06,provisional,excel_domestic_uncapped,42866
+2027,58132,Ricky Bhui,India,False,Batter,False,0.3,30.21,False,58132,ricky bhui,0.3,False,30,False,30.21,provisional,excel_domestic_uncapped,3651
+2027,958185,Sanat Sangwan,India,False,Batter,False,0.3,26.28,False,rr_58185,sanat sangwan,0.3,False,26,False,26.28,provisional,excel_domestic_uncapped,58185
+2027,957070,S D N V Prasad,India,False,Batter,False,0.3,23.12,False,rr_57070,s d n v prasad,0.3,False,23,False,23.12,provisional,excel_domestic_uncapped,57070
+2027,934044,Kuwar Pathak,India,False,Batter,False,0.3,28.06,False,rr_34044,kuwar pathak,0.3,False,28,False,28.06,provisional,excel_domestic_uncapped,34044
+2027,943931,Abhy Chaudhary,India,False,Batter,False,0.3,24.47,False,rr_43931,abhy chaudhary,0.3,False,24,False,24.47,provisional,excel_domestic_uncapped,43931
+2027,906791,Atharva Kale,India,False,Batter,False,0.3,27.24,False,rr_6791,atharva kale,0.3,False,27,False,27.24,provisional,excel_domestic_uncapped,6791
+2027,58297,Tanmay Agarwal,India,False,Batter,False,0.3,31.62,False,58297,tanmay agarwal,0.3,False,32,False,31.62,provisional,excel_domestic_uncapped,4278
+2027,943903,Ansul Chaudhary,India,False,Batter,False,0.3,26.02,False,rr_43903,ansul chaudhary,0.3,False,26,False,26.02,provisional,excel_domestic_uncapped,43903
+2027,904069,Rohan Kadam,India,False,Batter,False,0.3,32.45,False,rr_4069,rohan kadam,0.3,False,32,False,32.45,provisional,excel_domestic_uncapped,4069
+2027,58270,Ishan Mulchandani,India,False,Batter,False,0.3,26.71,False,58270,ishan mulchandani,0.3,False,27,False,26.71,provisional,excel_domestic_uncapped,52682
+2027,943964,Jaskaranvir Paul,India,False,Batter,False,0.3,23.96,False,rr_43964,jaskaranvir paul,0.3,False,24,False,23.96,provisional,excel_domestic_uncapped,43964
+2027,963809,Gautam Waghela,India,False,Batter,False,0.3,,False,rr_63809,gautam waghela,0.3,False,,True,,provisional,excel_domestic_uncapped,63809
+2027,933520,Pradyumn Saikia,India,False,Batter,False,0.3,23.91,False,rr_33520,pradyumn saikia,0.3,False,24,False,23.91,provisional,excel_domestic_uncapped,33520
+2027,958240,Yash Bhatia,India,False,Batter,False,0.3,25.6,False,rr_58240,yash bhatia,0.3,False,26,False,25.6,provisional,excel_domestic_uncapped,58240
+2027,908159,Shivam Bhambri,India,False,Batter,False,0.3,31.21,False,rr_8159,shivam bhambri,0.3,False,31,False,31.21,provisional,excel_domestic_uncapped,8159
+2027,59862,Akshdeep Nath,India,False,Batter,False,0.3,33.6,False,59862,akshdeep nath,0.3,False,34,False,33.6,provisional,excel_domestic_uncapped,2410
+2027,58150,Ayush Doseja,India,False,Batter,False,0.3,24.31,False,58150,ayush doseja,0.3,False,24,False,24.31,provisional,excel_domestic_uncapped,58178
+2027,906670,Pramod Chandila,India,False,Batter,False,0.3,33.41,False,rr_6670,pramod chandila,0.3,False,33,False,33.41,provisional,excel_domestic_uncapped,6670
+2027,906945,Nidhish Rajagopal,India,False,Batter,False,0.3,26.88,False,rr_6945,nidhish rajagopal,0.3,False,27,False,26.88,provisional,excel_domestic_uncapped,6945
+2027,956185,Tanay Sanghvi,India,False,Bowler,False,0.3,20.51,False,rr_56185,tanay sanghvi,0.3,False,21,False,20.51,provisional,excel_domestic_uncapped,56185
+2027,949684,Divansh Rawat,India,False,Bowler,False,0.3,21.24,False,rr_49684,divansh rawat,0.3,False,21,False,21.24,provisional,excel_domestic_uncapped,49684
+2027,59954,Aradhya Shukla,India,False,Bowler,False,0.3,22.01,False,59954,aradhya shukla,0.3,False,22,False,22.01,provisional,excel_domestic_uncapped,43948
+2027,58097,Rajvardhan Hangargekar,India,False,Bowler,False,0.3,24.1,False,58097,rajvardhan hangargekar,0.3,False,24,False,24.1,provisional,excel_domestic_uncapped,19998
+2027,931695,K Easwaran,India,False,Bowler,False,0.3,27.36,False,rr_31695,k easwaran,0.3,False,27,False,27.36,provisional,excel_domestic_uncapped,31695
+2027,58141,PV Satyanarayan Raju,India,False,Bowler,False,0.3,27.41,False,58141,pv satyanarayan raju,0.3,False,27,False,27.41,provisional,excel_domestic_uncapped,45381
+2027,906240,M Poiyamozhi,India,False,Bowler,False,0.3,35.5,False,rr_6240,m poiyamozhi,0.3,False,36,False,35.5,provisional,excel_domestic_uncapped,6240
+2027,58292,Tripuresh Singh,India,False,Bowler,False,0.3,24.71,False,58292,tripuresh singh,0.3,False,25,False,24.71,provisional,excel_domestic_uncapped,56811
+2027,905638,Athisayaraj Davidson,India,False,Bowler,False,0.3,34.53,False,rr_5638,athisayaraj davidson,0.3,False,35,False,34.53,provisional,excel_domestic_uncapped,5638
+2027,935878,Sylvester Dsouza,India,False,Bowler,False,0.3,27.99,False,rr_35878,sylvester dsouza,0.3,False,28,False,27.99,provisional,excel_domestic_uncapped,35878
+2027,58171,Money Grewal,India,False,Bowler,False,0.3,26.21,False,58171,money grewal,0.3,False,26,False,26.21,provisional,excel_domestic_uncapped,58422
+2027,59968,Sachin Bhosale,India,False,Bowler,False,0.3,28.91,False,59968,sachin bhosale,0.3,False,29,False,28.91,provisional,excel_domestic_uncapped,38640
+2027,58170,Sayan Ghosh,India,False,Bowler,False,0.3,34.25,False,58170,sayan ghosh,0.3,False,34,False,34.25,provisional,excel_domestic_uncapped,5988
+2027,905670,R Silambarasan,India,False,Bowler,False,0.3,33.78,False,rr_5670,r silambarasan,0.3,False,34,False,33.78,provisional,excel_domestic_uncapped,5670
+2027,958164,Rajneesh Dadar,India,False,Bowler,False,0.3,23.27,False,rr_58164,rajneesh dadar,0.3,False,23,False,23.27,provisional,excel_domestic_uncapped,58164
+2027,59609,Lukman Meriwala,India,False,Bowler,False,0.3,35.01,False,59609,lukman meriwala,0.3,False,35,False,35.01,provisional,excel_domestic_uncapped,3758
+2027,58208,Ishan Porel,India,False,Bowler,False,0.3,28.28,False,58208,ishan porel,0.3,False,28,False,28.28,provisional,excel_domestic_uncapped,6048
+2027,905969,Telukupalli Teja,India,False,Bowler,False,0.3,32.16,False,rr_5969,telukupalli teja,0.3,False,32,False,32.16,provisional,excel_domestic_uncapped,5969
+2027,58159,L Manvanth Kumar,India,False,Bowler,False,0.3,22.91,False,58159,l manvanth kumar,0.3,False,23,False,22.91,provisional,excel_domestic_uncapped,44491
+2027,906328,Lavish Kaushal,India,False,Bowler,False,0.3,,False,rr_6328,lavish kaushal,0.3,False,,True,,provisional,excel_domestic_uncapped,6328
+2027,58286,Chama Milind,India,False,Bowler,False,0.3,32.28,False,58286,chama milind,0.3,False,32,False,32.28,provisional,excel_domestic_uncapped,3479
+2027,59889,Atal Bihari Rai,India,False,Bowler,False,0.3,27.41,False,59889,atal bihari rai,0.3,False,27,False,27.41,provisional,excel_domestic_uncapped,26885
+2027,905951,Pradeep Dadhe,India,False,Bowler,False,0.3,32.26,False,rr_5951,pradeep dadhe,0.3,False,32,False,32.26,provisional,excel_domestic_uncapped,5951
+2027,931704,Ajay K Krishna,India,False,Bowler,False,0.3,29.92,False,rr_31704,ajay k krishna,0.3,False,30,False,29.92,provisional,excel_domestic_uncapped,31704
+2027,908094,Vipul Krishna,India,False,Bowler,False,0.3,25.85,False,rr_8094,vipul krishna,0.3,False,26,False,25.85,provisional,excel_domestic_uncapped,8094
+2027,945980,Rishabh Rajput,India,False,Bowler,False,0.3,,False,rr_45980,rishabh rajput,0.3,False,,True,,provisional,excel_domestic_uncapped,45980
+2027,906975,Divakar R,India,False,Bowler,False,0.3,,False,rr_6975,divakar r,0.3,False,,True,,provisional,excel_domestic_uncapped,6975
+2027,905687,L Kiran Akash,India,False,Bowler,False,0.3,,False,rr_5687,l kiran akash,0.3,False,,True,,provisional,excel_domestic_uncapped,5687
+2027,906238,K Deeban Lingesh,India,False,Bowler,False,0.3,,False,rr_6238,k deeban lingesh,0.3,False,,True,,provisional,excel_domestic_uncapped,6238
+2027,58173,Sunil Kumar,India,False,Bowler,False,0.3,29.21,False,58173,sunil kumar,0.3,False,29,False,29.21,provisional,excel_domestic_uncapped,45952
+2027,58139,Vijay Kumar,India,False,Bowler,False,0.3,21.01,False,58139,vijay kumar,0.3,False,21,False,21.01,provisional,excel_domestic_uncapped,45962
+2027,942837,Atman Pore,India,False,Bowler,False,0.3,,False,rr_42837,atman pore,0.3,False,,True,,provisional,excel_domestic_uncapped,42837
+2027,59397,KM Asif,India,False,Bowler,False,0.3,33.4,False,59397,km asif,0.3,False,33,False,33.4,provisional,excel_domestic_uncapped,6591
+2027,906684,MD Nidheesh,India,False,Bowler,False,0.3,35.28,False,rr_6684,md nidheesh,0.3,False,35,False,35.28,provisional,excel_domestic_uncapped,6684
+2027,924254,Unnikrishnan Manukrishnan,India,False,Bowler,False,0.3,28.2,False,rr_24254,unnikrishnan manukrishnan,0.3,False,28,False,28.2,provisional,excel_domestic_uncapped,24254
+2027,904256,Cheepurapalli Stephen,India,False,Bowler,False,0.3,33.03,False,rr_4256,cheepurapalli stephen,0.3,False,33,False,33.03,provisional,excel_domestic_uncapped,4256
+2027,958426,Aayush Singh,India,False,Bowler,False,0.3,25.07,False,rr_58426,aayush singh,0.3,False,25,False,25.07,provisional,excel_domestic_uncapped,58426
+2027,958175,Siddhartha Solanki,India,False,Bowler,False,0.3,,False,rr_58175,siddhartha solanki,0.3,False,,True,,provisional,excel_domestic_uncapped,58175
+2027,907492,Kanwar Abhinay,India,False,Bowler,False,0.3,35.5,False,rr_7492,kanwar abhinay,0.3,False,36,False,35.5,provisional,excel_domestic_uncapped,7492
+2027,58206,Rajan Kumar,India,False,Bowler,False,0.3,30.41,False,58206,rajan kumar,0.3,False,30,False,30.41,provisional,excel_domestic_uncapped,34991
+2027,962459,Esakkimuthu A,India,False,Bowler,False,0.3,24.84,False,rr_62459,esakkimuthu a,0.3,False,25,False,24.84,provisional,excel_domestic_uncapped,62459
+2027,59432,Ankit Rajpoot,India,False,Bowler,False,0.3,33.01,False,59432,ankit rajpoot,0.3,False,33,False,33.01,provisional,excel_domestic_uncapped,2869
+2027,942867,Anand Thenge,India,False,Bowler,False,0.3,28.31,False,rr_42867,anand thenge,0.3,False,28,False,28.31,provisional,excel_domestic_uncapped,42867
+2027,112,Kuldip Yadav,India,False,Bowler,False,0.3,30.17,False,112,kuldip yadav,0.3,False,30,False,30.17,provisional,excel_domestic_uncapped,20693
+2027,958160,Shaurya Malik,India,False,Bowler,False,0.3,24.03,False,rr_58160,shaurya malik,0.3,False,24,False,24.03,provisional,excel_domestic_uncapped,58160
+2027,939508,Piyush Salvi,India,False,Bowler,False,0.3,,False,rr_39508,piyush salvi,0.3,False,,True,,provisional,excel_domestic_uncapped,39508
+2027,907326,PP Jaiswal,India,False,Bowler,False,0.3,31.24,False,rr_7326,pp jaiswal,0.3,False,31,False,31.24,provisional,excel_domestic_uncapped,7326
+2027,58233,Emanjot Singh Chahal,India,False,Bowler,False,0.3,22.31,False,58233,emanjot singh chahal,0.3,False,22,False,22.31,provisional,excel_domestic_uncapped,43965
+2027,59635,Satyajeet Bachhav,India,False,Bowler,False,0.3,34.05,False,59635,satyajeet bachhav,0.3,False,34,False,34.05,provisional,excel_domestic_uncapped,6054
+2027,58145,Kartik Chadha,India,False,Bowler,False,0.3,22.41,False,58145,kartik chadha,0.3,False,22,False,22.41,provisional,excel_domestic_uncapped,56559
+2027,58178,Manan Bhardwaj,India,False,Bowler,False,0.3,23.01,False,58178,manan bhardwaj,0.3,False,23,False,23.01,provisional,excel_domestic_uncapped,58172
+2027,58195,Shams Mulani,India,False,Bowler,False,0.3,29.76,False,58195,shams mulani,0.3,False,30,False,29.76,provisional,excel_domestic_uncapped,6697
+2027,58119,Shivam Shukla,India,False,Bowler,False,0.3,31.01,False,58119,shivam shukla,0.3,False,31,False,31.01,provisional,excel_domestic_uncapped,56800
+2027,905621,M Silambarasan,India,False,Bowler,False,0.3,28.28,False,rr_5621,m silambarasan,0.3,False,28,False,28.28,provisional,excel_domestic_uncapped,5621
+2027,58184,Jhatavedh Subramanyan,India,False,Bowler,False,0.3,27.25,False,58184,jhatavedh subramanyan,0.3,False,27,False,27.25,provisional,excel_domestic_uncapped,7197
+2027,58163,Jagadeesha Suchith,India,False,Bowler,False,0.3,32.91,False,58163,jagadeesha suchith,0.3,False,33,False,32.91,provisional,excel_domestic_uncapped,2852
+2027,923462,M Mathivannan,India,False,Bowler,False,0.3,26.58,False,rr_23462,m mathivannan,0.3,False,27,False,26.58,provisional,excel_domestic_uncapped,23462
+2027,58148,Bailapudi Yeswanth,India,False,Bowler,False,0.3,21.71,False,58148,bailapudi yeswanth,0.3,False,22,False,21.71,provisional,excel_domestic_uncapped,57370
+2027,943987,Aryaman Singh,India,False,Bowler,False,0.3,24.63,False,rr_43987,aryaman singh,0.3,False,25,False,24.63,provisional,excel_domestic_uncapped,43987
+2027,953486,Atharva Bhosale,India,False,Bowler,False,0.3,22.48,False,rr_53486,atharva bhosale,0.3,False,22,False,22.48,provisional,excel_domestic_uncapped,53486
+2027,939064,Shreyash Gurav,India,False,Bowler,False,0.3,26.79,False,rr_39064,shreyash gurav,0.3,False,27,False,26.79,provisional,excel_domestic_uncapped,39064
+2027,59622,Saurabh Kumar,India,False,Bowler,False,0.3,33.63,False,59622,saurabh kumar,0.3,False,34,False,33.63,provisional,excel_domestic_uncapped,4709
+2027,939180,Atharva Dakway,India,False,Bowler,False,0.3,23.48,False,rr_39180,atharva dakway,0.3,False,23,False,23.48,provisional,excel_domestic_uncapped,39180
+2027,58179,Shreyash Chavan,India,False,Bowler,False,0.3,,False,58179,shreyash chavan,0.3,False,,True,,provisional,excel_domestic_uncapped,42838
+2027,957004,Sachin Rathi,India,False,Bowler,False,0.3,23.12,False,rr_57004,sachin rathi,0.3,False,23,False,23.12,provisional,excel_domestic_uncapped,57004
+2027,937631,P Vignesh,India,False,Bowler,False,0.3,21.69,False,rr_37631,p vignesh,0.3,False,22,False,21.69,provisional,excel_domestic_uncapped,37631
+2027,944842,Amit Shukla,India,False,Bowler,False,0.3,23.97,False,rr_44842,amit shukla,0.3,False,24,False,23.97,provisional,excel_domestic_uncapped,44842
+2027,939044,Ajay Mishra,India,False,Bowler,False,0.3,31.46,False,rr_39044,ajay mishra,0.3,False,31,False,31.46,provisional,excel_domestic_uncapped,39044
+2027,946280,Vishal Chaudhary,India,False,Bowler,False,0.3,30.55,False,rr_46280,vishal chaudhary,0.3,False,31,False,30.55,provisional,excel_domestic_uncapped,46280
+2027,920017,Parvez Sultan,India,False,Bowler,False,0.3,23.41,False,rr_20017,parvez sultan,0.3,False,23,False,23.41,provisional,excel_domestic_uncapped,20017
+2027,58164,Tanay Thyagarajan,India,False,Bowler,False,0.3,31.09,False,58164,tanay thyagarajan,0.3,False,31,False,31.09,provisional,excel_domestic_uncapped,6654
+2027,904632,Kukna Singh,India,False,Bowler,False,0.3,33.47,False,rr_4632,kukna singh,0.3,False,33,False,33.47,provisional,excel_domestic_uncapped,4632
+2027,938619,Rahul Sawant,India,False,Bowler,False,0.3,,False,rr_38619,rahul sawant,0.3,False,,True,,provisional,excel_domestic_uncapped,38619
+2027,946060,Yash Garg,India,False,Bowler,False,0.3,26.12,False,rr_46060,yash garg,0.3,False,26,False,26.12,provisional,excel_domestic_uncapped,46060
+2027,906414,Aditya Dhumal,India,False,Bowler,False,0.3,,False,rr_6414,aditya dhumal,0.3,False,,True,,provisional,excel_domestic_uncapped,6414
+2027,58282,Shiva Singh,India,False,Bowler,False,0.3,27.17,False,58282,shiva singh,0.3,False,27,False,27.17,provisional,excel_domestic_uncapped,6463
+2027,58278,Akshu Bajwa,India,False,Bowler,False,0.3,21.01,False,58278,akshu bajwa,0.3,False,21,False,21.01,provisional,excel_domestic_uncapped,58743

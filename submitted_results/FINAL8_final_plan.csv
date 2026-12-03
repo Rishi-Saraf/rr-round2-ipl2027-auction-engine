@@ -1,0 +1,7 @@
+pid,player,s2_role,overseas,gap_bowler,base_cr,last_contract_cr,p_sold,q25,q50,q75,expected_price_cr,walk_away_cr,lens_fit,lens_quality,lens_market,exp_gain_pts,alt_1,alt_2,walk_away_rule
+1071,Jaydev Unadkat,PACE-D,False,True,1.0,1.0,0.41,1.0,1.0,1.5,3.0,3.0,0.903,0.781,0.831,0.556,K Easwaran (₹1.40 Cr),Shubham Tari (₹1.40 Cr),expected price
+4807,Joshua Little,PACE-B,True,True,0.75,4.4,0.14,0.75,0.9,3.8,3.4,3.4,0.923,0.486,0.959,0.468,Umesh Yadav (₹2.80 Cr),Shivam Shukla (₹1.40 Cr),expected price
+7059,Nehal Wadhera,BAT-C,False,False,0.3,4.2,0.4,0.3,1.6,4.0,3.4,3.4,0.963,0.659,0.953,0.592,Himmat Singh (₹2.60 Cr),Madhav Kaushik (₹1.60 Cr),expected price
+8661,Matheesha Pathirana,PACE-B,True,True,2.0,18.0,0.77,3.2,7.2,15.8,12.0,12.8,1.0,0.966,1.0,0.824,Ottneil Baartman (₹2.80 Cr),Avesh Khan (₹11.00 Cr),"anchor: purse less the other five at expected prices, rounded down to a valid bid"
+49670,Vansh Bedi,BAT-C,False,False,0.3,0.55,0.22,0.3,0.3,1.0,1.2,1.2,0.847,0.864,0.71,0.5,Atheeq Ur Rahman Ma (₹1.10 Cr),Harjas Tandon (₹0.95 Cr),expected price
+58135,Tejasvi Singh,BAT-D,False,False,0.3,3.0,0.51,0.3,1.1,3.8,3.2,3.2,0.71,0.977,0.939,0.622,Prasad Pawar (₹1.40 Cr),Sanvir Singh (₹0.75 Cr),expected price

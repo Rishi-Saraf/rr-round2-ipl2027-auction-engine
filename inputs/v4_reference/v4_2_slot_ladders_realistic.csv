@@ -1,0 +1,37 @@
+plan,slot,role,first_choice,fallback_rank,fallback_player,overseas,marginal_gain_with_rest_fixed,realistic_price_cr,walk_away_cr
+A,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Matheesha Pathirana,1,Avesh Khan,False,1.5467,8.5,25.27
+A,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Matheesha Pathirana,2,Trent Boult,True,0.9855,10.0,24.79
+A,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Matheesha Pathirana,3,Joshua Little,True,0.8142,2.8,25.71
+A,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Arjun Rapria,1,Rajvardhan Hangargekar,False,0.0,0.3,0.0
+A,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Arjun Rapria,2,Divakar R,False,0.0,0.3,0.0
+A,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Arjun Rapria,3,L Manvanth Kumar,False,0.0,0.3,0.0
+A,3,BAT-1: Powerplay Opener (High PP Share),Abishek Porel,1,Tushar Raheja,False,0.0,1.9,0.0
+A,3,BAT-1: Powerplay Opener (High PP Share),Abishek Porel,2,Luvnith Sisodia,False,0.0,1.9,0.0
+A,3,BAT-1: Powerplay Opener (High PP Share),Abishek Porel,3,Suresh Lokeshwar,False,0.0,1.9,0.0
+A,4,BAT-1: Powerplay Opener (High PP Share),Sakibul Gani,1,Yashvardhan Dalal,False,0.0,1.0,0.0
+A,4,BAT-1: Powerplay Opener (High PP Share),Sakibul Gani,2,Hardik Tamore,False,0.0,1.4,0.0
+A,4,BAT-1: Powerplay Opener (High PP Share),Sakibul Gani,3,Sachin Yadav,False,0.0,1.1,0.0
+A,5,BAT-1: Powerplay Opener (High PP Share),Krish Yadav,1,Shai Hope,True,0.0,2.2,0.0
+A,5,BAT-1: Powerplay Opener (High PP Share),Krish Yadav,2,Tushar Raheja,False,0.0,1.9,0.0
+A,5,BAT-1: Powerplay Opener (High PP Share),Krish Yadav,3,Luvnith Sisodia,False,0.0,1.9,0.0
+A,6,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,1,Yashvardhan Dalal,False,0.0,1.0,0.0
+A,6,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,2,Hardik Tamore,False,0.0,1.4,0.0
+A,6,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,3,Sachin Yadav,False,0.0,1.1,0.0
+B,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Avesh Khan,1,Deepak Chahar,False,0.0,6.5,0.3
+B,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Avesh Khan,2,Jaydev Unadkat,False,0.0,1.1,0.0
+B,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Avesh Khan,3,Arjun Rapria,False,0.0,0.3,0.0
+B,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Joshua Little,1,Ben Sears,True,0.0,2.2,0.0
+B,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Joshua Little,2,Jaydev Unadkat,False,0.0,1.1,0.0
+B,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Joshua Little,3,Arjun Rapria,False,0.0,0.3,0.0
+B,3,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Trent Boult,1,Deepak Chahar,False,0.1278,6.5,0.89
+B,3,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Trent Boult,2,Ben Sears,True,0.0,2.2,0.0
+B,3,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Trent Boult,3,Jaydev Unadkat,False,0.0,1.1,0.0
+B,4,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Umran Malik,1,Jaydev Unadkat,False,0.0,1.1,0.0
+B,4,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Umran Malik,2,Arjun Rapria,False,0.0,0.3,0.0
+B,4,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Umran Malik,3,Rajvardhan Hangargekar,False,0.0,0.3,0.0
+B,5,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,1,Sakibul Gani,False,0.0,1.2,0.21
+B,5,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,2,Yashvardhan Dalal,False,0.0,1.0,0.0
+B,5,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,3,Sachin Yadav,False,0.0,1.1,0.0
+B,6,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Esakkimuthu A,1,Jaydev Unadkat,False,0.0,1.1,0.0
+B,6,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Esakkimuthu A,2,Arjun Rapria,False,0.0,0.3,0.0
+B,6,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Esakkimuthu A,3,Rajvardhan Hangargekar,False,0.0,0.3,0.0

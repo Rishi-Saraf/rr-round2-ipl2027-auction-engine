@@ -1,0 +1,29 @@
+player,overseas,base_cr,activity_mult,role_persona,matchup_persona,rr_gain_b12,top_rival_1,top_rival_2,top_rival_3,pbks_refund_stress,rival_pressure
+Matheesha Pathirana,True,2.0,1.00x (Active),BWL-3,Strong vs both hands,5.857,"LSG (+4.08, ₹47.5Cr)","CSK (+5.54, ₹28.1Cr)","PBKS (+9.02, ₹18.6Cr)",PBKS +9.02 (₹25.6Cr),HIGH
+Avesh Khan,False,2.0,1.00x (Active),BWL-3,Below par vs both hands,1.511,"LSG (+1.72, ₹47.5Cr)","PBKS (+3.91, ₹18.6Cr)","CSK (+1.96, ₹28.1Cr)",PBKS +3.91 (₹25.6Cr),HIGH
+Trent Boult,True,2.0,1.00x (Active),BWL-6,Strong vs both hands,0.985,"PBKS (+7.11, ₹18.6Cr)","DC (+3.90, ₹39.5Cr)","LSG (+1.78, ₹47.5Cr)",PBKS +7.11 (₹25.6Cr),HIGH
+Joshua Little,True,0.75,1.00x (Active),BWL-3,Strong vs both hands,0.904,"PBKS (+3.64, ₹18.6Cr)","DC (+1.08, ₹39.5Cr)","CSK (+0.93, ₹28.1Cr)",PBKS +3.64 (₹25.6Cr),HIGH
+Wanindu Hasaranga,True,2.0,1.00x (Active),BWL-7,Strong vs both hands,0.848,"SRH (+4.83, ₹40.1Cr)","LSG (+1.85, ₹47.5Cr)","DC (+2.53, ₹39.5Cr)",PBKS +1.88 (₹25.6Cr),HIGH
+Umran Malik,False,0.75,1.00x (Active),BWL-3,Below par vs both hands,0.57,"PBKS (+1.67, ₹18.6Cr)","CSK (+0.67, ₹28.1Cr)","RCB (+0.75, ₹14.2Cr)",PBKS +1.67 (₹25.6Cr),HIGH
+Esakkimuthu A,False,0.3,1.00x (Active),BWL-3,Strong vs both hands,0.557,"PBKS (+1.65, ₹18.6Cr)","CSK (+0.66, ₹28.1Cr)","RCB (+0.74, ₹14.2Cr)",PBKS +1.65 (₹25.6Cr),HIGH
+Nitish Rana,False,0.5,1.00x (Active),BAT-7,Strong vs pace and spin,0.392,"KKR (+1.87, ₹41.6Cr)","GT (+2.26, ₹8.8Cr)","LSG (+0.75, ₹47.5Cr)",Low PBKS Threat,HIGH
+Nehal Wadhera,False,0.3,1.00x (Active),BAT-2,Spin specialist (weak vs pace),0.294,"KKR (+1.26, ₹41.6Cr)","GT (+1.61, ₹8.8Cr)","LSG (+0.56, ₹47.5Cr)",Low PBKS Threat,HIGH
+Vignesh Puthur,False,0.3,1.00x (Active),BWL-7,Strong vs both hands,0.274,"SRH (+3.44, ₹40.1Cr)","LSG (+1.30, ₹47.5Cr)","DC (+1.70, ₹39.5Cr)",Low PBKS Threat,HIGH
+Jonny Bairstow,True,2.0,0.80x (18m),BAT-7,Strong vs pace and spin,0.274,"KKR (+1.04, ₹41.6Cr)","PBKS (+0.52, ₹18.6Cr)","MI (+0.41, ₹30.2Cr)",Low PBKS Threat,HIGH
+Devon Conway,True,2.0,1.00x (Active),BAT-1,Strong vs pace and spin,0.153,"KKR (+2.04, ₹41.6Cr)","LSG (+0.72, ₹47.5Cr)","SRH (+0.71, ₹40.1Cr)",Low PBKS Threat,HIGH
+Shahrukh Khan,False,0.3,1.00x (Active),BAT-4,Strong vs pace and spin,0.14,"SRH (+0.89, ₹40.1Cr)","KKR (+0.78, ₹41.6Cr)","GT (+1.16, ₹8.8Cr)",Low PBKS Threat,HIGH
+Deepak Chahar,False,2.0,1.00x (Active),BWL-6,Strong vs both hands,0.104,"PBKS (+4.69, ₹18.6Cr)","DC (+2.50, ₹39.5Cr)","LSG (+1.28, ₹47.5Cr)",PBKS +4.69 (₹25.6Cr),HIGH
+Naveen Ul Haq,True,1.0,0.60x (24m),BWL-3,Strong vs both hands,0.1,"PBKS (+3.17, ₹18.6Cr)","DC (+1.23, ₹39.5Cr)","CSK (+0.53, ₹28.1Cr)",PBKS +3.17 (₹25.6Cr),HIGH
+Michael Bracewell,True,1.0,1.00x (Active),BWL-4,Strong vs both hands,0.092,"SRH (+2.75, ₹40.1Cr)","LSG (+0.60, ₹47.5Cr)","DC (+0.61, ₹39.5Cr)",Low PBKS Threat,HIGH
+Sakibul Gani,False,0.3,1.00x (Active),BAT-7,Strong vs pace and spin,0.09,"PBKS (+1.12, ₹18.6Cr)","CSK (+0.38, ₹28.1Cr)","RCB (+0.41, ₹14.2Cr)",PBKS +1.12 (₹25.6Cr),HIGH
+Jagadeesha Suchith,False,0.3,1.00x (Active),BWL-4,Strong vs both hands,0.058,"SRH (+2.52, ₹40.1Cr)","LSG (+0.89, ₹47.5Cr)","DC (+1.12, ₹39.5Cr)",Low PBKS Threat,HIGH
+Deepraj Gaonkar,False,0.3,1.00x (Active),BAT-2,Balanced,0.002,"PBKS (+0.90, ₹18.6Cr)","CSK (+0.26, ₹28.1Cr)","RCB (+0.27, ₹14.2Cr)",Low PBKS Threat,HIGH
+Kusal Mendis,True,1.0,1.00x (Active),BAT-1,Pace specialist,0.0,"PBKS (+0.11, ₹18.6Cr)",None,None,Low PBKS Threat,HIGH
+Ben Sears,True,2.0,1.00x (Active),BWL-3,Strong vs both hands,0.0,"PBKS (+1.04, ₹18.6Cr)","CSK (+0.16, ₹28.1Cr)",None,PBKS +1.04 (₹25.6Cr),HIGH
+Abishek Porel,False,0.3,1.00x (Active),BAT-1,Below par vs pace and spin,0.0,"KKR (+0.29, ₹41.6Cr)","PBKS (+0.27, ₹18.6Cr)","MI (+0.20, ₹30.2Cr)",Low PBKS Threat,HIGH
+Mayank Gusain,False,0.3,1.00x (Active),BAT-5,Vulnerable to spin,0.0,"PBKS (+0.79, ₹18.6Cr)","CSK (+0.19, ₹28.1Cr)","RCB (+0.19, ₹14.2Cr)",Low PBKS Threat,HIGH
+Harvik Desai,False,0.3,1.00x (Active),BAT-1,Strong vs pace and spin,0.0,"KKR (+0.51, ₹41.6Cr)","MI (+0.76, ₹30.2Cr)","DC (+0.43, ₹39.5Cr)",Low PBKS Threat,HIGH
+Tejasvi Singh,False,0.3,1.00x (Active),BAT-2,Below par vs pace and spin,0.0,None,None,None,Low PBKS Threat,LOW
+Fazalhaq Farooqi,True,2.0,1.00x (Active),BWL-6,Below par vs both hands,0.0,None,None,None,Low PBKS Threat,LOW
+Rachin Ravindra,True,2.0,1.00x (Active),BAT-7,Below par vs pace and spin,0.0,"SRH (+1.40, ₹40.1Cr)","LSG (+0.08, ₹47.5Cr)",None,Low PBKS Threat,HIGH
+Akash Deep,False,1.0,0.60x (18m),BWL-6,Below par vs both hands,0.0,None,None,None,Low PBKS Threat,LOW

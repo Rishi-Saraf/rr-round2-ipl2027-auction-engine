@@ -1,0 +1,59 @@
+discipline,player_name,age_apr_2027,role_persona,balls,ipl_balls,mech_prior_r100,skill_base_r100,skill_blend_r100,skill_lift_r100,v3_rank,expected_market_price_cr,key_traits
+Batter,Abishek Porel,24.5,BAT-1: Powerplay Opener,855,529,4.88,-12.45,-11.86,0.59,57,0.3,Clean 80% | RAE Spin +0.7 | Entry Ov 1.0
+Batter,M Hemanth Reddy,24.4,No role (under 120 balls),112,0,4.29,0.31,2.3,1.99,579,0.3,Clean 82% | RAE Spin +3.9 | Entry Ov 1.0
+Batter,Yash Dhull,24.4,BAT-1: Powerplay Opener,1200,23,0.71,-18.42,-18.26,0.16,2777,0.3,Clean 81% | RAE Spin +15.0 | Entry Ov 1.0
+Batter,Sahil Parakh,19.8,BAT-7: Top-Middle Anchor/Driver,360,33,0.42,-17.37,-17.04,0.33,857,0.3,Clean 79% | RAE Spin +18.1 | Entry Ov 2.5
+Batter,Siddharth Joon,20.6,BAT-1: Powerplay Opener,242,0,-1.0,-0.45,-0.72,-0.27,1368,0.3,Clean 79% | RAE Spin +8.4 | Entry Ov 1.0
+Batter,Amith VP,24.5,BAT-1: Powerplay Opener,835,0,-1.47,-0.23,-0.85,-0.62,1337,0.3,Clean 79% | RAE Spin +0.3 | Entry Ov 1.0
+Batter,Adarsh Singh,21.3,BAT-7: Top-Middle Anchor/Driver,701,0,-4.11,-0.49,-2.3,-1.81,836,0.3,Clean 84% | RAE Spin -11.9 | Entry Ov 1.0
+Batter,Uday Saharan,22.6,BAT-7: Top-Middle Anchor/Driver,263,0,-4.54,0.35,-2.1,-2.45,569,0.3,Clean 83% | RAE Spin +21.2 | Entry Ov 3.0
+Batter,Aarya Desai,24.0,BAT-1: Powerplay Opener,315,0,-4.64,-0.03,-2.33,-2.3,1110,0.3,Clean 82% | RAE Spin +11.8 | Entry Ov 1.0
+Batter,Sachin B,23.6,BAT-7: Top-Middle Anchor/Driver,802,0,-4.83,0.09,-2.37,-2.46,591,0.3,Clean 85% | RAE Spin -1.2 | Entry Ov 2.5
+Batter,Rituraj Sharma,24.3,BAT-7: Top-Middle Anchor/Driver,665,0,-6.69,-0.59,-3.64,-3.05,860,0.3,Clean 83% | RAE Spin +10.5 | Entry Ov 4.0
+Batter,Vihaan Malhotra,20.2,BAT-1: Powerplay Opener,423,0,-7.29,-0.57,-3.93,-3.36,1391,0.3,Clean 82% | RAE Spin -6.2 | Entry Ov 1.0
+Batter,Siddarth Yadav,23.6,BAT-2: Middle-Overs Stabiliser,677,0,-8.24,-0.39,-4.31,-3.92,809,0.3,Clean 82% | RAE Spin -6.6 | Entry Ov 6.5
+Batter,Vansh Bedi,24.3,BAT-2: Middle-Overs Stabiliser,319,0,-8.33,0.19,-4.07,-4.26,139,0.3,Clean 75% | RAE Spin +24.0 | Entry Ov 10.0
+Batter,Arjun Rajput,19.5,BAT-2: Middle-Overs Stabiliser,205,0,-8.49,-0.4,-4.44,-4.04,372,0.3,Clean 84% | RAE Spin +1.1 | Entry Ov 8.0
+Batter,Jaskaranvir Paul,24.2,BAT-1: Powerplay Opener,632,0,-10.04,-0.37,-5.2,-4.83,1360,0.3,Clean 88% | RAE Spin -35.3 | Entry Ov 1.0
+Batter,Pradyumn Saikia,24.2,BAT-1: Powerplay Opener,150,0,-10.24,-0.65,-5.44,-4.79,1410,0.3,Clean 66% | RAE Spin -15.4 | Entry Ov 1.0
+Batter,Sunny Sandhu,23.5,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",357,0,-11.24,-0.6,-5.92,-5.32,398,0.3,Clean 82% | RAE Spin -14.6 | Entry Ov 13.0
+Batter,Arpit Rana,23.4,BAT-1: Powerplay Opener,710,0,-11.88,-0.09,-5.98,-5.89,1324,0.3,Clean 79% | RAE Spin -18.2 | Entry Ov 1.0
+Batter,Krish Yadav,23.4,BAT-1: Powerplay Opener,671,0,-13.37,-0.22,-6.79,-6.57,1344,0.3,Clean 79% | RAE Spin -28.6 | Entry Ov 1.0
+Batter,Prashant Veer,21.3,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",746,67,-13.61,-3.15,-7.75,-4.6,1375,14.2,Clean 78% | RAE Spin -14.6 | Entry Ov 12.0
+Batter,Andre Siddharth,20.6,BAT-2: Middle-Overs Stabiliser,377,0,-14.19,-0.73,-7.46,-6.73,895,0.3,Clean 81% | RAE Spin -8.1 | Entry Ov 8.5
+Batter,Harjas Tandon,24.1,"BWL-5: Middle-Overs Controller (Medium-Fast, Hard-Length)",220,0,-14.23,-0.43,-7.33,-6.9,827,0.3,Clean 79% | RAE Spin -4.4 | Entry Ov 14.5
+Batter,Dev Lakra,23.8,BAT-2: Middle-Overs Stabiliser,391,0,-14.32,-0.52,-7.42,-6.9,845,0.3,Clean 77% | RAE Spin -14.2 | Entry Ov 6.0
+Batter,Aryan Yadav,19.0,BAT-2: Middle-Overs Stabiliser,227,0,-14.33,-0.82,-7.58,-6.76,456,0.3,Clean 83% | RAE Spin -13.9 | Entry Ov 7.0
+Batter,S D N V Prasad,23.4,BAT-4: Lower-Order Death Hitter,199,0,-14.58,-0.47,-7.52,-7.05,378,0.3,Clean 76% | RAE Spin -4.4 | Entry Ov 12.0
+Batter,Jay Jain,24.2,BAT-2: Middle-Overs Stabiliser,293,0,-15.23,-0.27,-7.75,-7.48,802,0.3,Clean 78% | RAE Spin +0.6 | Entry Ov 9.0
+Batter,Robin Minz,24.5,BAT-2: Middle-Overs Stabiliser,215,19,-17.3,-16.05,-23.4,-7.35,1039,3.6,Clean 82% | RAE Spin -8.3 | Entry Ov 9.0
+Batter,Karthick Manikandan V S,22.2,"BWL-1: Middle-Overs Controller (Slow/Flighted, Hard-Length)",127,0,-20.81,-0.91,-10.86,-9.95,2668,0.3,Clean 77% | RAE Spin -21.7 | Entry Ov 14.0
+Batter,Rajvardhan Hangargekar,24.4,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",106,0,-25.0,-1.04,-13.02,-11.98,2701,0.3,Clean 75% | RAE Spin -17.9 | Entry Ov 16.5
+Bowler,Sunny Sandhu,23.5,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",573,0,1.09,1.27,1.18,-0.09,1256,0.3,Dot 45% | Good/Hard 67% | Short 18%
+Bowler,Bailapudi Yeswanth,22.0,"BWL-7: Middle-Overs Controller (Slow/Flighted, Hard-Length)",249,0,-0.8,3.75,1.47,-2.28,797,0.3,Dot 40% | Good/Hard 70% | Short 8%
+Bowler,Akshu Bajwa,21.3,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",496,0,-0.81,4.4,1.79,-2.61,742,0.3,Dot 42% | Good/Hard 78% | Short 3%
+Bowler,Parvez Sultan,23.7,"BWL-5: Middle-Overs Controller (Medium-Fast, Hard-Length)",194,0,-1.25,1.07,-0.09,-1.16,698,0.3,Dot 39% | Good/Hard 79% | Short 4%
+Bowler,Sachin Rathi,23.4,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",270,0,-1.96,2.63,0.33,-2.3,692,0.3,Dot 36% | Good/Hard 80% | Short 5%
+Bowler,Mohd Izhar,23.2,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",142,0,-3.37,3.68,0.16,-3.52,1261,0.3,Dot 43% | Good/Hard 51% | Short 23%
+Bowler,Vijay Kumar,21.3,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",678,0,-3.39,-1.44,-2.42,-0.98,1613,0.3,Dot 43% | Good/Hard 57% | Short 26%
+Bowler,Prashant Veer,21.3,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",795,12,-3.4,0.4,-4.02,-4.42,792,14.2,Dot 40% | Good/Hard 78% | Short 3%
+Bowler,Manan Bhardwaj,23.3,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",510,0,-3.45,5.42,0.98,-4.44,615,0.3,Dot 39% | Good/Hard 78% | Short 2%
+Bowler,P Vignesh,22.0,"BWL-1: Middle-Overs Controller (Slow/Flighted, Hard-Length)",273,0,-3.61,1.92,-0.84,-2.76,648,0.3,Dot 38% | Good/Hard 69% | Short 3%
+Bowler,Emanjot Singh Chahal,22.6,"BWL-5: Middle-Overs Controller (Medium-Fast, Hard-Length)",682,0,-3.98,7.37,1.7,-5.67,438,0.3,Dot 36% | Good/Hard 78% | Short 1%
+Bowler,Atharva Bhosale,22.8,"BWL-4: Middle-Overs Controller (Slow/Flighted, Hard-Length)",240,0,-4.11,4.51,0.2,-4.31,628,0.3,Dot 34% | Good/Hard 72% | Short 4%
+Bowler,Amit Shukla,24.3,"BWL-5: Middle-Overs Controller (Medium-Fast, Hard-Length)",198,0,-4.18,2.23,-0.97,-3.2,514,0.3,Dot 36% | Good/Hard 71% | Short 3%
+Bowler,Daksh Kamra,24.2,"BWL-2: Multi-Phase Utility (Medium-Fast, Variation-Heavy)",144,0,-4.53,7.13,1.3,-5.83,544,0.3,Dot 36% | Good/Hard 67% | Short 4%
+Bowler,Kartik Chadha,22.7,"BWL-2: Multi-Phase Utility (Medium-Fast, Variation-Heavy)",426,0,-4.56,4.49,-0.04,-4.53,605,0.3,Dot 35% | Good/Hard 65% | Short 2%
+Bowler,Rajneesh Dadar,23.6,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",663,0,-5.51,-0.35,-2.93,-2.58,1289,0.3,Dot 38% | Good/Hard 52% | Short 18%
+Bowler,Harjas Tandon,24.1,"BWL-5: Middle-Overs Controller (Medium-Fast, Hard-Length)",317,0,-5.53,-1.97,-3.75,-1.78,1268,0.3,Dot 33% | Good/Hard 77% | Short 3%
+Bowler,Rajvardhan Hangargekar,24.4,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",575,36,-5.62,6.03,2.04,-3.99,1135,0.3,Dot 40% | Good/Hard 48% | Short 33%
+Bowler,Naman Tiwari,21.4,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",754,0,-5.69,0.02,-2.84,-2.86,1373,1.0,Dot 40% | Good/Hard 50% | Short 30%
+Bowler,Shaurya Malik,24.3,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",156,0,-6.04,2.04,-2.0,-4.04,243,0.3,Dot 37% | Good/Hard 48% | Short 33%
+Bowler,Vishal Nishad,22.0,"BWL-7: Middle-Overs Controller (Slow/Flighted, Hard-Length)",318,0,-6.36,2.37,-2.0,-4.37,635,0.3,Dot 36% | Good/Hard 68% | Short 5%
+Bowler,Arjun Rajput,19.5,BAT-2: Middle-Overs Stabiliser,144,0,-6.37,-2.66,-4.51,-1.85,1201,0.3,Dot 32% | Good/Hard 72% | Short 5%
+Bowler,Tanay Sanghvi,20.8,"BWL-6: Powerplay Enforcer (Medium-Fast, Hard-Length)",437,0,-6.63,6.1,-0.26,-6.36,696,0.3,Dot 37% | Good/Hard 58% | Short 17%
+Bowler,L Manvanth Kumar,23.2,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",210,0,-8.08,0.02,-4.03,-4.05,1562,0.3,Dot 35% | Good/Hard 47% | Short 37%
+Bowler,Aryan Yadav,19.0,BAT-2: Middle-Overs Stabiliser,148,0,-8.23,0.45,-3.89,-4.34,1150,0.3,Dot 33% | Good/Hard 66% | Short 5%
+Bowler,Dev Lakra,23.8,BAT-2: Middle-Overs Stabiliser,252,0,-9.01,-5.11,-7.06,-1.95,504,0.3,Dot 32% | Good/Hard 55% | Short 27%
+Bowler,Karthick Manikandan V S,22.2,"BWL-1: Middle-Overs Controller (Slow/Flighted, Hard-Length)",195,0,-9.14,0.14,-4.5,-4.64,691,0.3,Dot 34% | Good/Hard 61% | Short 5%
+Bowler,Divansh Rawat,21.5,"BWL-3: Multi-Phase Utility (Medium-Fast, Hard-Length)",276,0,-9.73,-0.36,-5.04,-4.68,1317,0.3,Dot 37% | Good/Hard 44% | Short 29%

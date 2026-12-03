@@ -1,0 +1,68 @@
+player_id,name,role,pool,value_per_match,low80,sample,availability,rank,rr_best_xii_delta,econ_vs_par,consensus_score,wpa_diag_per_match,nationality
+2933,Jasprit Bumrah,DEATH_Pace,Proven,6.84,5.33,816.9,1.0,1,6.79,2.31,1.0,6.34,India
+781,Sunil Narine,MID_Spin,Proven,6.25,4.9,921.9,1.0,2,6.14,2.16,0.9851,6.35,West Indies
+360,Bhuvneshwar Kumar,DEATH_Pace,Proven,3.93,2.64,1032.5,1.0,3,3.88,1.23,0.9701,4.99,India
+6256,Varun Chakravarthy,MID_Spin,Proven,3.23,1.83,847.1,1.0,4,3.18,0.93,0.9254,2.09,India
+4219,Krunal Pandya,MID_Spin,Proven,2.7,1.41,799.8,1.0,5,1.04,1.0,0.9254,3.18,India
+4101,Mitchell Santner,MID_Spin,Proven,2.35,0.3,358.6,0.767,6,2.3,1.18,0.9179,2.33,New Zealand
+2876,Axar Patel,MID_Spin,Proven,2.56,1.22,775.1,1.0,7,1.38,1.08,0.9179,2.05,India
+7967,Noor Ahmad,MID_Spin,Proven,2.65,1.21,768.0,1.0,8,2.6,0.97,0.9104,0.47,Afghanistan
+6669,Mohsin Khan,PP_Pace,Proven,2.72,0.68,456.3,1.0,9,2.67,0.78,0.8955,2.41,India
+8661,Matheesha Pathirana,DEATH_Pace,Proven,2.33,0.19,400.8,0.964,10,2.28,0.92,0.8731,0.1,Sri Lanka
+4373,Mustafizur Rahman,DEATH_Pace,Proven,1.64,-0.85,325.1,0.2,11,1.59,0.89,0.8284,-1.58,Bangladesh
+830,Josh Hazlewood,DEATH_Pace,Proven,2.19,0.49,655.1,1.0,12,2.14,0.6,0.8097,3.49,Australia
+3644,Kuldeep Yadav,MID_Spin,Proven,2.18,0.79,823.9,1.0,13,2.13,0.6,0.8022,3.23,India
+39657,Eshan Malinga,DEATH_Pace,Proven,1.56,-0.51,446.0,1.0,14,1.51,0.64,0.7836,2.55,Sri Lanka
+7325,Harpreet Brar,MID_Spin,Proven,1.43,-0.51,374.4,1.0,15,1.38,0.77,0.7799,2.29,India
+152,Ravindra Jadeja,MID_Spin,Proven,1.45,0.14,733.8,1.0,16,0.0,0.75,0.7761,1.9,India
+58246,Prince Yadav,DEATH_Pace,Proven,1.4,-0.77,414.8,1.0,17,1.35,0.77,0.7724,-0.96,India
+5944,Mohammed Siraj,PP_Pace,Proven,1.65,0.39,1034.1,1.0,18,1.6,0.58,0.7687,1.9,India
+4722,Rashid Khan,MID_Spin,Proven,1.96,0.74,1026.7,1.0,19,1.39,0.56,0.7687,2.63,Afghanistan
+3298,Jofra Archer,DEATH_Pace,Proven,1.55,-0.18,632.2,1.0,20,0.0,0.46,0.7164,2.35,England
+2633,Jason Holder,DEATH_Pace,Proven,1.28,-0.61,498.3,1.0,21,1.23,0.48,0.6866,0.79,West Indies
+305,Ravichandran Ashwin,MID_Spin,Proven,1.11,-0.38,768.5,1.0,22,0.0,0.59,0.6866,0.76,India
+2320,Trent Boult,PP_Pace,Proven,1.18,-0.33,750.4,1.0,23,1.13,0.43,0.6642,2.24,New Zealand
+1566,Mohammed Shami,PP_Pace,Proven,1.15,-0.33,814.8,1.0,24,0.0,0.34,0.6343,1.26,India
+4900,Wanindu Hasaranga,MID_Spin,Proven,1.34,-0.39,568.9,0.607,25,1.29,0.27,0.6306,0.52,Sri Lanka
+19316,Maheesh Theekshana,PP_Spin,Proven,0.73,-0.97,596.0,1.0,26,0.68,0.51,0.6269,1.13,Sri Lanka
+5809,Naveen ul Haq,DEATH_Pace,Proven,1.16,-1.25,345.0,0.0,27,1.11,0.29,0.6231,2.27,Afghanistan
+4489,Prasidh Krishna,DEATH_Pace,Proven,0.95,-0.62,723.9,1.0,28,0.9,0.33,0.6119,-0.65,India
+4816,Khaleel Ahmed,PP_Pace,Proven,0.79,-0.83,637.6,0.679,29,0.74,0.29,0.5821,1.03,India
+6464,Arshdeep Singh,DEATH_Pace,Proven,0.79,-0.52,974.0,1.0,30,0.74,0.17,0.5299,-0.05,India
+1612,Yuzvendra Chahal,MID_Spin,Proven,0.85,-0.47,907.1,1.0,31,0.8,0.11,0.5299,0.99,India
+58134,Digvesh Rathi,MID_Spin,Proven,0.38,-1.63,468.0,1.0,32,0.33,0.27,0.5261,1.79,India
+23,Piyush Chawla,MID_Spin,Proven,0.7,-1.14,484.5,0.0,33,0.65,0.19,0.5224,0.58,India
+6161,Rahul Chahar,MID_Spin,Proven,0.13,-2.04,347.4,1.0,34,0.08,0.37,0.5187,-0.92,India
+1758,Patrick Cummins,PP_Pace,Proven,0.41,-1.25,671.6,1.0,35,0.17,0.23,0.5149,0.56,Australia
+2411,Sandeep Sharma,DEATH_Pace,Proven,0.31,-1.5,564.9,0.9,36,0.0,0.25,0.4851,-0.52,India
+36982,Suyash Sharma,MID_Spin,Proven,0.37,-1.27,582.2,1.0,37,0.32,0.17,0.4813,0.36,India
+1813,Deepak Chahar,PP_Pace,Proven,0.33,-1.4,502.9,1.0,38,0.28,0.1,0.4478,-0.51,India
+7327,Rasikh Salam,DEATH_Pace,Proven,0.49,-1.66,376.8,1.0,39,0.44,-0.09,0.4403,1.09,India
+5577,Sai Kishore,MID_Spin,Proven,0.36,-1.71,306.4,1.0,40,0.31,-0.01,0.4328,0.22,India
+1071,Jaydev Unadkat,MID_Pace,Proven,0.16,-1.77,347.7,1.0,41,0.11,-0.03,0.403,-2.45,India
+3628,Kagiso Rabada,PP_Pace,Proven,0.04,-1.53,741.8,1.0,42,0.0,0.02,0.3881,1.64,South Africa
+7312,Nandre Burger,PP_Pace,Proven,-0.25,-2.52,337.5,0.6,43,0.0,0.05,0.3582,-1.55,South Africa
+29888,Harshit Rana,PP_Pace,Proven,0.06,-1.74,523.8,1.0,44,0.01,-0.12,0.3507,0.98,India
+2261,Harshal Patel,DEATH_Pace,Proven,-0.23,-1.79,665.2,1.0,45,0.0,-0.05,0.3358,-0.15,India
+27964,Anshul Kamboj,PP_Pace,Proven,-0.05,-2.02,432.5,1.0,46,0.0,-0.13,0.3209,-0.57,India
+7250,Mukesh Choudhary,PP_Pace,Proven,0.13,-2.23,313.5,1.0,47,0.08,-0.25,0.3172,-1.57,India
+8746,Vaibhav Arora,PP_Pace,Proven,-0.04,-1.73,594.9,1.0,48,0.0,-0.19,0.3134,-2.87,India
+403,Umesh Yadav,PP_Pace,Proven,-0.12,-2.2,373.5,0.0,49,0.0,-0.15,0.306,-0.64,India
+7322,Yash Dayal,PP_Pace,Proven,-0.61,-2.18,648.0,1.0,50,0.0,-0.1,0.2836,-0.12,India
+2878,Mohit Sharma,DEATH_Pace,Proven,-0.5,-2.37,474.6,1.0,51,0.0,-0.21,0.2537,-0.5,India
+7503,Ravi Bishnoi,MID_Spin,Proven,-0.35,-1.78,699.9,1.0,52,0.0,-0.25,0.2537,-0.19,India
+5939,Cameron Green,MID_Pace,Proven,-0.49,-1.98,418.5,1.0,53,0.18,-0.25,0.2463,-0.2,Australia
+8530,Kartik Tyagi,DEATH_Pace,Proven,-0.67,-2.99,365.1,1.0,54,0.0,-0.44,0.1866,0.96,India
+4265,T Natarajan,DEATH_Pace,Proven,-1.3,-3.02,578.5,1.0,55,0.0,-0.36,0.1866,-1.09,India
+28,Ishant Sharma,PP_Pace,Proven,-0.85,-3.02,315.9,1.0,56,0.0,-0.55,0.1716,0.06,India
+3653,Avesh Khan,DEATH_Pace,Proven,-1.48,-3.04,710.0,1.0,57,0.0,-0.43,0.1642,-0.77,India
+7808,Marco Jansen,PP_Pace,Proven,-1.57,-3.21,659.1,1.0,58,0.0,-0.41,0.1567,-1.19,South Africa
+829,Mitchell Starc,PP_Pace,Proven,-0.95,-2.93,444.2,1.0,59,0.0,-0.56,0.1567,-0.16,Australia
+6806,Tushar Deshpande,DEATH_Pace,Proven,-1.56,-3.23,601.1,1.0,60,0.0,-0.62,0.1269,-1.18,India
+3330,Hardik Pandya,MID_Pace,Proven,-1.81,-3.17,536.2,1.0,61,0.0,-0.91,0.0896,-2.3,India
+5041,Mukesh Kumar,DEATH_Pace,Proven,-2.13,-3.81,564.0,1.0,62,0.0,-0.9,0.0821,-0.93,India
+1318,Andre Russell,DEATH_Pace,Proven,-1.79,-3.41,363.5,1.0,63,0.0,-1.29,0.0672,-1.6,West Indies
+4692,Lockie Ferguson,DEATH_Pace,Proven,-2.11,-4.51,307.9,0.812,64,0.0,-1.12,0.0597,-3.26,New Zealand
+4409,Sam Curran,DEATH_Pace,Proven,-2.44,-4.38,417.9,1.0,65,0.0,-0.97,0.0522,-2.94,England
+4487,Vyshak Kumar,MID_Pace,Proven,-2.21,-4.17,372.2,1.0,66,0.0,-1.07,0.0522,0.29,India
+2847,Shardul Thakur,DEATH_Pace,Proven,-2.95,-4.67,536.8,1.0,67,0.0,-1.3,0.0149,-2.51,India

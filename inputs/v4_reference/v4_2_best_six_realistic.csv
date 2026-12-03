@@ -1,0 +1,13 @@
+plan,slot,slot_role,player,pack_player_id,player_role,overseas,shapley_share,fair_price_cr,realistic_price_cr,v4_naive_price_cr,price_source,plan_score,price_of_role_rule,recommendation
+A,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Matheesha Pathirana,8661,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,5.8129,26.84,20.25,18.0,10-Team 2nd-Price,72.911,0.1629,Role-Locked (A)
+A,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Arjun Rapria,68319,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,0.0,0.0,0.3,0.3,Base/Band Median,72.911,0.1629,Role-Locked (A)
+A,3,BAT-1: Powerplay Opener (High PP Share),Abishek Porel,19714,BAT-1: Powerplay Opener (High PP Share),False,0.0,0.0,1.5,0.3,10-Team 2nd-Price,72.911,0.1629,Role-Locked (A)
+A,4,BAT-1: Powerplay Opener (High PP Share),Sakibul Gani,19977,BAT-1: Powerplay Opener (High PP Share),False,0.0449,0.21,1.2,0.3,10-Team 2nd-Price,72.911,0.1629,Role-Locked (A)
+A,5,BAT-1: Powerplay Opener (High PP Share),Krish Yadav,58424,BAT-1: Powerplay Opener (High PP Share),False,0.0,0.0,2.2,0.3,10-Team 2nd-Price,72.911,0.1629,Role-Locked (A)
+A,6,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,3672,BAT-1: Powerplay Opener (High PP Share),True,0.0001,0.0,1.1,1.0,10-Team 2nd-Price,72.911,0.1629,Role-Locked (A)
+B,1,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Avesh Khan,3653,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,1.3113,11.25,8.5,7.0,10-Team 2nd-Price,70.206,0.4473,Free (B)
+B,2,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Joshua Little,4807,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,0.5628,4.83,2.8,1.73,10-Team 2nd-Price,70.206,0.4473,Free (B)
+B,3,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Trent Boult,2320,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),True,0.8436,7.24,10.0,2.0,10-Team 2nd-Price,70.206,0.4473,Free (B)
+B,4,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Umran Malik,25048,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,0.2214,1.9,2.2,0.75,10-Team 2nd-Price,70.206,0.4473,Free (B)
+B,5,BAT-1: Powerplay Opener (High PP Share),Kusal Mendis,3672,BAT-1: Powerplay Opener (High PP Share),True,0.0001,0.0,1.1,1.0,10-Team 2nd-Price,70.206,0.4473,Free (B)
+B,6,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),Esakkimuthu A,62459,BWL-6: Pace Specialist — PP & Death (High Speed & PP/Death%),False,0.2139,1.83,2.2,0.3,10-Team 2nd-Price,70.206,0.4473,Free (B)

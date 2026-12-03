@@ -1,0 +1,5 @@
+node_modules/
+s[0-9]_*/out/
+run_logs/
+.git/
+__pycache__/

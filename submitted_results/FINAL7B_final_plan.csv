@@ -1,0 +1,7 @@
+pid,player,s2_role,overseas,gap_bowler,base_cr,last_contract_cr,p_sold,q25,q50,q75,expected_price_cr,walk_away_cr,lens_fit,lens_quality,lens_market,exp_gain_pts,alt_1,alt_2
+4246,Nitish Rana,BAT-C,False,False,0.3,4.2,0.55,0.3,2.4,7.2,5.4,5.4,0.98,0.955,0.953,0.778,Rahul Tripathi (₹1.50 Cr),Shahrukh Khan (₹4.40 Cr)
+2320,Trent Boult,PACE-A,True,False,2.0,12.5,0.33,2.0,2.0,8.0,7.4,7.4,0.997,0.878,0.991,0.765,Keemo Paul (₹6.80 Cr),Krish Bhagat (₹0.65 Cr)
+1941,Devon Conway,BAT-B,True,False,2.0,6.25,0.23,2.0,2.0,5.6,6.6,6.6,0.974,0.841,0.972,0.718,Kusal Perera (₹3.00 Cr),Suresh Lokeshwar (₹1.10 Cr)
+1071,Jaydev Unadkat,PACE-D,False,True,1.0,1.0,0.41,1.0,1.0,1.5,3.0,3.0,0.903,0.781,0.831,0.556,K Easwaran (₹1.40 Cr),Shubham Tari (₹1.40 Cr)
+49670,Vansh Bedi,BAT-C,False,False,0.3,0.55,0.22,0.3,0.3,1.0,1.2,1.2,0.847,0.864,0.71,0.5,Atheeq Ur Rahman Ma (₹1.10 Cr),Harjas Tandon (₹0.95 Cr)
+4807,Joshua Little,PACE-B,True,True,0.75,4.4,0.14,0.75,0.9,3.8,3.4,3.4,0.923,0.486,0.959,0.468,Umesh Yadav (₹2.80 Cr),Shivam Shukla (₹1.40 Cr)

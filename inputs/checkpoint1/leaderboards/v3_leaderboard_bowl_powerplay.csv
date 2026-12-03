@@ -1,0 +1,20 @@
+player_id,name,role,pool,value_per_match,low80,sample,availability,rank,rr_best_xii_delta,econ_vs_par,consensus_score,wpa_diag_per_match,nationality
+6669,Mohsin Khan,PP_Pace,Proven,2.72,0.68,456.3,1.0,1,2.67,0.78,0.8955,2.41,India
+5944,Mohammed Siraj,PP_Pace,Proven,1.65,0.39,1034.1,1.0,2,1.6,0.58,0.7687,1.9,India
+2320,Trent Boult,PP_Pace,Proven,1.18,-0.33,750.4,1.0,3,1.13,0.43,0.6642,2.24,New Zealand
+1566,Mohammed Shami,PP_Pace,Proven,1.15,-0.33,814.8,1.0,4,0.0,0.34,0.6343,1.26,India
+19316,Maheesh Theekshana,PP_Spin,Proven,0.73,-0.97,596.0,1.0,5,0.68,0.51,0.6269,1.13,Sri Lanka
+4816,Khaleel Ahmed,PP_Pace,Proven,0.79,-0.83,637.6,0.679,6,0.74,0.29,0.5821,1.03,India
+1758,Patrick Cummins,PP_Pace,Proven,0.41,-1.25,671.6,1.0,7,0.17,0.23,0.5149,0.56,Australia
+1813,Deepak Chahar,PP_Pace,Proven,0.33,-1.4,502.9,1.0,8,0.28,0.1,0.4478,-0.51,India
+3628,Kagiso Rabada,PP_Pace,Proven,0.04,-1.53,741.8,1.0,9,0.0,0.02,0.3881,1.64,South Africa
+7312,Nandre Burger,PP_Pace,Proven,-0.25,-2.52,337.5,0.6,10,0.0,0.05,0.3582,-1.55,South Africa
+29888,Harshit Rana,PP_Pace,Proven,0.06,-1.74,523.8,1.0,11,0.01,-0.12,0.3507,0.98,India
+27964,Anshul Kamboj,PP_Pace,Proven,-0.05,-2.02,432.5,1.0,12,0.0,-0.13,0.3209,-0.57,India
+7250,Mukesh Choudhary,PP_Pace,Proven,0.13,-2.23,313.5,1.0,13,0.08,-0.25,0.3172,-1.57,India
+8746,Vaibhav Arora,PP_Pace,Proven,-0.04,-1.73,594.9,1.0,14,0.0,-0.19,0.3134,-2.87,India
+403,Umesh Yadav,PP_Pace,Proven,-0.12,-2.2,373.5,0.0,15,0.0,-0.15,0.306,-0.64,India
+7322,Yash Dayal,PP_Pace,Proven,-0.61,-2.18,648.0,1.0,16,0.0,-0.1,0.2836,-0.12,India
+28,Ishant Sharma,PP_Pace,Proven,-0.85,-3.02,315.9,1.0,17,0.0,-0.55,0.1716,0.06,India
+7808,Marco Jansen,PP_Pace,Proven,-1.57,-3.21,659.1,1.0,18,0.0,-0.41,0.1567,-1.19,South Africa
+829,Mitchell Starc,PP_Pace,Proven,-0.95,-2.93,444.2,1.0,19,0.0,-0.56,0.1567,-0.16,Australia

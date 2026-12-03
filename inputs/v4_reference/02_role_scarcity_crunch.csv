@@ -1,0 +1,10 @@
+skill,teams_below_p75,chasing_purse_cr,playoff_grade_supply_total,playoff_grade_supply_ind,demand_to_supply_ratio,market_regime,needy_teams
+bat_mid_pace,8,251.2,0,0,8.0,BIDDING WAR,"LSG, KKR, SRH, DC, CSK, RR, PBKS, GT"
+bat_death,7,200.3,1,1,7.0,BIDDING WAR,"LSG, SRH, MI, CSK, RR, PBKS, GT"
+bat_mid_spin,7,232.6,2,2,3.5,BIDDING WAR,"LSG, KKR, SRH, DC, CSK, RR, GT"
+bat_pp,9,268.55,4,1,2.25,BIDDING WAR,"LSG, KKR, SRH, DC, MI, CSK, PBKS, RCB, GT"
+bowl_death,5,160.65,3,1,1.67,BIDDING WAR,"LSG, DC, CSK, RR, PBKS"
+bowl_mid_pace,6,169.0,4,2,1.5,BIDDING WAR,"KKR, DC, CSK, RR, PBKS, RCB"
+bowl_mid_spin,7,198.85,8,4,0.88,BALANCED,"LSG, SRH, DC, MI, PBKS, RCB, GT"
+bowl_pp_pace,7,245.65,11,9,0.64,BUYER'S MARKET,"LSG, KKR, SRH, DC, MI, CSK, PBKS"
+wk_depth,6,154.35,25,20,0.24,BUYER'S MARKET,"KKR, MI, CSK, RR, PBKS, GT"

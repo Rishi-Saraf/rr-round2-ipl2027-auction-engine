@@ -1,0 +1,5 @@
+option,tag,players,n_players,n_overseas,cost_expected_cr_sum_of_rows,best12_before_v5,best12_after_v5,best12_gain_v5,rank_before_v5,rank_after_v5,best12_before_v42,best12_after_v42,best12_gain_v42,rank_before_v42,rank_after_v42,cost_expected_cr_summary
+Plan A (need-first),FINAL8,Jaydev Unadkat; Joshua Little; Nehal Wadhera; Matheesha Pathirana; Vansh Bedi; Tejasvi Singh,6,2,26.2,61.676,66.89,5.214,4,1,63.226,69.44,6.214,4,1,26.2
+Plan B (registration confirmed),FINAL7B,Nitish Rana; Trent Boult; Devon Conway; Jaydev Unadkat; Vansh Bedi; Joshua Little,6,3,27.0,61.676,64.222,2.546,4,3,63.226,66.324,3.098,4,3,27.0
+Plan C (value-first fallback),FINAL7,Nitish Rana; Trent Boult; Mustafizur Rahman; Abishek Porel; Jaydev Unadkat; Vansh Bedi,6,2,27.0,61.676,65.162,3.486,4,3,63.226,67.349,4.123,4,3,27.0
+Dream 6 (no purse limit),DREAM6,Matheesha Pathirana; Wanindu Hasaranga; Nitish Rana; Mustafizur Rahman; Deepak Chahar; Shahrukh Khan,6,3,45.4,61.676,69.094,7.418,4,1,63.226,71.565,8.339,4,1,45.4

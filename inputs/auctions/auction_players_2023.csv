@@ -1,0 +1,403 @@
+year,id,name,nationality,overseas,role,capped,base_cr,price_cr,status,team,age,rtm,player_id,name_norm,base_cr_raw,base_cr_imputed,age_scraped,age_missing,age_at_auction
+2023,60,Sam Curran,England,True,All-Rounder,True,2.0,18.5,sold,PBKS,24.07,False,60,sam curran,2.0,False,28,False,24.07
+2023,148,Cameron Green,Australia,True,Batter,True,2.0,17.5,sold,MI,23.07,False,148,cameron green,2.0,False,27,False,23.07
+2023,59787,Ben Stokes,Overseas,True,All-Rounder,True,2.0,16.25,sold,CSK,31.07,False,59787,ben stokes,2.0,False,35,False,31.07
+2023,262,Nicholas Pooran,West Indies,True,Wicketkeeper,True,2.0,16.0,sold,LSG,27.07,False,262,nicholas pooran,2.0,False,31,False,27.07
+2023,59796,Harry Brook,Overseas,True,Batter,True,1.5,13.25,sold,SRH,23.07,False,59796,harry brook,1.5,False,27,False,23.07
+2023,59798,Mayank Agarwal,India,False,Batter,True,1.0,8.25,sold,SRH,31.07,False,59798,mayank agarwal,1.0,False,35,False,31.07
+2023,19,Shivam Mavi,India,False,Bowler,True,0.4,6.0,sold,GT,24.07,False,19,shivam mavi,0.4,False,28,False,24.07
+2023,228,Jason Holder,West Indies,True,All-Rounder,True,2.0,5.75,sold,RR,31.07,False,228,jason holder,2.0,False,35,False,31.07
+2023,34,Mukesh Kumar,India,False,Bowler,True,0.2,5.5,sold,DC,29.07,False,34,mukesh kumar,0.2,False,33,False,29.07
+2023,14,Heinrich Klaasen,South Africa,True,Wicketkeeper,True,1.0,5.25,sold,SRH,31.07,False,14,heinrich klaasen,1.0,False,35,False,31.07
+2023,59500,Rilee Rossouw,Overseas,True,Batter,True,2.0,4.6,sold,DC,33.07,False,59500,rilee rossouw,2.0,False,37,False,33.07
+2023,58090,Joshua Little,Ireland,True,Bowler,True,0.5,4.4,sold,GT,23.07,False,58090,joshua little,0.5,False,27,False,23.07
+2023,125,Will Jacks,England,True,Batter,True,1.5,3.2,sold,RCB,24.07,False,125,will jacks,1.5,False,28,False,24.07
+2023,58198,Vivrant Sharma,India,False,All-Rounder,False,0.2,2.6,sold,SRH,23.07,False,58198,vivrant sharma,0.2,False,27,False,23.07
+2023,153,Manish Pandey,India,False,Batter,True,1.0,2.4,sold,DC,33.07,False,153,manish pandey,1.0,False,37,False,33.07
+2023,59788,Kane Williamson,Overseas,True,All-Rounder,True,2.0,2.0,sold,GT,32.07,False,59788,kane williamson,2.0,False,36,False,32.07
+2023,59478,Adil Rashid,Overseas,True,Bowler,True,2.0,2.0,sold,SRH,34.07,False,59478,adil rashid,2.0,False,38,False,34.07
+2023,214,Phil Salt,England,True,Batter,True,2.0,2.0,sold,DC,26.07,False,214,phil salt,2.0,False,30,False,26.07
+2023,59507,Reece Topley,Overseas,True,Bowler,True,0.75,1.9,sold,RCB,28.07,False,59507,reece topley,0.75,False,32,False,28.07
+2023,58157,Mayank Dagar,India,False,All-Rounder,False,0.2,1.8,sold,SRH,26.07,False,58157,mayank dagar,0.2,False,30,False,26.07
+2023,58044,Jhye Richardson,Australia,True,Bowler,True,1.5,1.5,sold,MI,26.07,False,58044,jhye richardson,1.5,False,30,False,26.07
+2023,59477,Shakib Al Hasan,Overseas,True,All-Rounder,True,1.5,1.5,sold,KKR,35.07,False,59477,shakib al hasan,1.5,False,39,False,35.07
+2023,59481,Adam Zampa,Overseas,True,Bowler,True,1.5,1.5,sold,RR,29.07,False,59481,adam zampa,1.5,False,33,False,29.07
+2023,58065,K.S. Bharat,India,False,Wicketkeeper,True,0.2,1.2,sold,GT,29.07,False,58065,k s bharat,0.2,False,33,False,29.07
+2023,33,Kyle Jamieson,New Zealand,True,Bowler,True,1.0,1.0,sold,CSK,27.07,False,33,kyle jamieson,1.0,False,31,False,27.07
+2023,59537,David Wiese,Overseas,True,All-Rounder,False,1.0,1.0,sold,KKR,37.07,False,59537,david wiese,1.0,False,41,False,37.07
+2023,97,Akeal Hosein,West Indies,True,Bowler,True,1.0,1.0,sold,SRH,29.07,False,97,akeal hosein,1.0,False,33,False,29.07
+2023,59793,Joe Root,Overseas,True,Batter,True,1.0,1.0,sold,RR,31.07,False,59793,joe root,1.0,False,35,False,31.07
+2023,59396,N. Jagadeesan,India,False,Wicketkeeper,False,0.2,0.9,sold,KKR,26.07,False,59396,n jagadeesan,0.2,False,30,False,26.07
+2023,58056,Daniel Sams,Australia,True,All-Rounder,True,0.75,0.75,sold,LSG,30.07,False,58056,daniel sams,0.75,False,34,False,30.07
+2023,58206,Rajan Kumar,India,False,Bowler,False,0.2,0.7,sold,RCB,26.07,False,58206,rajan kumar,0.2,False,30,False,26.07
+2023,143,Vaibhav Arora,India,False,Bowler,False,0.2,0.6,sold,KKR,24.07,False,143,vaibhav arora,0.2,False,28,False,24.07
+2023,59795,Avinash Singh,India,False,Bowler,False,0.2,0.6,sold,RCB,24.07,False,59795,avinash singh,0.2,False,28,False,24.07
+2023,242,Nishant Sindhu,India,False,Batter,False,0.2,0.6,sold,CSK,18.07,False,242,nishant sindhu,0.2,False,22,False,18.07
+2023,59486,Amit Mishra,India,False,Bowler,True,0.5,0.5,sold,LSG,40.07,False,59486,amit mishra,0.5,False,44,False,40.07
+2023,241,Ishant Sharma,India,False,Bowler,True,0.5,0.5,sold,DC,34.07,False,241,ishant sharma,0.5,False,38,False,34.07
+2023,59549,Mohit Sharma,India,False,Bowler,False,0.5,0.5,sold,GT,34.07,False,59549,mohit sharma,0.5,False,38,False,34.07
+2023,59449,Odean Smith,Overseas,True,All-Rounder,True,0.5,0.5,sold,GT,26.07,False,59449,odean smith,0.5,False,30,False,26.07
+2023,59405,Mandeep Singh,India,False,All-Rounder,True,0.5,0.5,sold,KKR,30.07,False,59405,mandeep singh,0.5,False,34,False,30.07
+2023,59520,Litton Das,Overseas,True,Wicketkeeper,True,0.5,0.5,sold,KKR,28.07,False,59520,litton das,0.5,False,32,False,28.07
+2023,157,Ajinkya Rahane,India,False,Batter,True,0.5,0.5,sold,CSK,34.07,False,157,ajinkya rahane,0.5,False,38,False,34.07
+2023,217,Romario Shepherd,West Indies,True,All-Rounder,True,0.5,0.5,sold,LSG,28.07,False,217,romario shepherd,0.5,False,32,False,28.07
+2023,58038,Naveen Ul Haq,Afghanistan,True,Bowler,True,0.5,0.5,sold,LSG,23.07,False,58038,naveen ul haq,0.5,False,27,False,23.07
+2023,28,Jaydev Unadkat,India,False,Bowler,True,0.5,0.5,sold,LSG,31.07,False,28,jaydev unadkat,0.5,False,35,False,31.07
+2023,59496,Piyush Chawla,India,False,Bowler,False,0.5,0.5,sold,MI,33.07,False,59496,piyush chawla,0.5,False,37,False,33.07
+2023,59790,Sikandar Raza,Overseas,True,All-Rounder,True,0.5,0.5,sold,PBKS,36.07,False,59790,sikandar raza,0.5,False,40,False,36.07
+2023,64,Donovan Ferreira,South Africa,True,Batter,True,0.2,0.5,sold,RR,24.07,False,64,donovan ferreira,0.2,False,28,False,24.07
+2023,130,Mayank Markande,India,False,Bowler,False,0.5,0.5,sold,SRH,25.07,False,130,mayank markande,0.5,False,29,False,25.07
+2023,192,Yash Thakur,India,False,Bowler,True,0.2,0.45,sold,LSG,23.07,False,192,yash thakur,0.2,False,27,False,23.07
+2023,59581,Harpreet Bhatia,India,False,Batter,False,0.2,0.4,sold,PBKS,31.07,False,59581,harpreet bhatia,0.2,False,35,False,31.07
+2023,59397,K.M. Asif,India,False,Bowler,False,0.3,0.3,sold,RR,29.07,False,59397,k m asif,0.3,False,33,False,29.07
+2023,59608,Upendra Singh Yadav,India,False,Wicketkeeper,False,0.2,0.25,sold,SRH,26.07,False,59608,upendra singh yadav,0.2,False,30,False,26.07
+2023,35,Ajay Mandal,India,False,All-Rounder,False,0.2,0.2,sold,CSK,26.07,False,35,ajay mandal,0.2,False,30,False,26.07
+2023,195,Nehal Wadhera,India,False,Batter,False,0.2,0.2,sold,MI,22.07,False,195,nehal wadhera,0.2,False,26,False,22.07
+2023,59791,Abdul P A,India,False,All-Rounder,False,0.2,0.2,sold,RR,24.07,False,59791,abdul p a,0.2,False,28,False,24.07
+2023,59792,Akash Vashisht,India,False,All-Rounder,False,0.2,0.2,sold,RR,27.07,False,59792,akash vashisht,0.2,False,31,False,27.07
+2023,59785,Bhagath Varma,India,False,All-Rounder,False,0.2,0.2,sold,CSK,24.07,False,59785,bhagath varma,0.2,False,28,False,24.07
+2023,58137,Kunal Rathore,India,False,Wicketkeeper,False,0.2,0.2,sold,RR,20.07,False,58137,kunal rathore,0.2,False,24,False,20.07
+2023,59452,Prerak Mankad,India,False,All-Rounder,False,0.2,0.2,sold,LSG,28.07,False,59452,prerak mankad,0.2,False,32,False,28.07
+2023,58142,Murugan Ashwin,India,False,Bowler,False,0.2,0.2,sold,RR,32.07,False,58142,murugan ashwin,0.2,False,36,False,32.07
+2023,59794,Sonu Yadav,India,False,All-Rounder,False,0.2,0.2,sold,RCB,23.07,False,59794,sonu yadav,0.2,False,27,False,23.07
+2023,58147,Himanshu Sharma,India,False,Bowler,False,0.2,0.2,sold,RCB,24.07,False,58147,himanshu sharma,0.2,False,28,False,24.07
+2023,59652,Yudhvir Charak,India,False,All-Rounder,False,0.2,0.2,sold,LSG,25.07,False,59652,yudhvir charak,0.2,False,29,False,25.07
+2023,58156,Manoj Bhandage,India,False,All-Rounder,False,0.2,0.2,sold,RCB,24.07,False,58156,manoj bhandage,0.2,False,28,False,24.07
+2023,219,Swapnil Singh,India,False,Batter,False,0.2,0.2,sold,LSG,31.07,False,219,swapnil singh,0.2,False,35,False,31.07
+2023,216,Suyash Sharma,India,False,Bowler,False,0.2,0.2,sold,KKR,19.07,False,216,suyash sharma,0.2,False,23,False,19.07
+2023,229,Kulwant Khejroliya,India,False,Bowler,False,0.2,0.2,sold,KKR,30.07,False,229,kulwant khejroliya,0.2,False,34,False,30.07
+2023,58113,Sanvir Singh,India,False,All-Rounder,False,0.2,0.2,sold,SRH,26.07,False,58113,sanvir singh,0.2,False,30,False,26.07
+2023,59789,Shivam Singh,India,False,All-Rounder,False,0.2,0.2,sold,PBKS,27.07,False,59789,shivam singh,0.0,True,31,False,27.07
+2023,107,Urvil Patel,India,False,Wicketkeeper,False,0.2,0.2,sold,GT,24.07,False,107,urvil patel,0.2,False,28,False,24.07
+2023,58107,Anmolpreet Singh,India,False,Batter,False,0.2,0.2,sold,SRH,24.07,False,58107,anmolpreet singh,0.2,False,28,False,24.07
+2023,59786,Shaik Rasheed,India,False,Batter,False,0.2,0.2,sold,CSK,18.07,False,59786,shaik rasheed,0.2,False,22,False,18.07
+2023,59797,Samarth Vyas,India,False,Batter,False,0.2,0.2,sold,SRH,26.07,False,59797,samarth vyas,0.2,False,30,False,26.07
+2023,193,Vishnu Vinod,India,False,Batter,False,0.2,0.2,sold,MI,28.07,False,193,vishnu vinod,0.2,False,32,False,28.07
+2023,59748,Duan Jansen,Overseas,True,All-Rounder,False,0.2,0.2,sold,MI,22.07,False,59748,duan jansen,0.2,False,26,False,22.07
+2023,21,Nitish Kumar Reddy,India,False,All-Rounder,True,0.2,0.2,sold,SRH,19.07,False,21,nitish kumar reddy,0.2,False,23,False,19.07
+2023,58195,Shams Mulani,India,False,All-Rounder,False,0.2,0.2,sold,MI,25.07,False,58195,shams mulani,0.2,False,29,False,25.07
+2023,58138,Vidwath Kaverappa,India,False,Bowler,False,0.2,0.2,sold,PBKS,23.07,False,58138,vidwath kaverappa,0.2,False,27,False,23.07
+2023,58146,Mohit Rathee,India,False,Bowler,False,0.2,0.2,sold,PBKS,23.07,False,58146,mohit rathee,0.2,False,27,False,23.07
+2023,58158,Raghav Goyal,India,False,All-Rounder,False,0.2,0.2,sold,MI,21.07,False,58158,raghav goyal,0.2,False,25,False,21.07
+2023,59912,Prenelan Subrayen,Overseas,True,All-Rounder,False,0.2,,unsold,,29.07,False,59912,prenelan subrayen,0.2,False,33,False,29.07
+2023,59868,Geet Puri,India,False,Bowler,False,0.2,,unsold,,28.07,False,59868,geet puri,0.2,False,32,False,28.07
+2023,59869,E. Sanketh,India,False,Bowler,False,0.2,,unsold,,23.07,False,59869,e sanketh,0.2,False,27,False,23.07
+2023,59870,Ajay Sarkar,India,False,Bowler,False,0.2,,unsold,,25.07,False,59870,ajay sarkar,0.2,False,29,False,25.07
+2023,240,Ashok Sharma,India,False,Bowler,True,0.2,,unsold,,20.07,False,240,ashok sharma,0.2,False,24,False,20.07
+2023,59871,Kanwar Singh,India,False,Bowler,False,0.2,,unsold,,31.07,False,59871,kanwar singh,0.2,False,35,False,31.07
+2023,59872,Shivam Chaudhary,India,False,Batter,False,0.2,,unsold,,25.07,False,59872,shivam chaudhary,0.2,False,29,False,25.07
+2023,59873,Ashwin Das,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,59873,ashwin das,0.2,False,30,False,26.07
+2023,59874,Chirag Jani,India,False,All-Rounder,False,0.2,,unsold,,33.07,False,59874,chirag jani,0.2,False,37,False,33.07
+2023,59682,Akshay Karnewar,India,False,All-Rounder,False,0.2,,unsold,,30.07,False,59682,akshay karnewar,0.2,False,34,False,30.07
+2023,59875,Bhagmender Lather,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,59875,bhagmender lather,0.2,False,29,False,25.07
+2023,59684,Lone Muzaffar,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59684,lone muzaffar,0.2,False,29,False,25.07
+2023,59742,Pulkit Narang,India,False,Bowler,False,0.2,,unsold,,28.07,False,59742,pulkit narang,0.2,False,32,False,28.07
+2023,59876,Rohit Rayudu,India,False,All-Rounder,False,0.2,,unsold,,28.07,False,59876,rohit rayudu,0.2,False,32,False,28.07
+2023,47,Sameer Rizvi,India,False,Batter,False,0.2,,unsold,,18.07,False,47,sameer rizvi,0.2,False,22,False,18.07
+2023,59877,Tunish Sawkar,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,59877,tunish sawkar,0.2,False,28,False,24.07
+2023,58016,Auqib Dar,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,58016,auqib dar,0.2,False,30,False,26.07
+2023,59878,Mukhtar Hussain,India,False,Bowler,False,0.2,,unsold,,23.07,False,59878,mukhtar hussain,0.2,False,27,False,23.07
+2023,126,Ashwani Kumar,India,False,Bowler,False,0.2,,unsold,,21.07,False,126,ashwani kumar,0.2,False,25,False,21.07
+2023,59879,Hemant Kumar,India,False,Bowler,False,0.2,,unsold,,27.07,False,59879,hemant kumar,0.2,False,31,False,27.07
+2023,59712,Nathan McAndrew,Overseas,True,All-Rounder,False,0.2,,unsold,,29.07,False,59712,nathan mcandrew,0.2,False,33,False,29.07
+2023,58293,Rajesh Mohanty,India,False,Bowler,False,0.2,,unsold,,22.07,False,58293,rajesh mohanty,0.2,False,26,False,22.07
+2023,59711,Ravi Sharma,India,False,Bowler,False,0.2,,unsold,,26.07,False,59711,ravi sharma,0.2,False,30,False,26.07
+2023,59880,Vikash Singh,India,False,Bowler,False,0.2,,unsold,,28.07,False,59880,vikash singh,0.2,False,32,False,28.07
+2023,59703,Ruben Trumpelmann,Overseas,True,Bowler,False,0.2,,unsold,,24.07,False,59703,ruben trumpelmann,0.2,False,28,False,24.07
+2023,59881,Koushik Vasuki,India,False,Bowler,False,0.2,,unsold,,30.07,False,59881,koushik vasuki,0.2,False,34,False,30.07
+2023,59593,Vasu Vats,India,False,Bowler,False,0.2,,unsold,,20.07,False,59593,vasu vats,0.2,False,24,False,20.07
+2023,58099,Shubham Agrawal,India,False,Bowler,False,0.2,,unsold,,29.07,False,58099,shubham agrawal,0.2,False,33,False,29.07
+2023,59650,Baba Aparajith,India,False,All-Rounder,False,0.2,,unsold,,28.07,False,59650,baba aparajith,0.2,False,32,False,28.07
+2023,99,Anshul Kamboj,India,False,Bowler,True,0.2,,unsold,,21.07,False,99,anshul kamboj,0.2,False,25,False,21.07
+2023,59736,Azim Kazi,India,False,Batter,False,0.2,,unsold,,29.07,False,59736,azim kazi,0.2,False,33,False,29.07
+2023,59749,Dev Lakra,India,False,All-Rounder,False,0.2,,unsold,,19.07,False,59749,dev lakra,0.2,False,23,False,19.07
+2023,59761,Jitender Pal,India,False,All-Rounder,False,0.2,,unsold,,22.07,False,59761,jitender pal,0.2,False,26,False,22.07
+2023,59599,Ritwik Roy Chowdhury,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,59599,ritwik roy chowdhury,0.2,False,31,False,27.07
+2023,58199,Utkarsh Singh,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,58199,utkarsh singh,0.2,False,28,False,24.07
+2023,59708,Shubham Singh,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59708,shubham singh,0.2,False,29,False,25.07
+2023,59882,Avneesh Sudha,India,False,Wicketkeeper,False,0.2,,unsold,,21.07,False,59882,avneesh sudha,0.2,False,25,False,21.07
+2023,59883,Asad Jamil Ahmed,India,False,Bowler,False,0.2,,unsold,,23.07,False,59883,asad jamil ahmed,0.2,False,27,False,23.07
+2023,59699,Bandaru Ayyappa,India,False,Bowler,False,0.2,,unsold,,30.07,False,59699,bandaru ayyappa,0.2,False,34,False,30.07
+2023,59884,Aashish Bhatt,India,False,Bowler,False,0.2,,unsold,,19.07,False,59884,aashish bhatt,0.2,False,23,False,19.07
+2023,59885,McKenny Clarke,Overseas,True,Bowler,False,0.2,,unsold,,19.07,False,59885,mckenny clarke,0.2,False,23,False,19.07
+2023,58243,Shubham Kapse,India,False,Bowler,False,0.2,,unsold,,28.07,False,58243,shubham kapse,0.2,False,32,False,28.07
+2023,59886,Gourav Koul,India,False,Bowler,False,0.2,,unsold,,24.07,False,59886,gourav koul,0.2,False,28,False,24.07
+2023,59887,Raunak Kumar,India,False,Bowler,False,0.2,,unsold,,19.07,False,59887,raunak kumar,0.2,False,23,False,19.07
+2023,59888,Trilok Nag,India,False,Bowler,False,0.2,,unsold,,22.07,False,59888,trilok nag,0.2,False,26,False,22.07
+2023,59889,Atal Bihari Rai,India,False,Bowler,False,0.2,,unsold,,23.07,False,59889,atal bihari rai,0.2,False,27,False,23.07
+2023,59890,Ramon Simmonds,Overseas,True,Bowler,False,0.2,,unsold,,21.07,False,59890,ramon simmonds,0.2,False,25,False,21.07
+2023,59891,Rajeev Singh,India,False,Bowler,False,0.2,,unsold,,27.07,False,59891,rajeev singh,0.2,False,31,False,27.07
+2023,59892,Mohd. Wasim,India,False,Bowler,False,0.2,,unsold,,23.07,False,59892,mohd wasim,0.2,False,27,False,23.07
+2023,114,Atharva Ankolekar,India,False,Batter,False,0.2,,unsold,,22.07,False,114,atharva ankolekar,0.2,False,26,False,22.07
+2023,59755,Khizar Dafedar,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59755,khizar dafedar,0.2,False,29,False,25.07
+2023,122,Naman Dhir,India,False,Batter,True,0.2,,unsold,,22.07,False,122,naman dhir,0.2,False,26,False,22.07
+2023,59756,Sahil Dhiwan,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59756,sahil dhiwan,0.2,False,29,False,25.07
+2023,59893,Sampark Gupta,India,False,All-Rounder,False,0.2,,unsold,,21.07,False,59893,sampark gupta,0.2,False,25,False,21.07
+2023,59894,Jordan Hermann,Overseas,True,All-Rounder,False,0.2,,unsold,,20.07,False,59894,jordan hermann,0.2,False,24,False,20.07
+2023,59621,Hayden Kerr,Overseas,True,All-Rounder,False,0.2,,unsold,,26.07,False,59621,hayden kerr,0.2,False,30,False,26.07
+2023,59895,Salman Khan,India,False,Batter,False,0.2,,unsold,,23.07,False,59895,salman khan,0.2,False,27,False,23.07
+2023,58129,Sairaj Patil,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,58129,sairaj patil,0.2,False,30,False,26.07
+2023,59896,Divyaansh Saxena,India,False,All-Rounder,False,0.2,,unsold,,21.07,False,59896,divyaansh saxena,0.2,False,25,False,21.07
+2023,59746,Purnank Tyagi,India,False,All-Rounder,False,0.2,,unsold,,21.07,False,59746,purnank tyagi,0.2,False,25,False,21.07
+2023,274,Prince Yadav,India,False,Bowler,True,0.2,,unsold,,20.07,False,274,prince yadav,0.2,False,24,False,20.07
+2023,59897,Deepraj Gaonkar,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,59897,deepraj gaonkar,0.2,False,28,False,24.07
+2023,59464,Shubham Garhwal,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,59464,shubham garhwal,0.2,False,31,False,27.07
+2023,59898,Deepesh Nailwal,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59898,deepesh nailwal,0.2,False,29,False,25.07
+2023,59899,Arjun Rapria,India,False,All-Rounder,False,0.2,,unsold,,22.07,False,59899,arjun rapria,0.2,False,26,False,22.07
+2023,59680,Shashwat Rawat,India,False,Batter,False,0.2,,unsold,,21.07,False,59680,shashwat rawat,0.2,False,25,False,21.07
+2023,59900,Sumit Ruikar,India,False,All-Rounder,False,0.2,,unsold,,32.07,False,59900,sumit ruikar,0.2,False,36,False,32.07
+2023,59827,Shivam Sharma,India,False,Bowler,False,0.2,,unsold,,27.07,False,59827,shivam sharma,0.2,False,31,False,27.07
+2023,59901,Rajandeep Singh,India,False,All-Rounder,False,0.2,,unsold,,20.07,False,59901,rajandeep singh,0.2,False,24,False,20.07
+2023,59465,Anunay Singh,India,False,All-Rounder,False,0.2,,unsold,,29.07,False,59465,anunay singh,0.2,False,33,False,29.07
+2023,59902,Digvesh Singh,India,False,Bowler,False,0.2,,unsold,,22.07,False,59902,digvesh singh,0.2,False,26,False,22.07
+2023,59765,Pranshu Vijayran,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,59765,pranshu vijayran,0.2,False,31,False,27.07
+2023,58267,Prerit Dutta,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,58267,prerit dutta,0.2,False,28,False,24.07
+2023,93,Ramakrishna Ghosh,India,False,Batter,False,0.2,,unsold,,25.07,False,93,ramakrishna ghosh,0.2,False,29,False,25.07
+2023,58234,Shubhang Hegde,India,False,All-Rounder,False,0.2,,unsold,,21.07,False,58234,shubhang hegde,0.2,False,25,False,21.07
+2023,59903,Shamshuzama Kazi,India,False,All-Rounder,False,0.2,,unsold,,28.07,False,59903,shamshuzama kazi,0.2,False,32,False,28.07
+2023,58189,Ayaz Khan,India,False,Batter,False,0.2,,unsold,,20.07,False,58189,ayaz khan,0.2,False,24,False,20.07
+2023,59904,Amit Pachhara,India,False,Batter,False,0.2,,unsold,,27.07,False,59904,amit pachhara,0.2,False,31,False,27.07
+2023,59905,Akul Pandove,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,59905,akul pandove,0.2,False,28,False,24.07
+2023,59906,Garv Sangwan,India,False,All-Rounder,False,0.2,,unsold,,18.07,False,59906,garv sangwan,0.2,False,22,False,18.07
+2023,59707,Shubham Sharma,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59707,shubham sharma,0.2,False,29,False,25.07
+2023,59732,Amit Yadav,India,False,All-Rounder,False,0.2,,unsold,,33.07,False,59732,amit yadav,0.2,False,37,False,33.07
+2023,59691,Amit Ali,India,False,All-Rounder,False,0.2,,unsold,,20.07,False,59691,amit ali,0.2,False,24,False,20.07
+2023,58280,Rishabh Chauhan,India,False,All-Rounder,False,0.2,,unsold,,23.07,False,58280,rishabh chauhan,0.2,False,27,False,23.07
+2023,59907,Matthew Forde,Overseas,True,All-Rounder,True,0.2,,unsold,,20.07,False,59907,matthew forde,0.2,False,24,False,20.07
+2023,58268,Sammar Gajjar,India,False,All-Rounder,False,0.2,,unsold,,19.07,False,58268,sammar gajjar,0.2,False,23,False,19.07
+2023,59908,Rajneesh Gurbani,India,False,Bowler,False,0.2,,unsold,,29.07,False,59908,rajneesh gurbani,0.2,False,33,False,29.07
+2023,59909,Divyansh Joshi,India,False,All-Rounder,False,0.2,,unsold,,21.07,False,59909,divyansh joshi,0.2,False,25,False,21.07
+2023,59623,Dhruv Patel,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,59623,dhruv patel,0.2,False,28,False,24.07
+2023,59910,Jack Prestwidge,Overseas,True,All-Rounder,False,0.2,,unsold,,26.07,False,59910,jack prestwidge,0.2,False,30,False,26.07
+2023,59911,Aditya Sarvate,India,False,All-Rounder,False,0.2,,unsold,,32.07,False,59911,aditya sarvate,0.2,False,36,False,32.07
+2023,58257,Sagar Solanki,India,False,All-Rounder,False,0.2,,unsold,,22.07,False,58257,sagar solanki,0.2,False,26,False,22.07
+2023,59815,Shubham Khajuria,India,False,Batter,False,0.2,,unsold,,27.07,False,59815,shubham khajuria,0.2,False,31,False,27.07
+2023,58123,Rohan Kunnummal,India,False,Batter,False,0.2,,unsold,,24.07,False,58123,rohan kunnummal,0.2,False,28,False,24.07
+2023,59816,Chethan L.R.,India,False,Batter,False,0.2,,unsold,,22.07,False,59816,chethan l r,0.2,False,26,False,22.07
+2023,270,Himmat Singh,India,False,Batter,False,0.2,,unsold,,26.07,False,270,himmat singh,0.2,False,30,False,26.07
+2023,117,Corbin Bosch,South Africa,True,All-Rounder,True,0.2,,unsold,,28.07,False,117,corbin bosch,0.2,False,32,False,28.07
+2023,59817,Priyam Garg,India,False,Batter,False,0.2,,unsold,,21.07,False,59817,priyam garg,0.2,False,25,False,21.07
+2023,59622,Saurabh Kumar,India,False,All-Rounder,False,0.2,,unsold,,29.07,False,59622,saurabh kumar,0.2,False,33,False,29.07
+2023,190,Shashank Singh,India,False,Batter,False,0.2,,unsold,,31.07,False,190,shashank singh,0.2,False,35,False,31.07
+2023,59587,Mohammed Azharuddeen,India,False,Wicketkeeper,False,0.2,,unsold,,28.07,False,59587,mohammed azharuddeen,0.2,False,32,False,28.07
+2023,59818,Dinesh Bana,India,False,Batter,False,0.2,,unsold,,18.07,False,59818,dinesh bana,0.2,False,22,False,18.07
+2023,58291,Abhimanyu Easwaran,India,False,Batter,False,0.2,,unsold,,27.07,False,58291,abhimanyu easwaran,0.2,False,31,False,27.07
+2023,59683,Sumit Kumar,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,59683,sumit kumar,0.2,False,30,False,26.07
+2023,59594,Mujtaba Yousuf,India,False,Bowler,False,0.2,,unsold,,20.07,False,59594,mujtaba yousuf,0.2,False,24,False,20.07
+2023,58181,Chintal Gandhi,India,False,Bowler,False,0.2,,unsold,,28.07,False,58181,chintal gandhi,0.2,False,32,False,28.07
+2023,94,Shreyas Gopal,India,False,All-Rounder,False,0.2,,unsold,,29.07,False,94,shreyas gopal,0.2,False,33,False,29.07
+2023,59819,S Midhun,India,False,Bowler,False,0.2,,unsold,,28.07,False,59819,s midhun,0.2,False,32,False,28.07
+2023,59637,Izharulhuq Naveed,Overseas,True,Bowler,False,0.2,,unsold,,19.07,False,59637,izharulhuq naveed,0.2,False,23,False,19.07
+2023,59589,Sachin Baby,India,False,Batter,False,0.2,,unsold,,33.07,False,59589,sachin baby,0.2,False,37,False,33.07
+2023,59404,Ashwin Hebbar,India,False,Batter,False,0.2,,unsold,,27.07,False,59404,ashwin hebbar,0.2,False,31,False,27.07
+2023,58124,Pukhraj Mann,India,False,Batter,False,0.2,,unsold,,21.07,False,58124,pukhraj mann,0.2,False,25,False,21.07
+2023,263,Akshat Raghuwanshi,India,False,Batter,False,0.2,,unsold,,19.07,False,263,akshat raghuwanshi,0.2,False,23,False,19.07
+2023,59590,Himanshu Rana,India,False,Batter,False,0.2,,unsold,,24.07,False,59590,himanshu rana,0.2,False,28,False,24.07
+2023,59820,Shoun Roger,India,False,Batter,False,0.2,,unsold,,20.07,False,59820,shoun roger,0.2,False,24,False,20.07
+2023,58290,Virat Singh,India,False,Batter,False,0.2,,unsold,,24.07,False,58290,virat singh,0.2,False,28,False,24.07
+2023,5,Gerald Coetzee,South Africa,True,Bowler,True,0.2,,unsold,,22.07,False,5,gerald coetzee,0.2,False,26,False,22.07
+2023,59821,Evan Jones,Overseas,True,All-Rounder,False,0.2,,unsold,,26.07,False,59821,evan jones,0.2,False,30,False,26.07
+2023,58160,Abid Mushtaq,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,58160,abid mushtaq,0.2,False,29,False,25.07
+2023,189,Suryansh Shedge,India,False,Batter,True,0.2,,unsold,,19.07,False,189,suryansh shedge,0.2,False,23,False,19.07
+2023,58163,Jagadeesha Suchith,India,False,All-Rounder,False,0.2,,unsold,,28.07,False,58163,jagadeesha suchith,0.2,False,32,False,28.07
+2023,58132,Ricky Bhui,India,False,Wicketkeeper,False,0.2,,unsold,,26.07,False,58132,ricky bhui,0.2,False,30,False,26.07
+2023,59426,Baba Indrajith,India,False,Wicketkeeper,False,0.2,,unsold,,28.07,False,59426,baba indrajith,0.2,False,32,False,28.07
+2023,59423,Sheldon Jackson,India,False,Batter,False,0.2,,unsold,,36.07,False,59423,sheldon jackson,0.2,False,40,False,36.07
+2023,59442,Aryan Juyal,India,False,Wicketkeeper,False,0.2,,unsold,,21.07,False,59442,aryan juyal,0.2,False,25,False,21.07
+2023,59822,Kirant Shinde,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,59822,kirant shinde,0.2,False,29,False,25.07
+2023,166,Luvnith Sisodia,India,False,Wicketkeeper,False,0.2,,unsold,,22.07,False,166,luvnith sisodia,0.2,False,26,False,22.07
+2023,58168,Vishnu Solanki,India,False,Wicketkeeper,False,0.2,,unsold,,30.07,False,58168,vishnu solanki,0.2,False,34,False,30.07
+2023,58205,Ravi Kumar,India,False,Bowler,False,0.2,,unsold,,19.07,False,58205,ravi kumar,0.2,False,23,False,19.07
+2023,71,Sushant Mishra,India,False,Bowler,False,0.2,,unsold,,21.07,False,71,sushant mishra,0.2,False,25,False,21.07
+2023,59592,Arzan Nagwaswalla,India,False,Bowler,False,0.2,,unsold,,25.07,False,59592,arzan nagwaswalla,0.2,False,29,False,25.07
+2023,58208,Ishan Porel,India,False,Bowler,False,0.2,,unsold,,24.07,False,58208,ishan porel,0.2,False,28,False,24.07
+2023,59438,Basil Thampi,India,False,Bowler,False,0.2,,unsold,,29.07,False,59438,basil thampi,0.2,False,33,False,29.07
+2023,59823,Paul Van Meekeren,Overseas,True,Bowler,False,0.2,,unsold,,29.07,False,59823,paul van meekeren,0.2,False,33,False,29.07
+2023,59610,Vyshak Vijay Kumar,India,False,All-Rounder,False,0.2,,unsold,,25.07,False,59610,vyshak vijay kumar,0.2,False,29,False,25.07
+2023,59824,S.Ajith Ram,India,False,Bowler,False,0.2,,unsold,,24.07,False,59824,s ajith ram,0.2,False,28,False,24.07
+2023,59635,Satyajeet Bachhav,India,False,Bowler,False,0.2,,unsold,,29.07,False,59635,satyajeet bachhav,0.2,False,33,False,29.07
+2023,58143,Tejas Baroka,India,False,Bowler,False,0.2,,unsold,,26.07,False,58143,tejas baroka,0.2,False,30,False,26.07
+2023,59611,Yuvraj Chudasama,India,False,Bowler,False,0.2,,unsold,,27.07,False,59611,yuvraj chudasama,0.2,False,31,False,27.07
+2023,59825,Peter Hatzoglou,Overseas,True,Bowler,False,0.2,,unsold,,24.07,False,59825,peter hatzoglou,0.2,False,28,False,24.07
+2023,59826,Karthik Meiyappan,Overseas,True,Bowler,False,0.2,,unsold,,22.07,False,59826,karthik meiyappan,0.2,False,26,False,22.07
+2023,172,Priyansh Arya,India,False,Batter,False,0.2,,unsold,,21.07,False,172,priyansh arya,0.2,False,25,False,21.07
+2023,251,Matthew Breetzke,South Africa,True,Batter,True,0.2,,unsold,,24.07,False,251,matthew breetzke,0.2,False,28,False,24.07
+2023,59595,Shivam Chauhan,India,False,Batter,False,0.2,,unsold,,25.07,False,59595,shivam chauhan,0.2,False,29,False,25.07
+2023,59618,Rahul Gahlaut,India,False,Batter,False,0.2,,unsold,,27.07,False,59618,rahul gahlaut,0.2,False,31,False,27.07
+2023,59828,Sudip Gharami,India,False,Batter,False,0.2,,unsold,,23.07,False,59828,sudip gharami,0.2,False,27,False,23.07
+2023,59829,C. Hari Nishaanth,India,False,Batter,False,0.2,,unsold,,26.07,False,59829,c hari nishaanth,0.2,False,30,False,26.07
+2023,59619,Amandeep Khare,India,False,Batter,False,0.2,,unsold,,25.07,False,59619,amandeep khare,0.2,False,29,False,25.07
+2023,58153,Bhanu Pania,India,False,Batter,False,0.2,,unsold,,26.07,False,58153,bhanu pania,0.2,False,30,False,26.07
+2023,59830,Ekant Sen,India,False,Batter,False,0.2,,unsold,,27.07,False,59830,ekant sen,0.2,False,31,False,27.07
+2023,269,Akash Singh,India,False,Bowler,False,0.2,,unsold,,20.07,False,269,akash singh,0.2,False,24,False,20.07
+2023,58249,Himanshu Bisht,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,58249,himanshu bisht,0.2,False,30,False,26.07
+2023,59758,Mickil Jaiswal,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,59758,mickil jaiswal,0.2,False,28,False,24.07
+2023,59831,G.Aniketh Reddy,India,False,All-Rounder,False,0.2,,unsold,,22.07,False,59831,g aniketh reddy,0.2,False,26,False,22.07
+2023,58161,Atit Sheth,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,58161,atit sheth,0.2,False,30,False,26.07
+2023,59588,M. Siddharth,India,False,Bowler,False,0.2,,unsold,,24.07,False,59588,m siddharth,0.2,False,28,False,24.07
+2023,58164,Tanay Thyagarajann,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,58164,tanay thyagarajann,0.2,False,31,False,27.07
+2023,59832,Sumeet Verma,India,False,Batter,False,0.2,,unsold,,32.07,False,59832,sumeet verma,0.2,False,36,False,32.07
+2023,58201,Sanjay Yadav,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,58201,sanjay yadav,0.2,False,31,False,27.07
+2023,58165,Ajitesh Guruswamy,India,False,Wicketkeeper,False,0.2,,unsold,,20.07,False,58165,ajitesh guruswamy,0.2,False,24,False,20.07
+2023,59833,Yash Kothari,India,False,Wicketkeeper,False,0.2,,unsold,,27.07,False,59833,yash kothari,0.2,False,31,False,27.07
+2023,59834,Suresh Kumar,India,False,Wicketkeeper,False,0.2,,unsold,,31.07,False,59834,suresh kumar,0.2,False,35,False,31.07
+2023,231,Kumar Kushagra,India,False,Wicketkeeper,False,0.2,,unsold,,18.07,False,231,kumar kushagra,0.2,False,22,False,18.07
+2023,59835,Anmol Malhotra,India,False,Wicketkeeper,False,0.2,,unsold,,26.07,False,59835,anmol malhotra,0.2,False,30,False,26.07
+2023,131,Robin Minz,India,False,Batter,False,0.2,,unsold,,20.07,False,131,robin minz,0.2,False,24,False,20.07
+2023,59836,Agniv Pan,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,59836,agniv pan,0.2,False,29,False,25.07
+2023,59837,Priyesh Patel,India,False,Wicketkeeper,False,0.2,,unsold,,21.07,False,59837,priyesh patel,0.2,False,25,False,21.07
+2023,59838,Mitesh Patel,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,59838,mitesh patel,0.2,False,29,False,25.07
+2023,44,Abishek Porel,India,False,Wicketkeeper,False,0.2,,unsold,,20.07,False,44,abishek porel,0.2,False,24,False,20.07
+2023,59731,Bharat Sharma,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,59731,bharat sharma,0.2,False,31,False,27.07
+2023,59839,Vivek Singh,India,False,All-Rounder,False,0.2,,unsold,,29.07,False,59839,vivek singh,0.2,False,33,False,29.07
+2023,59428,Abhijeet Tomar,India,False,Batter,False,0.2,,unsold,,27.07,False,59428,abhijeet tomar,0.2,False,31,False,27.07
+2023,59840,Basit Bashir,India,False,Bowler,False,0.2,,unsold,,19.07,False,59840,basit bashir,0.2,False,23,False,19.07
+2023,58,Nandre Burger,South Africa,True,Bowler,True,0.2,,unsold,,27.07,False,58,nandre burger,0.2,False,31,False,27.07
+2023,200,Rasikh Dar,India,False,Bowler,False,0.2,,unsold,,22.07,False,200,rasikh dar,0.2,False,26,False,22.07
+2023,24,Sakib Hussain,India,False,Bowler,False,0.2,,unsold,,17.07,False,24,sakib hussain,0.2,False,21,False,17.07
+2023,58224,Waseem Khanday,India,False,Bowler,False,0.2,,unsold,,22.07,False,58224,waseem khanday,0.2,False,26,False,22.07
+2023,59841,Ravi Kiran Majeti,India,False,Bowler,False,0.2,,unsold,,31.07,False,59841,ravi kiran majeti,0.2,False,35,False,31.07
+2023,59609,Lukman Hussain Meriwala,India,False,Bowler,False,0.2,,unsold,,30.07,False,59609,lukman hussain meriwala,0.2,False,34,False,30.07
+2023,59688,Anuj Raj,India,False,Bowler,False,0.2,,unsold,,22.07,False,59688,anuj raj,0.2,False,26,False,22.07
+2023,59432,Ankit Singh Rajpoot,India,False,Bowler,False,0.2,,unsold,,28.07,False,59432,ankit singh rajpoot,0.2,False,32,False,28.07
+2023,58018,Prithviraj Yarra,India,False,Bowler,False,0.2,,unsold,,24.07,False,58018,prithviraj yarra,0.2,False,28,False,24.07
+2023,59842,Mushtaq Beg,India,False,Bowler,False,0.2,,unsold,,24.07,False,59842,mushtaq beg,0.2,False,28,False,24.07
+2023,59843,Rocky Bhasker,India,False,Bowler,False,0.2,,unsold,,29.07,False,59843,rocky bhasker,0.2,False,33,False,29.07
+2023,59844,Sanjith Devaraj,India,False,Bowler,False,0.2,,unsold,,25.07,False,59844,sanjith devaraj,0.2,False,29,False,25.07
+2023,59845,Allah Mohammad,Overseas,True,Bowler,False,0.2,,unsold,,15.07,False,59845,allah mohammad,0.2,False,19,False,15.07
+2023,59846,Lalit Mohan,India,False,Bowler,False,0.2,,unsold,,32.07,False,59846,lalit mohan,0.2,False,36,False,32.07
+2023,59847,Bhuwan Rohilla,India,False,Bowler,False,0.2,,unsold,,21.07,False,59847,bhuwan rohilla,0.2,False,25,False,21.07
+2023,59848,Aman Sharma,India,False,Bowler,False,0.2,,unsold,,25.07,False,59848,aman sharma,0.2,False,29,False,25.07
+2023,244,Manav Suthar,India,False,Bowler,True,0.2,,unsold,,20.07,False,244,manav suthar,0.2,False,24,False,20.07
+2023,59849,Anirudh Balachander,India,False,Batter,False,0.2,,unsold,,28.07,False,59849,anirudh balachander,0.2,False,32,False,28.07
+2023,59850,Gourav Choudhary,India,False,Wicketkeeper,False,0.2,,unsold,,24.07,False,59850,gourav choudhary,0.2,False,28,False,24.07
+2023,58134,Saurav Chuahan,India,False,Wicketkeeper,False,0.2,,unsold,,22.07,False,58134,saurav chuahan,0.2,False,26,False,22.07
+2023,59851,Kumar Deobrat,India,False,All-Rounder,False,0.2,,unsold,,30.07,False,59851,kumar deobrat,0.2,False,34,False,30.07
+2023,59704,Chirag Gandhi,India,False,Batter,False,0.2,,unsold,,32.07,False,59704,chirag gandhi,0.2,False,36,False,32.07
+2023,59852,Arman Jaffer,India,False,Batter,False,0.2,,unsold,,24.07,False,59852,arman jaffer,0.2,False,28,False,24.07
+2023,59853,Madhav Kaushik,India,False,Batter,False,0.2,,unsold,,24.07,False,59853,madhav kaushik,0.2,False,28,False,24.07
+2023,59598,Priyank Panchal,India,False,Batter,False,0.2,,unsold,,32.07,False,59598,priyank panchal,0.2,False,36,False,32.07
+2023,59854,Ayush Pandey,India,False,Batter,False,0.2,,unsold,,19.07,False,59854,ayush pandey,0.2,False,23,False,19.07
+2023,59855,Rohan Patil,India,False,Batter,False,0.2,,unsold,,21.07,False,59855,rohan patil,0.2,False,25,False,21.07
+2023,59856,Sanjay Ramaswamy,India,False,Batter,False,0.2,,unsold,,27.07,False,59856,sanjay ramaswamy,0.2,False,31,False,27.07
+2023,58222,Siddharth Yadav,India,False,All-Rounder,False,0.2,,unsold,,19.07,False,58222,siddharth yadav,0.2,False,23,False,19.07
+2023,59651,Prayas Barman,India,False,All-Rounder,False,0.2,,unsold,,20.07,False,59651,prayas barman,0.2,False,24,False,20.07
+2023,58133,Rahul Buddhi,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,58133,rahul buddhi,0.2,False,29,False,25.07
+2023,59857,Vaisakh Chandran,India,False,All-Rounder,False,0.2,,unsold,,26.07,False,59857,vaisakh chandran,0.2,False,30,False,26.07
+2023,59455,Writtick Chatterjee,India,False,All-Rounder,False,0.2,,unsold,,30.07,False,59455,writtick chatterjee,0.2,False,34,False,30.07
+2023,59603,Prashant Chopra,India,False,Batter,False,0.2,,unsold,,30.07,False,59603,prashant chopra,0.2,False,34,False,30.07
+2023,8,Harsh Dubey,India,False,Bowler,True,0.2,,unsold,,20.07,False,8,harsh dubey,0.2,False,24,False,20.07
+2023,58110,Tanush Kotian,India,False,All-Rounder,False,0.2,,unsold,,24.07,False,58110,tanush kotian,0.2,False,28,False,24.07
+2023,58219,Ninad Rathva,India,False,All-Rounder,False,0.2,,unsold,,23.07,False,58219,ninad rathva,0.2,False,27,False,23.07
+2023,59858,B. Surya,India,False,Bowler,False,0.2,,unsold,,26.07,False,59858,b surya,0.2,False,30,False,26.07
+2023,59655,Shivank Vashisth,India,False,All-Rounder,False,0.2,,unsold,,27.07,False,59655,shivank vashisth,0.2,False,31,False,27.07
+2023,59602,Ankush Bains,India,False,Wicketkeeper,False,0.2,,unsold,,26.07,False,59602,ankush bains,0.2,False,30,False,26.07
+2023,59859,Christopher Benjamin,Overseas,True,Wicketkeeper,False,0.2,,unsold,,23.07,False,59859,christopher benjamin,0.2,False,27,False,23.07
+2023,226,Connor Esterhuizen,South Africa,True,Wicketkeeper,False,0.2,,unsold,,21.07,False,226,connor esterhuizen,0.2,False,25,False,21.07
+2023,59860,Mohd Arslan Khan,India,False,All-Rounder,False,0.2,,unsold,,23.07,False,59860,mohd arslan khan,0.2,False,27,False,23.07
+2023,59861,Mamidi Krishna,India,False,Wicketkeeper,False,0.2,,unsold,,21.07,False,59861,mamidi krishna,0.2,False,25,False,21.07
+2023,59660,Fazil Makaya,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,59660,fazil makaya,0.2,False,29,False,25.07
+2023,59862,Akshdeep Nath,India,False,All-Rounder,False,0.2,,unsold,,29.07,False,59862,akshdeep nath,0.2,False,33,False,29.07
+2023,59863,Deepak Punia,India,False,All-Rounder,False,0.2,,unsold,,29.07,False,59863,deepak punia,0.2,False,33,False,29.07
+2023,59864,Ateev Saini,India,False,Wicketkeeper,False,0.2,,unsold,,26.07,False,59864,ateev saini,0.2,False,30,False,26.07
+2023,58167,Bipin Saurabh,India,False,Wicketkeeper,False,0.2,,unsold,,23.07,False,58167,bipin saurabh,0.2,False,27,False,23.07
+2023,59628,B.R. Sharath,India,False,Wicketkeeper,False,0.2,,unsold,,26.07,False,59628,b r sharath,0.2,False,30,False,26.07
+2023,59763,Yashovardhan Singh,India,False,Wicketkeeper,False,0.2,,unsold,,20.07,False,59763,yashovardhan singh,0.2,False,24,False,20.07
+2023,59865,Lakshay Thareja,India,False,Wicketkeeper,False,0.2,,unsold,,25.07,False,59865,lakshay thareja,0.2,False,29,False,25.07
+2023,59629,Mohit Avasthi,India,False,Bowler,False,0.2,,unsold,,30.07,False,59629,mohit avasthi,0.2,False,34,False,30.07
+2023,59720,Ottneil Baartman,Overseas,True,Bowler,True,0.2,,unsold,,29.07,False,59720,ottneil baartman,0.2,False,33,False,29.07
+2023,59700,Gurnoor Singh Brar,India,False,Bowler,False,0.2,,unsold,,22.07,False,59700,gurnoor singh brar,0.2,False,26,False,22.07
+2023,59866,Shahrukh Dar,India,False,Bowler,False,0.2,,unsold,,29.07,False,59866,shahrukh dar,0.2,False,33,False,29.07
+2023,58204,Pankaj Jaswal,India,False,Bowler,False,0.2,,unsold,,27.07,False,58204,pankaj jaswal,0.2,False,31,False,27.07
+2023,59867,Venkatesh Muralidhara,India,False,Bowler,False,0.2,,unsold,,22.07,False,59867,venkatesh muralidhara,0.2,False,26,False,22.07
+2023,59600,Apoorv Wankhade,India,False,Batter,False,0.3,,unsold,,30.07,False,59600,apoorv wankhade,0.3,False,34,False,30.07
+2023,59779,Lance Morris,Overseas,True,Bowler,True,0.3,,unsold,,24.07,False,59779,lance morris,0.3,False,28,False,24.07
+2023,59664,Aniket Choudhary,India,False,Bowler,False,0.3,,unsold,,32.07,False,59664,aniket choudhary,0.3,False,36,False,32.07
+2023,59814,James Fuller,Overseas,True,All-Rounder,False,0.4,,unsold,,32.07,False,59814,james fuller,0.4,False,36,False,32.07
+2023,59813,Thomas Helm,Overseas,True,Bowler,False,0.4,,unsold,,28.07,False,59813,thomas helm,0.4,False,32,False,28.07
+2023,59811,Will Smeed,Overseas,True,Batter,False,0.4,,unsold,,21.07,False,59811,will smeed,0.4,False,25,False,21.07
+2023,59812,Jordan Thompson,Overseas,True,All-Rounder,False,0.4,,unsold,,26.07,False,59812,jordan thompson,0.4,False,30,False,26.07
+2023,30,Rehan Ahmed,England,True,Batter,True,0.4,,unsold,,18.07,False,30,rehan ahmed,0.4,False,22,False,18.07
+2023,59454,Benny Howell,Overseas,True,All-Rounder,False,0.4,,unsold,,34.07,False,59454,benny howell,0.4,False,38,False,34.07
+2023,128,Keshav Maharaj,South Africa,True,Bowler,True,0.5,,unsold,,32.07,False,128,keshav maharaj,0.5,False,36,False,32.07
+2023,59804,Lorcan Tucker,Overseas,True,Wicketkeeper,True,0.5,,unsold,,26.07,False,59804,lorcan tucker,0.5,False,30,False,26.07
+2023,59435,Shahbaz Nadeem,India,False,Bowler,True,0.5,,unsold,,33.07,False,59435,shahbaz nadeem,0.5,False,37,False,33.07
+2023,58055,Reeza Hendricks,South Africa,True,Batter,True,0.5,,unsold,,33.07,False,58055,reeza hendricks,0.5,False,37,False,33.07
+2023,59805,Christiaan Jonker,Overseas,True,Batter,True,0.5,,unsold,,36.07,False,59805,christiaan jonker,0.5,False,40,False,36.07
+2023,59529,Brandon King,Overseas,True,Batter,True,0.5,,unsold,,27.07,False,59529,brandon king,0.5,False,31,False,27.07
+2023,38,Karun Nair,India,False,Batter,False,0.5,,unsold,,30.07,False,38,karun nair,0.5,False,34,False,30.07
+2023,59541,Pathum Nissaanka,Overseas,True,Batter,True,0.5,,unsold,,24.07,False,59541,pathum nissaanka,0.5,False,28,False,24.07
+2023,59417,Gurkeerat Singh,India,False,Batter,True,0.5,,unsold,,32.07,False,59417,gurkeerat singh,0.5,False,36,False,32.07
+2023,59806,Harry Tector,Overseas,True,Batter,True,0.5,,unsold,,22.07,False,59806,harry tector,0.5,False,26,False,22.07
+2023,59519,Najibullah Zadran,Overseas,True,Batter,True,0.5,,unsold,,29.07,False,59519,najibullah zadran,0.5,False,33,False,29.07
+2023,58073,Qais Ahmad,Afghanistan,True,Bowler,True,0.5,,unsold,,22.07,False,58073,qais ahmad,0.5,False,26,False,22.07
+2023,58061,Charith Asalanka,Sri Lanka,True,All-Rounder,True,0.5,,unsold,,25.07,False,58061,charith asalanka,0.5,False,29,False,25.07
+2023,59414,Dominic Drakes,Overseas,True,All-Rounder,True,0.5,,unsold,,24.07,False,59414,dominic drakes,0.5,False,28,False,24.07
+2023,58080,George Garton,England,True,All-Rounder,True,0.5,,unsold,,25.07,False,58080,george garton,0.5,False,29,False,25.07
+2023,59427,Chamika Karunaratne,Overseas,True,All-Rounder,True,0.5,,unsold,,26.07,False,59427,chamika karunaratne,0.5,False,30,False,26.07
+2023,58086,Sandeep Warrier,India,False,Bowler,True,0.5,,unsold,,31.07,False,58086,sandeep warrier,0.5,False,35,False,31.07
+2023,180,Ben Dwarshuis,Australia,True,Bowler,True,0.5,,unsold,,28.07,False,180,ben dwarshuis,0.5,False,32,False,28.07
+2023,205,Richard Gleeson,England,True,Bowler,True,0.5,,unsold,,34.07,False,205,richard gleeson,0.5,False,38,False,34.07
+2023,59562,Lahiru Kumara,Overseas,True,Bowler,True,0.5,,unsold,,25.07,False,59562,lahiru kumara,0.5,False,29,False,25.07
+2023,18,Dilshan Madushanka,Sri Lanka,True,Bowler,True,0.5,,unsold,,22.07,False,18,dilshan madushanka,0.5,False,26,False,22.07
+2023,58092,Billy Stanlake,Australia,True,Bowler,True,0.5,,unsold,,28.07,False,58092,billy stanlake,0.5,False,32,False,28.07
+2023,59807,Afif Hossain,Overseas,True,All-Rounder,True,0.5,,unsold,,23.07,False,59807,afif hossain,0.5,False,27,False,23.07
+2023,59511,Scott Kuggeleijn,Overseas,True,All-Rounder,True,0.5,,unsold,,30.07,False,59511,scott kuggeleijn,0.5,False,34,False,30.07
+2023,59574,Sisanda Magala,Overseas,True,All-Rounder,True,0.5,,unsold,,31.07,False,59574,sisanda magala,0.5,False,35,False,31.07
+2023,59808,Dhananjaya Silva,Overseas,True,All-Rounder,True,0.5,,unsold,,31.07,False,59808,dhananjaya silva,0.5,False,35,False,31.07
+2023,58082,Dunith Wellalage,Sri Lanka,True,All-Rounder,True,0.5,,unsold,,19.07,False,58082,dunith wellalage,0.5,False,23,False,19.07
+2023,59418,Varun Aaron,India,False,Bowler,True,0.5,,unsold,,33.07,False,59418,varun aaron,0.5,False,37,False,33.07
+2023,59809,Sheldon Cottrel,Overseas,True,Bowler,True,0.5,,unsold,,33.07,False,59809,sheldon cottrel,0.5,False,37,False,33.07
+2023,59559,Daryn Dupavillon,Overseas,True,Bowler,True,0.5,,unsold,,28.07,False,59559,daryn dupavillon,0.5,False,32,False,28.07
+2023,59512,Dhawal Kulkarni,India,False,Bowler,True,0.5,,unsold,,33.07,False,59512,dhawal kulkarni,0.5,False,37,False,33.07
+2023,59550,Barinder Sran,India,False,Bowler,True,0.5,,unsold,,29.07,False,59550,barinder sran,0.5,False,33,False,29.07
+2023,59810,Glenton Stuurman,Overseas,True,Bowler,True,0.5,,unsold,,30.07,False,59810,glenton stuurman,0.5,False,34,False,30.07
+2023,59443,Fabian Allen,Overseas,True,All-Rounder,True,0.5,,unsold,,27.07,False,59443,fabian allen,0.5,False,31,False,27.07
+2023,59534,Karim Janat,Overseas,True,All-Rounder,True,0.5,,unsold,,24.07,False,59534,karim janat,0.5,False,28,False,24.07
+2023,59535,Pawan Negi,India,False,All-Rounder,True,0.5,,unsold,,29.07,False,59535,pawan negi,0.5,False,33,False,29.07
+2023,59515,Keemo Paul,Overseas,True,All-Rounder,True,0.5,,unsold,,24.07,False,59515,keemo paul,0.5,False,28,False,24.07
+2023,58071,Kusal Mendis,Sri Lanka,True,Wicketkeeper,True,0.5,,unsold,,27.07,False,58071,kusal mendis,0.5,False,31,False,27.07
+2023,59531,Paul Stirling,Overseas,True,All-Rounder,True,0.5,,unsold,,32.07,False,59531,paul stirling,0.5,False,36,False,32.07
+2023,77,Dasun Shanaka,Sri Lanka,True,Batter,True,0.5,,unsold,,31.07,False,77,dasun shanaka,0.5,False,35,False,31.07
+2023,58077,Taskin Ahmed,Bangladesh,True,Bowler,True,0.5,,unsold,,27.07,False,58077,taskin ahmed,0.5,False,31,False,27.07
+2023,59434,Dushmanta Chameera,Overseas,True,Bowler,True,0.5,,unsold,,30.07,False,59434,dushmanta chameera,0.5,False,34,False,30.07
+2023,151,Blessing Muzarabani,Zimbabwe,True,Bowler,True,0.5,,unsold,,26.07,False,151,blessing muzarabani,0.5,False,30,False,26.07
+2023,79,Sandeep Sharma,India,False,Bowler,True,0.5,,unsold,,29.07,False,79,sandeep sharma,0.5,False,33,False,29.07
+2023,59803,Johnson Charles,Overseas,True,Wicketkeeper,True,0.5,,unsold,,33.07,False,59803,johnson charles,0.5,False,37,False,33.07
+2023,59522,Andre Fletcher,Overseas,True,Wicketkeeper,True,0.5,,unsold,,34.07,False,59522,andre fletcher,0.5,False,38,False,34.07
+2023,59498,Joshua Philippe,Overseas,True,Wicketkeeper,True,0.75,,unsold,,25.07,False,59498,joshua philippe,0.75,False,29,False,25.07
+2023,59518,Ish Sodhi,Overseas,True,Bowler,True,0.75,,unsold,,30.07,False,59518,ish sodhi,0.75,False,34,False,30.07
+2023,58035,Tom Curran,England,True,All-Rounder,True,0.75,,unsold,,27.07,False,58035,tom curran,0.75,False,31,False,27.07
+2023,59505,Darcy Short,Overseas,True,All-Rounder,True,0.75,,unsold,,32.07,False,59505,darcy short,0.75,False,36,False,32.07
+2023,23,David Payne,England,True,Bowler,True,0.75,,unsold,,31.07,False,23,david payne,0.75,False,35,False,31.07
+2023,59514,Carlos Brathwaite,Overseas,True,All-Rounder,True,0.75,,unsold,,34.07,False,59514,carlos brathwaite,0.75,False,38,False,34.07
+2023,59553,Wayne Parnell,Overseas,True,Bowler,True,0.75,,unsold,,33.07,False,59553,wayne parnell,0.75,False,37,False,33.07
+2023,59497,Tabraiz Shamsi,Overseas,True,Bowler,True,1.0,,unsold,,32.07,False,59497,tabraiz shamsi,1.0,False,36,False,32.07
+2023,58032,Daryl Mitchell,New Zealand,True,All-Rounder,True,1.0,,unsold,,31.07,False,58032,daryl mitchell,1.0,False,35,False,31.07
+2023,59800,Mohammad Nabi,Overseas,True,All-Rounder,True,1.0,,unsold,,37.07,False,59800,mohammad nabi,1.0,False,41,False,37.07
+2023,58033,Shai Hope,West Indies,True,Wicketkeeper,True,1.0,,unsold,,29.07,False,58033,shai hope,1.0,False,33,False,29.07
+2023,59801,Tom Latham,Overseas,True,Wicketkeeper,True,1.0,,unsold,,30.07,False,59801,tom latham,1.0,False,34,False,30.07
+2023,58031,Michael Bracewell,New Zealand,True,All-Rounder,True,1.0,,unsold,,31.07,False,58031,michael bracewell,1.0,False,35,False,31.07
+2023,59499,Andrew Tye,Overseas,True,All-Rounder,True,1.0,,unsold,,35.07,False,59499,andrew tye,1.0,False,39,False,35.07
+2023,247,Luke Wood,England,True,Bowler,True,1.0,,unsold,,27.07,False,247,luke wood,1.0,False,31,False,27.07
+2023,59501,Moises Henriques,Overseas,True,All-Rounder,True,1.0,,unsold,,35.07,False,59501,moises henriques,1.0,False,39,False,35.07
+2023,96,Matt Henry,New Zealand,True,Bowler,True,1.0,,unsold,,30.07,False,96,matt henry,1.0,False,34,False,30.07
+2023,58048,Roston Chase,West Indies,True,All-Rounder,True,1.0,,unsold,,30.07,False,58048,roston chase,1.0,False,34,False,30.07
+2023,59802,Rahkeem Cornwall,Overseas,True,All-Rounder,True,1.0,,unsold,,29.07,False,59802,rahkeem cornwall,1.0,False,33,False,29.07
+2023,58027,Mujeeb Rahman,Afghanistan,True,Bowler,True,1.0,,unsold,,21.07,False,58027,mujeeb rahman,1.0,False,25,False,21.07
+2023,59488,Dawid Malan,Overseas,True,All-Rounder,True,1.5,,unsold,,35.07,False,59488,dawid malan,1.5,False,39,False,35.07
+2023,135,Sherfane Rutherford,West Indies,True,Batter,True,1.5,,unsold,,24.07,False,135,sherfane rutherford,1.5,False,28,False,24.07
+2023,58043,Riley Meredith,Australia,True,Bowler,True,1.5,,unsold,,26.07,False,58043,riley meredith,1.5,False,30,False,26.07
+2023,59408,Jason Roy,Overseas,True,Batter,True,1.5,,unsold,,32.07,False,59408,jason roy,1.5,False,36,False,32.07
+2023,58030,Sean Abbott,Australia,True,All-Rounder,True,1.5,,unsold,,30.07,False,58030,sean abbott,1.5,False,34,False,30.07
+2023,59461,Nathan Coulter-Nile,Overseas,True,Bowler,True,1.5,,unsold,,35.07,False,59461,nathan coulter nile,1.5,False,39,False,35.07
+2023,59799,Jimmy Neesham,Overseas,True,All-Rounder,True,2.0,,unsold,,32.07,False,59799,jimmy neesham,2.0,False,36,False,32.07
+2023,59463,Rassie Van Der Dussen,Overseas,True,Batter,True,2.0,,unsold,,33.07,False,59463,rassie van der dussen,2.0,False,37,False,33.07
+2023,11,Travis Head,Australia,True,Batter,True,2.0,,unsold,,28.07,False,11,travis head,2.0,False,32,False,28.07
+2023,223,Tom Banton,England,True,Batter,True,2.0,,unsold,,24.07,False,223,tom banton,2.0,False,28,False,24.07
+2023,70,Adam Milne,New Zealand,True,Bowler,True,2.0,,unsold,,30.07,False,70,adam milne,2.0,False,34,False,30.07
+2023,59398,Chris Jordan,Overseas,True,Bowler,True,2.0,,unsold,,34.07,False,59398,chris jordan,2.0,False,38,False,34.07
+2023,59440,Tymal Mills,Overseas,True,Bowler,True,2.0,,unsold,,30.07,False,59440,tymal mills,2.0,False,34,False,30.07
+2023,59485,Craig Overton,Overseas,True,All-Rounder,True,2.0,,unsold,,28.07,False,59485,craig overton,2.0,False,32,False,28.07
+2023,106,Jamie Overton,England,True,All-Rounder,True,2.0,,unsold,,28.07,False,106,jamie overton,2.0,False,32,False,28.07
+2023,59490,Chris Lynn,Overseas,True,Batter,True,2.0,,unsold,,32.07,False,59490,chris lynn,2.0,False,36,False,32.07

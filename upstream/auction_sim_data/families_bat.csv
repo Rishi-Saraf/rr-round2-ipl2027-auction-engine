@@ -1,0 +1,68 @@
+feature,family,screen
+Balls Faced,exposure (do not score),no
+Innings,exposure (do not score),no
+Clean Runs,exposure (do not score),no
+HP80 Balls,exposure (do not score),no
+KO Balls,exposure (do not score),no
+Raw SR,"core value, already in xRAR (do not score)",no
+RAE / 100b,"core value, already in xRAR (do not score)",no
+Wkt Val / 100b,"core value, already in xRAR (do not score)",no
+Total Bat Val/100b,"core value, already in xRAR (do not score)",no
+Shrunk Out/100b,"core value, already in xRAR (do not score)",no
+Cautious RAR/Match,"core value, already in xRAR (do not score)",no
+Avg Opp Quality,opposition quality,yes
+Boundary %,scoring style,yes
+Dot %,scoring style,yes
+Rotation 1-3 %,scoring style,yes
+Deep Ring %,scoring style,yes
+Unorthodoxy,spatial and unorthodoxy,yes
+Unorth. Runs/100b,spatial and unorthodoxy,yes
+Unorth. Stroke %,spatial and unorthodoxy,yes
+Behind Sq %,spatial and unorthodoxy,yes
+Off-Side %,spatial and unorthodoxy,yes
+RAE Full Toss,length bands,yes
+RAE Yorker,length bands,yes
+RAE Full,length bands,yes
+RAE Good,length bands,yes
+RAE Back-Len,length bands,yes
+RAE Short,length bands,yes
+Clean Contact %,shot quality,yes
+False Shot %,shot quality,yes
+Crease Move %,shot quality,yes
+Startup RAE (1-10),innings tempo,yes
+Accel. Slope (11+),innings tempo,yes
+RAE vs Pace,match-ups,yes
+RAE vs Spin,match-ups,yes
+RAE Turn Away,match-ups,yes
+C0 Flat RAE,pitch clusters,yes
+C0 Bndry %,pitch clusters,yes
+C0 Control %,pitch clusters,yes
+C1 Bal. RAE,pitch clusters,yes
+C1 Bndry %,pitch clusters,yes
+C1 Control %,pitch clusters,yes
+C2 Slow RAE,pitch clusters,yes
+C2 Bndry %,pitch clusters,yes
+C2 Control %,pitch clusters,yes
+C3 SpinHi RAE,pitch clusters,yes
+C3 Bndry %,pitch clusters,yes
+C3 Control %,pitch clusters,yes
+Pressure Final,pressure,yes
+Press. Level,pressure,yes
+Press. Cons.,pressure,yes
+Press. Form,pressure,yes
+HP WPA / Inn,pressure,yes
+KO RAE/100b,big match,yes
+MoM Rate,big match,yes
+Form Trend 25-26,form,yes
+Top-Tier %,selection trust,yes
+XI Trust %,selection trust,yes
+Med Bat Pos,role context,yes
+Med Entry Ov,role context,yes
+Impact In %,role context,yes
+Impact Off %,role context,yes
+WK %,role context,yes
+Post-Wkt Comp.,cricket IQ,yes
+Gear Shift IQ,cricket IQ,yes
+Targeting IQ,cricket IQ,yes
+Pitch Adapt IQ,cricket IQ,yes
+Age (Apr 27),age,yes

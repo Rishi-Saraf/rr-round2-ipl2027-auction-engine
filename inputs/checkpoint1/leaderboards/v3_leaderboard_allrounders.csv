@@ -1,0 +1,25 @@
+player_id,name,role,pool,value_per_match,low80,sample,availability,rank,rr_best_xii_delta,eff_bat_val,eff_bwl_val,bat_sample,bwl_sample,nationality
+781,Sunil Narine,AR (1-2/MID_Spin),Proven,6.19,4.14,1237.0,1.0,1,6.14,-0.06,6.25,315.1,921.9,West Indies
+6281,Abhishek Sharma,AR (1-2/MID_Spin),Proven,3.91,1.23,886.1,1.0,2,3.86,4.57,-0.66,746.0,140.1,India
+4722,Rashid Khan,AR (7+/MID_Spin),Proven,1.44,-0.66,1167.9,1.0,3,1.39,-0.52,1.96,141.2,1026.7,Afghanistan
+2876,Axar Patel,AR (5-6/MID_Spin),Proven,1.43,-0.35,1256.6,1.0,4,1.38,-1.13,2.56,481.5,775.1,India
+818,Mitchell Marsh,AR (1-2/MID_Pace),Proven,1.38,-1.41,933.5,1.0,5,1.33,2.4,-1.02,754.3,179.2,Australia
+4219,Krunal Pandya,AR (5-6/MID_Spin),Proven,1.09,-0.71,1193.9,1.0,6,1.04,-1.61,2.7,394.1,799.8,India
+838,Glenn Maxwell,AR (3-4/PP_Spin),Scouting,1.02,-1.35,524.6,0.556,7,0.97,0.2,0.82,279.0,245.6,Australia
+152,Ravindra Jadeja,AR (5-6/MID_Spin),Proven,0.24,-1.51,1289.6,1.0,8,0.0,-1.21,1.45,555.8,733.8,India
+5939,Cameron Green,AR (3-4/MID_Pace),Proven,0.23,-1.76,931.6,1.0,9,0.18,0.72,-0.49,513.1,418.5,Australia
+1758,Patrick Cummins,AR (7+/PP_Pace),Proven,0.22,-2.38,797.7,1.0,10,0.17,-0.19,0.41,126.1,671.6,Australia
+6423,Riyan Parag,AR (3-4/MID_Spin),Proven,0.18,-2.5,792.8,1.0,11,0.0,0.56,-0.38,658.6,134.2,India
+1596,Moeen Ali,AR (3-4/MID_Spin),Scouting,0.03,-2.7,493.5,0.857,12,0.0,-1.49,1.52,213.4,280.1,England
+6272,William Jacks,AR (3-4/MID_Spin),Scouting,0.01,-2.8,425.1,0.933,13,0.0,0.29,-0.28,278.7,146.4,England
+4391,Liam Livingstone,AR (3-4/MID_Spin),Scouting,-0.06,-2.79,469.8,1.0,14,0.0,0.1,-0.16,280.0,189.8,England
+1318,Andre Russell,AR (5-6/DEATH_Pace),Proven,-0.45,-2.5,724.3,1.0,15,0.0,1.34,-1.79,360.8,363.5,West Indies
+305,Ravichandran Ashwin,AR (5-6/MID_Spin),Proven,-0.47,-2.59,939.6,1.0,16,0.0,-1.58,1.11,171.1,768.5,India
+2639,Marcus Stoinis,AR (5-6/MID_Pace),Proven,-0.61,-2.82,679.4,1.0,17,0.0,1.35,-1.96,480.7,198.7,Australia
+4823,Washington Sundar,AR (5-6/MID_Spin),Proven,-1.39,-4.07,576.9,1.0,18,0.0,-0.46,-0.93,358.4,218.5,India
+8221,Nitish Reddy,AR (5-6/MID_Pace),Proven,-1.76,-3.97,675.6,1.0,19,0.0,-0.37,-1.39,410.0,265.6,India
+3330,Hardik Pandya,AR (3-4/MID_Pace),Proven,-2.53,-4.34,1097.0,1.0,20,0.0,-0.72,-1.81,560.8,536.2,India
+3605,Aiden Markram,AR (3-4/MID_Spin),Proven,-2.74,-5.45,784.9,1.0,21,0.0,-1.08,-1.66,660.6,124.3,South Africa
+6671,Lalit Yadav,AR (5-6/PP_Spin),Scouting,-3.95,-7.3,275.6,0.0,22,0.0,-2.05,-1.9,138.4,137.2,India
+4409,Sam Curran,AR (5-6/DEATH_Pace),Proven,-4.36,-6.84,780.3,1.0,23,0.0,-1.92,-2.44,362.4,417.9,England
+7472,Shahbaz Ahmed,AR (5-6/MID_Spin),Scouting,-4.4,-6.93,496.3,1.0,24,0.0,-1.69,-2.71,214.1,282.2,India

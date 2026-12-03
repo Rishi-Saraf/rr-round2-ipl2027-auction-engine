@@ -1,0 +1,128 @@
+player_id,name,role,pool,value_per_match,low80,sample,availability,rank,rr_best_xii_delta,eff_bat_val,eff_bwl_val,nationality
+50284,Vaibhav Sooryavanshi,BAT_1-2,Proven,10.45,8.62,418.5,1.0,1,0.0,10.45,0.0,India
+2933,Jasprit Bumrah,BWL_DEATH_Pace,Proven,6.84,5.33,834.8,1.0,2,6.79,0.0,6.84,India
+781,Sunil Narine,AR (1-2/MID_Spin),Proven,6.19,4.14,1237.0,1.0,3,6.14,-0.06,6.25,West Indies
+6288,Shubman Gill,BAT_1-2,Proven,4.77,3.55,1277.7,1.0,4,4.72,4.77,0.0,India
+4260,Heinrich Klaasen,BAT_5-6,Proven,4.15,2.94,865.7,1.0,5,4.1,4.15,0.0,South Africa
+47,Virat Kohli,BAT_1-2,Proven,3.99,2.78,1302.8,1.0,6,3.94,3.99,0.0,India
+360,Bhuvneshwar Kumar,BWL_DEATH_Pace,Proven,3.93,2.64,1121.6,1.0,7,3.88,0.0,3.93,India
+6281,Abhishek Sharma,AR (1-2/MID_Spin),Proven,3.91,1.23,886.1,1.0,8,3.86,4.57,-0.66,India
+3647,Shreyas Iyer,BAT_3-4,Proven,3.69,2.49,819.9,1.0,9,3.64,3.69,0.0,India
+23450,Sai Sudharsan,BAT_1-2,Proven,3.64,2.3,1175.4,1.0,10,3.59,3.64,0.0,India
+5039,Rajat Patidar,BAT_3-4,Proven,3.52,2.25,640.2,1.0,11,3.47,3.52,0.0,India
+1699,Suryakumar Yadav,BAT_3-4,Proven,3.47,2.28,825.8,1.0,12,3.42,3.47,0.0,India
+6256,Varun Chakravarthy,BWL_MID_Spin,Proven,3.23,1.83,866.5,1.0,13,3.18,0.0,3.23,India
+953,Lokesh Rahul,BAT_1-2,Proven,3.0,1.69,1070.6,1.0,14,2.95,3.0,0.0,India
+25669,Priyansh Arya,BAT_1-2,Proven,2.81,1.21,396.2,1.0,15,2.76,2.81,0.0,India
+813,Jos Buttler,BAT_1-2,Proven,2.72,1.51,1038.1,0.969,16,2.67,2.72,0.0,England
+6669,Mohsin Khan,BWL_PP_Pace,Proven,2.72,0.68,471.7,1.0,17,2.67,0.0,2.72,India
+5553,Phil Salt,BAT_1-2,Proven,2.72,1.1,482.3,1.0,18,2.67,2.72,0.0,England
+7967,Noor Ahmad,BWL_MID_Spin,Proven,2.65,1.21,812.6,1.0,19,2.6,0.0,2.65,Afghanistan
+4101,Mitchell Santner,BWL_MID_Spin,Proven,2.35,0.3,422.1,0.767,20,2.3,0.0,2.35,New Zealand
+8661,Matheesha Pathirana,BWL_DEATH_Pace,Proven,2.33,0.19,400.8,0.964,21,2.28,0.0,2.33,Sri Lanka
+3125,Nicholas Pooran,BAT_5-6,Proven,2.31,1.25,695.2,1.0,22,2.26,2.31,0.0,West Indies
+830,Josh Hazlewood,BWL_DEATH_Pace,Proven,2.19,0.49,668.9,1.0,23,2.14,0.0,2.19,Australia
+3644,Kuldeep Yadav,BWL_MID_Spin,Proven,2.18,0.79,916.7,1.0,24,2.13,0.0,2.18,India
+2258,Sanju Samson,BAT_3-4,Proven,2.15,0.96,833.2,1.0,25,2.1,2.15,0.0,India
+4117,Ishan Kishan,BAT_1-2,Proven,2.15,0.95,870.2,1.0,26,2.1,2.15,0.0,India
+4007,Ryan Rickelton,BAT_1-2,Proven,2.07,0.29,432.8,0.933,27,2.02,2.07,0.0,South Africa
+6396,Tim David,BAT_5-6,Proven,2.02,0.92,418.1,1.0,28,1.97,2.02,0.0,Australia
+8654,Cooper Connolly,BAT_3-4,Proven,1.86,-0.29,301.0,1.0,29,1.81,1.86,0.0,Australia
+1941,Devon Conway,BAT_1-2,Proven,1.83,-0.02,577.1,1.0,30,1.78,1.83,0.0,New Zealand
+6819,Yashasvi Jaiswal,BAT_1-2,Proven,1.75,0.55,923.0,1.0,31,0.0,1.75,0.0,India
+2367,Travis Head,BAT_1-2,Proven,1.71,0.3,593.5,1.0,32,1.66,1.71,0.0,Australia
+5944,Mohammed Siraj,BWL_PP_Pace,Proven,1.65,0.39,1068.9,1.0,33,1.6,0.0,1.65,India
+4373,Mustafizur Rahman,BWL_DEATH_Pace,Proven,1.64,-0.85,329.7,0.2,34,1.59,0.0,1.64,Bangladesh
+143,Dinesh Karthik,BAT_5-6,Proven,1.57,0.37,353.2,0.0,35,1.52,1.57,0.0,India
+39657,Eshan Malinga,BWL_DEATH_Pace,Proven,1.56,-0.51,463.0,1.0,36,1.51,0.0,1.56,Sri Lanka
+3298,Jofra Archer,BWL_DEATH_Pace,Proven,1.55,-0.18,719.0,1.0,37,0.0,0.0,1.55,England
+7216,Prabhsimran Singh,BAT_1-2,Proven,1.47,0.22,803.2,1.0,38,1.42,1.47,0.0,India
+4722,Rashid Khan,AR (7+/MID_Spin),Proven,1.44,-0.66,1167.9,1.0,39,1.39,-0.52,1.96,Afghanistan
+7325,Harpreet Brar,BWL_MID_Spin,Proven,1.43,-0.51,442.7,1.0,40,1.38,0.0,1.43,India
+2876,Axar Patel,AR (5-6/MID_Spin),Proven,1.43,-0.35,1256.6,1.0,41,1.38,-1.13,2.56,India
+58246,Prince Yadav,BWL_DEATH_Pace,Proven,1.4,-0.77,423.3,1.0,42,1.35,0.0,1.4,India
+818,Mitchell Marsh,AR (1-2/MID_Pace),Proven,1.38,-1.41,933.5,1.0,43,1.33,2.4,-1.02,Australia
+4900,Wanindu Hasaranga,BWL_MID_Spin,Proven,1.34,-0.39,629.1,0.607,44,1.29,0.0,1.34,Sri Lanka
+2633,Jason Holder,BWL_DEATH_Pace,Proven,1.28,-0.61,583.3,1.0,45,1.23,0.0,1.28,West Indies
+2320,Trent Boult,BWL_PP_Pace,Proven,1.18,-0.33,780.7,1.0,46,1.13,0.0,1.18,New Zealand
+5809,Naveen ul Haq,BWL_DEATH_Pace,Proven,1.16,-1.25,364.8,0.0,47,1.11,0.0,1.16,Afghanistan
+1566,Mohammed Shami,BWL_PP_Pace,Proven,1.15,-0.33,847.7,1.0,48,0.0,0.0,1.15,India
+2756,Shashank Singh,BAT_5-6,Proven,1.13,-0.14,459.2,1.0,49,1.08,1.13,0.0,India
+7544,Venkatesh Iyer,BAT_3-4,Proven,1.1,-0.32,513.9,1.0,50,1.05,1.1,0.0,India
+4219,Krunal Pandya,AR (5-6/MID_Spin),Proven,1.09,-0.71,1193.9,1.0,51,1.04,-1.61,2.7,India
+220,David Warner,BAT_1-2,Proven,0.98,-0.69,580.4,0.0,52,0.93,0.98,0.0,Australia
+4489,Prasidh Krishna,BWL_DEATH_Pace,Proven,0.95,-0.62,739.9,1.0,53,0.9,0.0,0.95,India
+1612,Yuzvendra Chahal,BWL_MID_Spin,Proven,0.85,-0.47,915.1,1.0,54,0.8,0.0,0.85,India
+4755,Shivam Dube,BAT_5-6,Proven,0.83,-0.28,727.1,1.0,55,0.78,0.83,0.0,India
+6464,Arshdeep Singh,BWL_DEATH_Pace,Proven,0.79,-0.52,991.2,1.0,56,0.74,0.0,0.79,India
+4816,Khaleel Ahmed,BWL_PP_Pace,Proven,0.79,-0.83,641.1,0.679,57,0.74,0.0,0.79,India
+88,Faf du Plessis,BAT_1-2,Proven,0.77,-0.61,788.3,1.0,58,0.72,0.77,0.0,South Africa
+19316,Maheesh Theekshana,BWL_PP_Spin,Proven,0.73,-0.97,628.2,1.0,59,0.68,0.0,0.73,Sri Lanka
+23,Piyush Chawla,BWL_MID_Spin,Proven,0.7,-1.14,516.0,0.0,60,0.65,0.0,0.7,India
+142,Shikhar Dhawan,BAT_1-2,Proven,0.58,-1.27,527.7,0.0,61,0.53,0.58,0.0,India
+7327,Rasikh Salam,BWL_DEATH_Pace,Proven,0.49,-1.66,404.7,1.0,62,0.44,0.0,0.49,India
+7897,Namboori Tilak Varma,BAT_5-6,Proven,0.4,-0.73,787.3,1.0,63,0.35,0.4,0.0,India
+58134,Digvesh Rathi,BWL_MID_Spin,Proven,0.38,-1.63,475.2,1.0,64,0.33,0.0,0.38,India
+36982,Suyash Sharma,BWL_MID_Spin,Proven,0.37,-1.27,582.2,1.0,65,0.32,0.0,0.37,India
+5577,Sai Kishore,BWL_MID_Spin,Proven,0.36,-1.71,320.9,1.0,66,0.31,0.0,0.36,India
+7260,Dhruv Jurel,BAT_5-6,Proven,0.35,-0.81,609.2,1.0,67,0.0,0.35,0.0,India
+4708,Rinku Singh,BAT_5-6,Proven,0.35,-0.86,532.8,1.0,68,0.3,0.35,0.0,India
+1813,Deepak Chahar,BWL_PP_Pace,Proven,0.33,-1.4,541.8,1.0,69,0.28,0.0,0.33,India
+37052,Naman Dhir,BAT_3-4,Proven,0.32,-1.12,408.9,1.0,70,0.27,0.32,0.0,India
+2411,Sandeep Sharma,BWL_DEATH_Pace,Proven,0.31,-1.5,574.4,0.9,71,0.0,0.0,0.31,India
+152,Ravindra Jadeja,AR (5-6/MID_Spin),Proven,0.24,-1.51,1289.6,1.0,72,0.0,-1.21,1.45,India
+5939,Cameron Green,AR (3-4/MID_Pace),Proven,0.23,-1.76,931.6,1.0,73,0.18,0.72,-0.49,Australia
+1758,Patrick Cummins,AR (7+/PP_Pace),Proven,0.22,-2.38,797.7,1.0,74,0.17,-0.19,0.41,Australia
+6423,Riyan Parag,AR (3-4/MID_Spin),Proven,0.18,-2.5,792.8,1.0,75,0.0,0.56,-0.38,India
+1071,Jaydev Unadkat,BWL_MID_Pace,Proven,0.16,-1.77,389.7,1.0,76,0.11,0.0,0.16,India
+6161,Rahul Chahar,BWL_MID_Spin,Proven,0.13,-2.04,407.4,1.0,77,0.08,0.0,0.13,India
+7250,Mukesh Choudhary,BWL_PP_Pace,Proven,0.13,-2.23,320.0,1.0,78,0.08,0.0,0.13,India
+29888,Harshit Rana,BWL_PP_Pace,Proven,0.06,-1.74,578.7,1.0,79,0.01,0.0,0.06,India
+20702,Tristan Stubbs,BAT_5-6,Proven,0.05,-1.2,518.8,1.0,80,0.0,0.05,0.0,South Africa
+3628,Kagiso Rabada,BWL_PP_Pace,Proven,0.04,-1.53,808.1,1.0,81,0.0,0.0,0.04,South Africa
+8746,Vaibhav Arora,BWL_PP_Pace,Proven,-0.04,-1.73,609.4,1.0,82,0.0,0.0,-0.04,India
+2101,Quinton de Kock,BAT_1-2,Proven,-0.05,-1.87,424.3,0.929,83,0.0,-0.05,0.0,South Africa
+27964,Anshul Kamboj,BWL_PP_Pace,Proven,-0.05,-2.02,480.6,1.0,84,0.0,0.0,-0.05,India
+403,Umesh Yadav,BWL_PP_Pace,Proven,-0.12,-2.2,424.5,0.0,85,0.0,0.0,-0.12,India
+4246,Nitish Rana,BAT_3-4,Proven,-0.16,-1.57,539.6,0.929,86,0.0,-0.16,0.0,India
+26906,Angkrish Raghuvanshi,BAT_3-4,Proven,-0.16,-1.73,508.3,0.964,87,0.0,-0.16,0.0,India
+1077,David Miller,BAT_5-6,Proven,-0.18,-1.39,486.9,1.0,88,0.0,-0.18,0.0,South Africa
+2261,Harshal Patel,BWL_DEATH_Pace,Proven,-0.23,-1.79,719.3,1.0,89,0.0,0.0,-0.23,India
+7312,Nandre Burger,BWL_PP_Pace,Proven,-0.25,-2.52,346.5,0.6,90,0.0,0.0,-0.25,South Africa
+8,Mahendra Singh Dhoni,BAT_7+,Proven,-0.34,-1.24,311.1,1.0,91,0.0,-0.34,0.0,India
+4703,Rishabh Pant,BAT_3-4,Proven,-0.34,-1.59,633.4,1.0,92,0.0,-0.34,0.0,India
+7503,Ravi Bishnoi,BWL_MID_Spin,Proven,-0.35,-1.78,730.0,1.0,93,0.0,0.0,-0.35,India
+3916,Jitesh Sharma,BAT_5-6,Proven,-0.42,-1.54,414.7,1.0,94,0.0,-0.42,0.0,India
+1318,Andre Russell,AR (5-6/DEATH_Pace),Proven,-0.45,-2.5,724.3,1.0,95,0.0,1.34,-1.79,West Indies
+305,Ravichandran Ashwin,AR (5-6/MID_Spin),Proven,-0.47,-2.59,939.6,1.0,96,0.0,-1.58,1.11,India
+2878,Mohit Sharma,BWL_DEATH_Pace,Proven,-0.5,-2.37,489.4,1.0,97,0.0,0.0,-0.5,India
+7322,Yash Dayal,BWL_PP_Pace,Proven,-0.61,-2.18,656.8,1.0,98,0.0,0.0,-0.61,India
+2639,Marcus Stoinis,AR (5-6/MID_Pace),Proven,-0.61,-2.82,679.4,1.0,99,0.0,1.35,-1.96,Australia
+8530,Kartik Tyagi,BWL_DEATH_Pace,Proven,-0.67,-2.99,379.6,1.0,100,0.0,0.0,-0.67,India
+6059,Ruturaj Gaikwad,BAT_1-2,Proven,-0.69,-2.04,826.9,0.679,101,0.0,-0.69,0.0,India
+3926,Rahul Tewatia,BAT_5-6,Proven,-0.7,-1.79,359.4,1.0,102,0.0,-0.7,0.0,India
+6314,Devdutt Padikkal,BAT_3-4,Proven,-0.73,-1.95,609.0,0.844,103,0.0,-0.73,0.0,India
+28,Ishant Sharma,BWL_PP_Pace,Proven,-0.85,-3.02,323.7,1.0,104,0.0,0.0,-0.85,India
+1440,Rahul Tripathi,BAT_3-4,Proven,-0.91,-2.51,373.2,1.0,105,0.0,-0.91,0.0,India
+6460,Ayush Badoni,BAT_5-6,Proven,-0.93,-2.13,541.9,1.0,106,0.0,-0.93,0.0,India
+126,Rohit Sharma,BAT_1-2,Proven,-0.94,-2.2,722.4,1.0,107,0.0,-0.94,0.0,India
+829,Mitchell Starc,BWL_PP_Pace,Proven,-0.95,-2.93,459.9,1.0,108,0.0,0.0,-0.95,Australia
+3297,Shimron Hetmyer,BAT_5-6,Proven,-0.96,-2.16,378.5,1.0,109,0.0,-0.96,0.0,West Indies
+7059,Nehal Wadhera,BAT_5-6,Proven,-1.22,-2.63,378.0,1.0,110,0.0,-1.22,0.0,India
+4265,T Natarajan,BWL_DEATH_Pace,Proven,-1.3,-3.02,580.5,1.0,111,0.0,0.0,-1.3,India
+4823,Washington Sundar,AR (5-6/MID_Spin),Proven,-1.39,-4.07,576.9,1.0,112,0.0,-0.46,-0.93,India
+3653,Avesh Khan,BWL_DEATH_Pace,Proven,-1.48,-3.04,732.3,1.0,113,0.0,0.0,-1.48,India
+6806,Tushar Deshpande,BWL_DEATH_Pace,Proven,-1.56,-3.23,622.1,1.0,114,0.0,0.0,-1.56,India
+7808,Marco Jansen,BWL_PP_Pace,Proven,-1.57,-3.21,779.0,1.0,115,0.0,0.0,-1.57,South Africa
+167,Ajinkya Rahane,BAT_3-4,Proven,-1.7,-2.94,676.5,1.0,116,0.0,-1.7,0.0,India
+8221,Nitish Reddy,AR (5-6/MID_Pace),Proven,-1.76,-3.97,675.6,1.0,117,0.0,-0.37,-1.39,India
+19714,Abishek Porel,BAT_1-2,Proven,-1.84,-3.62,370.1,1.0,118,0.0,-1.84,0.0,India
+4692,Lockie Ferguson,BWL_DEATH_Pace,Proven,-2.11,-4.51,311.9,0.812,119,0.0,0.0,-2.11,New Zealand
+5041,Mukesh Kumar,BWL_DEATH_Pace,Proven,-2.13,-3.81,579.8,1.0,120,0.0,0.0,-2.13,India
+4487,Vyshak Kumar,BWL_MID_Pace,Proven,-2.21,-4.17,383.5,1.0,121,0.0,0.0,-2.21,India
+3330,Hardik Pandya,AR (3-4/MID_Pace),Proven,-2.53,-4.34,1097.0,1.0,122,0.0,-0.72,-1.81,India
+3648,Deepak Hooda,BAT_3-4,Proven,-2.72,-4.24,342.6,1.0,123,0.0,-2.72,0.0,India
+3605,Aiden Markram,AR (3-4/MID_Spin),Proven,-2.74,-5.45,784.9,1.0,124,0.0,-1.08,-1.66,South Africa
+109,Wriddhiman Saha,BAT_1-2,Proven,-2.76,-4.31,475.9,0.0,125,0.0,-2.76,0.0,India
+2847,Shardul Thakur,BWL_DEATH_Pace,Proven,-2.95,-4.67,642.4,1.0,126,0.0,0.0,-2.95,India
+4409,Sam Curran,AR (5-6/DEATH_Pace),Proven,-4.36,-6.84,780.3,1.0,127,0.0,-1.92,-2.44,England
