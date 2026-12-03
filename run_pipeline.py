@@ -21,7 +21,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-PY = [sys.executable, "-I"]
+PY = [sys.executable, "-I", "-X", "utf8"]  # utf8: Windows cannot write the rupee sign in its default encoding
 X4 = "s7_optimiser/out/X4_main_three_lens_pool.csv"
 X1 = "s7_optimiser/out/X1_main_three_lens_pool.csv"
 PRICES = "s5_prices/out/price_2027.csv"

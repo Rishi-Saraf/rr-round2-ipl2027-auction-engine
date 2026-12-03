@@ -1,0 +1,17 @@
+{
+  "_note": "DC as retained for IPL 2027; purse and slots from s0_setup/out/teams_2027.csv (Assumption until the official list)",
+  "team_label": "DC",
+  "purse_left_cr": 39.5,
+  "salary_cap_cr": null,
+  "salaries_committed_cr": null,
+  "open_slots": 9,
+  "overseas_slots_left": 4,
+  "min_squad": 18,
+  "max_squad": 25,
+  "max_squad_overseas": 8,
+  "max_playing_overseas": 4,
+  "home_venue": "DC",
+  "rival_room": "nine_real_ipl_2027_rivals",
+  "need_rule": "auto",
+  "auction_list": "round_2_pool"
+}

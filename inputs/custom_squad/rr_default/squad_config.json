@@ -1,0 +1,35 @@
+{
+  "_note": "Rajasthan Royals, the default squad. Figures from the Round 2 brief (AGENTS.md, section 2). The need rule is the owner's Round 2 rule, kept so that the Round 2 figures reproduce.",
+  "team_label": "RR",
+  "purse_left_cr": 27.05,
+  "salary_cap_cr": 130.0,
+  "salaries_committed_cr": 102.95,
+  "open_slots": 6,
+  "overseas_slots_left": 3,
+  "min_squad": 18,
+  "max_squad": 25,
+  "max_squad_overseas": 8,
+  "max_playing_overseas": 4,
+  "home_venue": "RR",
+  "rival_room": "nine_real_ipl_2027_rivals",
+  "need_rule": {
+    "needs": [
+      {
+        "departments": [
+          "bowl_mid_pace",
+          "bowl_death"
+        ],
+        "players": "pace_overs_7_to_20",
+        "min": 2,
+        "label": "Pace options for overs 7 to 20"
+      }
+    ],
+    "max_batters": 3,
+    "max_per_role": 2
+  },
+  "organiser_scores_file": null,
+  "organiser_weight": 0.0,
+  "auction_pool_file": null,
+  "auction_date": "2026-12-16",
+  "auction_list": "round_2_pool"
+}

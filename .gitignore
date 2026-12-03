@@ -8,3 +8,13 @@ __pycache__/
 *.pyc
 .venv/
 submission/
+# Squad mode and the joined engine
+s1[0-9]_*/out/
+runs/
+.pytest_cache/
+*.nbi
+*.nbc
+# The official auction list (PDF) and player photos: not published
+inputs/auctions/official_2027/*.pdf
+deck/photos/*.jpg
+deck/photos/*.png

@@ -4,7 +4,41 @@ This is the code behind our SupeRR Selector Season 2, Round 2 entry. It answers 
 
 The pipeline goes from the organisers' ball-by-ball data to six recommended buys, with walk-away prices, alternatives and a check against the other nine teams. Every figure in the submitted deck and workbook is produced by this code. A fresh run reproduces all 131 headline figures exactly.
 
-## The answer (Model)
+## This branch: squad mode and the joined engine
+
+The `main` branch is the Round 2 entry. This branch keeps its method and figures (one line of `run_pipeline.py` now sets UTF-8, for Windows) and adds a second way to use the same player ratings and prices:
+
+- **Any squad.** Give a squad, a purse and the open slots, and get the plans, walk-away prices and back-ups for it.
+- **One engine.** The plan search and the auction simulator work together. Nine named rivals bid with their own squads, purses, slots and overseas places, and these change after every sale.
+- **The official auction list of 3 December 2026**, with its sets and reserve prices.
+- **Walk-away prices that fit the purse together.** Money saved on one player moves to the next.
+- **A local app**, with a page for auction day.
+
+| Folder or file | What it does |
+|---|---|
+| `run_squad_mode.py` | One command for a full run on a squad folder (`inputs/custom_squad/`) |
+| `app/`, `start_app.bat` | The local app (Streamlit) |
+| `lib/market.py`, `market_sim.py`, `market_engine.py` | The shared rules, the simulated auction and the joined engine |
+| `lib/squad_*.py` | Squad rules, ten-team comparison, values, plan search, live auction, reports |
+| `s10_market_engine/` | The rivals' bidding set on the 2024 auction and tested on the 2026 auction |
+| `s11_official_list/` | Reads the official list, matches the players and prices them |
+| `tests/`, `RUNBOOK.md` | 90 tests, and how to use the app on the day |
+
+**To run it** (Windows, Python 3.11 or later), after the Round 2 pipeline below has been run once:
+
+```
+pip install -r requirements_squad_mode.txt
+python -X utf8 s10_market_engine/code/m1_past_squads.py      then m2, m3 and m4
+python -X utf8 s11_official_list/code/o1_read_list.py        then o2 and o3
+python -X utf8 run_squad_mode.py                             Rajasthan Royals on the official list
+start_app.bat                                                the app
+```
+
+The official list is not published here. Save the IPL's PDF as `inputs/auctions/official_2027/TATA_IPL_2027_Auction_List_3rd_December.pdf` before `o1_read_list.py`.
+
+**Not in this branch:** the organisers' data pack, generated results, player photos and the PDF. The rivals are the nine real IPL 2027 teams; ten given squads are the next step.
+
+## The answer of the Round 2 entry (Model)
 
 | Item | Result |
 |---|---|
@@ -128,7 +162,7 @@ Each department adds less as it fills up. Every player is weighted by the chance
 
 `docs/build_rules.md` sets out the full rules.
 
-## Known limits
+## Known limits of the Round 2 entry
 
 1. In the auction simulation, the highest rival bid for each player is drawn from the price model. The nine named teams do not each bid by their own need and purse. Rival need enters through the price model and the table of what each team gains from each player.
 2. The official auction list was not out when the entry was made, so lot order within a price set is random (Assumption).

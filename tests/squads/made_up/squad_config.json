@@ -1,0 +1,17 @@
+{
+  "_note": "Invented squad for the dry run (Assumption): 14 players from real teams, 11 open slots, 4 compulsory buys.",
+  "team_label": "Test Eleven",
+  "purse_left_cr": 45.0,
+  "open_slots": null,
+  "overseas_slots_left": null,
+  "home_venue": null,
+  "salary_cap_cr": null,
+  "salaries_committed_cr": null,
+  "min_squad": 18,
+  "max_squad": 25,
+  "max_squad_overseas": 8,
+  "max_playing_overseas": 4,
+  "rival_room": "nine_real_ipl_2027_rivals",
+  "need_rule": "auto",
+  "auction_list": "round_2_pool"
+}

@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#E5157A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FA"
+textColor = "#1B2540"
+font = "Calibri, Segoe UI, sans-serif"
+headingFont = "Georgia, serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+fileWatcherType = "none"
+showEmailPrompt = false
+maxUploadSize = 50
+
+[client]
+toolbarMode = "minimal"

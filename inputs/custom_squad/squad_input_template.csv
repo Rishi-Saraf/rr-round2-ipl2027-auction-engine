@@ -1,0 +1,2 @@
+player_name,player_id,overseas,role_as_given,salary_cr,wicketkeeper,notes
+Yashasvi Jaiswal,6819,No,Batter,,No,"Example row only: delete it. player_id = ID in the data pack's players.csv; leave blank if unknown and the matcher will find it. salary_cr as given by the organisers."

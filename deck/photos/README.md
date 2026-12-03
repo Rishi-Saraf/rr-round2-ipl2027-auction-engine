@@ -1,0 +1,1 @@
+Put player photos here, named after the player: `Matheesha Pathirana.jpg` or `.png`. The deck crops each one to its frame. A player without a photo gets an empty frame with his name. Photos are supplied by the owner; nothing is downloaded.

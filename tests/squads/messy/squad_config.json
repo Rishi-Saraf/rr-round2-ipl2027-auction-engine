@@ -1,0 +1,17 @@
+{
+  "_note": "Invented messy squad for the dry run (Assumption): a misspelt name, a name two players share and two names that do not exist.",
+  "team_label": "Messy XI",
+  "purse_left_cr": null,
+  "salary_cap_cr": 130.0,
+  "open_slots": null,
+  "overseas_slots_left": null,
+  "home_venue": "slow",
+  "salaries_committed_cr": null,
+  "min_squad": 18,
+  "max_squad": 25,
+  "max_squad_overseas": 8,
+  "max_playing_overseas": 4,
+  "rival_room": "nine_real_ipl_2027_rivals",
+  "need_rule": "auto",
+  "auction_list": "round_2_pool"
+}
